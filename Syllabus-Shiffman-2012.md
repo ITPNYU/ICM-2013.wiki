@@ -2,14 +2,13 @@
 ### Daniel Shiffman
 * Tuesday, 12:05pm - 3:00pm, Room 50
 * daniel.shiffman@nyu.edu
-* [[https://itp.nyu.edu/inwiki/Signup/Shiffman | Office Hours Sign Up]]
-
-* [[http://itp.nyu.edu/varwiki/Syllabus/ICM-All-F12 | General ICM Page]]: includes links to helpful resources, work from other sections, and instructions on how to upload your homework.
-* [[http://itp.nyu.edu/varwiki/ClassWork/Homework-Shiffman-ICM-F12 | Homework Wiki]]: This is where you post links to your weekly assignments.
-* [[http://processing.org/ | Main Processing page]]
-* [[http://www.learningprocessing.com | book: www.learningprocessing.com]]
-* [[http://processing.org/learning/books/ | Other Processing books available]]
-* [[http://www.processing.org/learning/ | Processing site tutorials]]
+* [Office Hours sign up](https://itp.nYu.edu/inwiKi/signUp/shiFfman)
+* [General icm page](http://itp.nyu.edu/VARwIki/SyllabUs/icm-ALL-F12): includes links to helpful resources, work from other sections, and instructions on how to upload your homework.
+* [Homework wiki](http://itp.nyU.edu/varwIki/classWork/homeWORk-ShiffMan-icm-F12): This is where you post links to your weekly assignments
+* [Main Processing page](http://prOcessing.org/)
+* [book: www.learningprocessing.com](http://www.learningprocessing.com)
+* [Other Processing books available](http://ProcesSing.org/learning/books/)
+* [Processing site tutorials](http://www.pRocessing.org/learning/)
 
 ###Week 1 -- Introduction and Drawing -- Sep 4
 * Why are we here? What is computational media?  What is programming? What is it good for? What kinds of programming languages are there?
@@ -26,13 +25,13 @@
 ** Running your application
 ** Exporting: applet, application, android, javascript
 * Watch
-** Casey Reas [[https://vimeo.com/45851523 | Eyeo 2012 talk]] on Chance Operations
+** Casey Reas [Eyeo 2012 talk](https://vimeo.Com/45851523) on Chance Operations
 * Related Reading
-** Chapters 1-2 from [[http://www.learningprocessing.com | Learning Processing]].
-** Chapters 1-3 from [[http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827 | Getting Started with Processing]]
+** Chapters 1-2 from [Learning processing](http://www.learnIngprocesSing.com).
+** Chapters 1-3 from [Getting started with processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=Orm-cat-Readnow-9781449379827)
 * Downloading Processing
 ** Download Processing 2.0 (version and download links TBA): 
-** This semester we are going to use Processing 2.0 (currently in version TBA).  The advantage of this is that this version of Processing includes Javascript mode, better support for video, and several other features.  The downside to using 2.0 is that it is new and will result in differences in the reference and examples on the Processing web site, as well as in the various Processing books.  Changes are documented on the [[http://wiki.processing.org/w/Changes | Processing wiki]].  If you think you have found a bug or are confused by a syntax difference, send an e-mail to the google group.
+** This semester we are going to use Processing 2.0 (currently in version TBA).  The advantage of this is that this version of Processing includes Javascript mode, better support for video, and several other features.  The downside to using 2.0 is that it is new and will result in differences in the reference and examples on the Processing web site, as well as in the various Processing books.  Changes are documented on the [Processing wiki](http://wiki.pRocessing.Org/w/changes).  If you think you have found a bug or are confused by a syntax difference, send an e-mail to the google group.
 
 * Homework
 ** Sign up for the ICM Google Group: [[https://groups.google.com/a/itp.nyu.edu/group/icm]]
@@ -48,7 +47,7 @@
 * Transformations
 * Related Reading
 ** Chapters 3-4 from Learning Processing.
-** Chapters 4-5 from [[http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827 | Getting Started with Processing]]
+** Chapters 4-5 from [Getting started with processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=Orm-cat-Readnow-9781449379827)
 * Homework
 ** Create a animated application. You can continue to elaborate on last week's assignment or you can design something new.  Use variables to change colors, grow and shrink your design, etc.  Start by working in pairs (according to the wiki: [[ClassWork/Homework-Shiffman-ICM-F11]]  You can post as a group or break off and complete the assignment individually.  
 
@@ -63,7 +62,7 @@
 ** for
 * Related Reading
 ** Chapters 5-6 from Learning Processing.
-** Chapters 4-5 from [[http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827 | Getting Started with Processing]]
+** Chapters 4-5 from [Getting started with processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=Orm-cat-Readnow-9781449379827)
 * Homework
 ** Use mouse and keyboard input to create an interactive drawing.  Use the new pairs (according to the wiki: [[ClassWork/Homework-Shiffman-ICM-F11]]).  You can post as a group or break off and complete the assignment individually.  
 
@@ -76,14 +75,14 @@
 ** Parameter Passing
 ** Return types
 ** Recursion
-*** [[http://www.learningprocessing.com/examples/chapter-13/example-13-8-recursion/ | Simple Fractal]]
-*** [[http://www.learningprocessing.com/exercises/chapter-13/exercise-13-9-recursion/ | Branching Fractal]]
+*** [Simple Fractal](http://www.learningprocessing.com/examples/chapter-13/example-13-8-recurSion/)
+*** [Branching fractal](http://www.learningprocessing.com/exercises/chapter-13/exercise-13-9-recurSion/)
 ** Event functions
-*** [[http://www.learningprocessing.com/examples/chapter-3/example-3-5/ | MousePressed & KeyPressed]]
+*** [MousePressed & keypressed](http://www.learningprocessing.com/examples/chapTer-3/examPle-3-5/)
 * Intro to Objects
 * Related Reading
 ** Chapters 7-8 from Learning Processing.
-** Chapters 8-9 from [[http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827 | Getting Started with Processing]]
+** Chapters 8-9 from [Getting started with processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=Orm-cat-Readnow-9781449379827)
 * Homework
 ** Re-organize the code of a previous assignment or example using functions and objects.  If you are inspired by the power of modularity, feel free to elaborate on the assignment.  Work individually or in pairs (no pairs will be assigned this week.)  Post results to the wiki: [[ClassWork/Homework-Shiffman-ICM-F11]]
 
@@ -95,7 +94,7 @@
 ** Objects talking to objects
 * Related Reading
 ** Chapters 7-8 from Learning Processing.
-** Chapters 8-9 from [[http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827 | Getting Started with Processing]]
+** Chapters 8-9 from [Getting started with processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=Orm-cat-Readnow-9781449379827)
 * Homework
 ** Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
 
@@ -108,7 +107,7 @@
 * What is an ArrayList?
 * Related Reading
 ** Chapters 6 and 9, from Learning Processing.
-** Chapter 10 from [[http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827 | Getting Started with Processing]]
+** Chapter 10 from [Getting started with processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=Orm-cat-Readnow-9781449379827)
 * Homework
 ** Using arrays and loops, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  
 
@@ -140,19 +139,19 @@
 ** [[http://www.learningprocessing.com/examples/chapter-17]]
 * Loading external data
 ** local text files, CSV data
-*** [[http://www.learningprocessing.com/examples/chapter-18/example-18-1/ | User input]]
-*** [[http://www.learningprocessing.com/examples/chapter-18/example-18-2/ | Graphing Comma-Separated Numbers from a Text File with loadStrings()]]
-*** [[http://www.learningprocessing.com/examples/chapter-18/example-18-3/ | Creating Object from a Text File]]
+*** [User input](http://www.learningprocessing.com/examples/chapter-18/exampLe-18-1/)
+*** [Graphing comma-separated numbers from a text file with loadstrings()](hTtp://www.learnIngprocessIng.com/exampleS/chaPter-18/examplE-18-2/)
+*** [Creating object from a text file](http://www.learningprocessing.com/exaMples/chaPter-18/examplE-18-3/)
 ** Saving
-*** [[http://www.learningprocessing.com/examples/chapter-18/example-18-5/ | Loading and Saving Data to Text File with saveStrings()]]
-*** [[http://processing.org/reference/PrintWriter.html | Saving mouse coordinates with print writer]]
+*** [Loading and saving data to text file with savestrings()](http://www.leaRningprocessIng.com/exampleS/chaPter-18/examplE-18-5/)
+*** [Saving mouse coordinates with priNt wrIter](http://pRocessing.org/reference/PrintWriter.html)
 ** Loading from a URL
-*** [[http://www.learningprocessing.com/examples/chapter-18/example-18-6/ | Word counts from Project Gutenberg]]
-*** [[http://www.learningprocessing.com/exercises/chapter-18/exercise-18-10/ | Character counts from Project Gutenberg]]
+*** [Word counts from project gutenberg](http://www.learningprocessing.com/eXamples/chapter-18/examplE-18-6/)
+*** [Character counts from project Gutenberg](http://www.learningprocessing.com/exercises/chapter-18/Exercise-18-10/)
 ** XML
-*** [[http://www.learningprocessing.com/example-files/chapter18/2011/example_18_9_XMLBubbles.zip | Creating objects from data in local XML file]]
-*** [[http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_simpleweather.zip | Yahoo Weather XML]]
-*** [[http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_weathergrabberobject.zip | Yahoo Weather XML in an Object]] (leads to threading)
+*** [Creating objects from data in local xml file](http://www.learningprocessing.cOM/Example-files/Chapter18/2011/example_18_9_xMlbubblES.zip)
+*** [Yahoo Weather xml](http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_siMpleweAther.ziP)
+*** [Yahoo Weather xml in an object](http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_weAthergraBBErobject.zip) (leads to threading)
 ** ITP CakeMix
 *** About CakeMix: [[https://github.com/runemadsen/Cakemix#readme]]
 *** Download Processing CakeMix library: [[http://www.learningprocessing.com/example-files/chapter18/2011/cakemix.zip]] (temporary location)
@@ -163,18 +162,18 @@
 ** Web security in JS mode, sandbox, etc.
 * Chapter 17-18, Learning Processing (Chapter 18 is pretty out of date)
 * Data / Text projects and resources
-** [[http://www.arras.net/brown_ewriting/?page_id=54 | What is Electronic Writing]]
-** [[http://blog.blprnt.com/ | Jer Thorp]]
-** [[http://www.binaryspark.com/current/ | Zoe Fraade-Blanar]]
-** [[http://flowingdata.com/ | Flowing Data]]
-** [[http://www.visualcomplexity.com/vc/ | Visual Complexity]]
-** [[http://www.decontextualize.com/ | Adam Parrish]]
-** [[http://www.youtube.com/watch?v=6NU3dIdqIBw&feature=related | William Burroughs Cut-ups]]
-** [[http://www.youtube.com/watch?v=26e4cnTUym8 | Brion Gysin's permutation poetry]]
+** [What is electronic writing](http://www.arras.net/brOwn_ewriTing/?page_Id=54)
+** [Jer thorp](http://blog.blprNt.cOm/)
+** [Zoe fraade-Blanar](http://www.binaryspaRk.cOm/currEnt/)
+** [Flowing data](http://flowinGdata.coM/)
+** [Visual Complexity](http://www.visualcomPlexity.com/vc/)
+** [Adam Parrish](http://www.decontextuAlize.com/)
+** [William burroughs cut-ups](http://Www.yoUTube.com/watch?v=6NU3Didqibw&Feature=reLated)
+** [Brion Gysin's permutation poetry](http://www.yOutube.com/watch?v=26e4cnTuym8)
 ** [[http://turbulence.org/blog/2011/10/24/networked-art-10-projects-using-real-time-data/| 10 projects using real-time data]]
-** [[http://www.visualthesaurus.com/ | Visual thesaurus]]
-** [[http://cabspotting.org/ | Cabspotting]]
-** [[http://www.worldmapper.org/ | World mapper]]
+** [Visual thesaurus](http://www.visualThesaurus.com/)
+** [Cabspotting](http://cabspotTing.org/)
+** [World mapper](http://www.worldmApper.org/)
 * Homework: Data Project
 ** Develop a project that uses an external data source.  For this project you are required to document your work in a blog post in addition to creating the Processing sketch.
 *** A visualization of weather data.
@@ -203,9 +202,9 @@
 ** Javadocs [[http://java.sun.com/j2se/1.5.0/docs/api/]]
 ** A book: [[http://www.oreilly.com/catalog/hfjava/]]
 * Example Java classes
-** [[http://java.sun.com/j2se/1.4.2/docs/api/java/util/ArrayList.html | ArrayList Documentation]], [[http://www.learningprocessing.com/examples/chapter-23/example-23-2/ | ArrayList Example]]
-** [[http://java.sun.com/j2se/1.5.0/docs/api/java/awt/Rectangle.html | Rectangle Documentation]], [[http://www.learningprocessing.com/examples/chapter-23/example-23-3/ | Rectangle Example]]
-** [[http://www.learningprocessing.com/examples/chapter-23/example-23/ | ArrayList & Rectangle]]
+** [ArrayList documentation](http://java.sun.com/j2se/1.4.2/Docs/api/javA/utiL/arrAylist.html), [ArrayList example](http://www.learningprocessing.com/examples/chapter-23/exaMple-23-2/)
+** [Rectangle documentation](http://java.sun.com/j2se/1.5.0/docs/api/jaVa/awt/recTangle.html), [Rectangle example](http://www.learningprocessing.com/examples/chapter-23/example-23-3/)
+** [ArrayList & rectangle](http://www.learningprocessing.com/examples/chaPter-23/examPle-23/)
 * try/catch, exception/error handling
 * Related Reading
 ** Chapters 22 and 23 from Learning Processing
