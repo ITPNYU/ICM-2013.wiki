@@ -75,10 +75,10 @@
  *  Parameter Passing
  *  Return types
  *  Recursion
-*** [Simple Fractal](http://www.learningprocessing.com/examples/chapter-13/example-13-8-recurSion/)
-*** [Branching fractal](http://www.learningprocessing.com/exercises/chapter-13/exercise-13-9-recurSion/)
+  *  [Simple Fractal](http://www.learningprocessing.com/examples/chapter-13/example-13-8-recurSion/)
+  *  [Branching fractal](http://www.learningprocessing.com/exercises/chapter-13/exercise-13-9-recurSion/)
  *  Event functions
-*** [MousePressed & keypressed](http://www.learningprocessing.com/examples/chapTer-3/examPle-3-5/)
+  *  [MousePressed & keypressed](http://www.learningprocessing.com/examples/chapTer-3/examPle-3-5/)
 * Intro to Objects
 * Related Reading
  *  Chapters 7-8 from Learning Processing.
@@ -129,8 +129,8 @@
  *  Learning Processing, Chapters 15-16
 * Homework: Pixels Project
  *  Develop a project that uses images and pixels.  For this project you are required to document your work in a blog post in addition to creating the Processing sketch.
-*** A software mirror that colors a design according to live video pixels.
-*** more suggestions will go here. . .
+  *  A software mirror that colors a design according to live video pixels.
+  *  more suggestions will go here. . .
 
 ###Week 8 -- Data.  Oct 30
 * Pixel project presentations.  
@@ -139,26 +139,26 @@
  *  [[http://www.learningprocessing.com/examples/chapter-17]]
 * Loading external data
  *  local text files, CSV data
-*** [User input](http://www.learningprocessing.com/examples/chapter-18/exampLe-18-1/)
-*** [Graphing comma-separated numbers from a text file with loadstrings()](hTtp://www.learnIngprocessIng.com/exampleS/chaPter-18/examplE-18-2/)
-*** [Creating object from a text file](http://www.learningprocessing.com/exaMples/chaPter-18/examplE-18-3/)
+  *  [User input](http://www.learningprocessing.com/examples/chapter-18/exampLe-18-1/)
+  *  [Graphing comma-separated numbers from a text file with loadstrings()](hTtp://www.learnIngprocessIng.com/exampleS/chaPter-18/examplE-18-2/)
+  *  [Creating object from a text file](http://www.learningprocessing.com/exaMples/chaPter-18/examplE-18-3/)
  *  Saving
-*** [Loading and saving data to text file with savestrings()](http://www.leaRningprocessIng.com/exampleS/chaPter-18/examplE-18-5/)
-*** [Saving mouse coordinates with priNt wrIter](http://pRocessing.org/reference/PrintWriter.html)
+  *  [Loading and saving data to text file with savestrings()](http://www.leaRningprocessIng.com/exampleS/chaPter-18/examplE-18-5/)
+  *  [Saving mouse coordinates with priNt wrIter](http://pRocessing.org/reference/PrintWriter.html)
  *  Loading from a URL
-*** [Word counts from project gutenberg](http://www.learningprocessing.com/eXamples/chapter-18/examplE-18-6/)
-*** [Character counts from project Gutenberg](http://www.learningprocessing.com/exercises/chapter-18/Exercise-18-10/)
+  *  [Word counts from project gutenberg](http://www.learningprocessing.com/eXamples/chapter-18/examplE-18-6/)
+  *  [Character counts from project Gutenberg](http://www.learningprocessing.com/exercises/chapter-18/Exercise-18-10/)
  *  XML
-*** [Creating objects from data in local xml file](http://www.learningprocessing.cOM/Example-files/Chapter18/2011/example_18_9_xMlbubblES.zip)
-*** [Yahoo Weather xml](http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_siMpleweAther.ziP)
-*** [Yahoo Weather xml in an object](http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_weAthergraBBErobject.zip) (leads to threading)
+  *  [Creating objects from data in local xml file](http://www.learningprocessing.cOM/Example-files/Chapter18/2011/example_18_9_xMlbubblES.zip)
+  *  [Yahoo Weather xml](http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_siMpleweAther.ziP)
+  *  [Yahoo Weather xml in an object](http://www.learningprocessing.com/example-files/chapter18/2011/example_18_5_weAthergraBBErobject.zip) (leads to threading)
  *  ITP CakeMix
-*** About CakeMix: [[https://github.com/runemadsen/Cakemix#readme]]
-*** Download Processing CakeMix library: [[http://www.learningprocessing.com/example-files/chapter18/2011/cakemix.zip]] (temporary location)
+  *  About CakeMix: [[https://github.com/runemadsen/Cakemix#readme]]
+  *  Download Processing CakeMix library: [[http://www.learningprocessing.com/example-files/chapter18/2011/cakemix.zip]] (temporary location)
  *  Discussion of APIs and Databases
  *  Discussion about Threads
-*** [[http://wiki.processing.org/w/Threading]]
-*** secret thread() function
+  *  [[http://wiki.processing.org/w/Threading]]
+  *  secret thread() function
  *  Web security in JS mode, sandbox, etc.
 * Chapter 17-18, Learning Processing (Chapter 18 is pretty out of date)
 * Data / Text projects and resources
@@ -176,8 +176,8 @@
  *  [World mapper](http://www.worldmApper.org/)
 * Homework: Data Project
  *  Develop a project that uses an external data source.  For this project you are required to document your work in a blog post in addition to creating the Processing sketch.
-*** A visualization of weather data.
-*** more suggestions will go here. . .
+  *  A visualization of weather data.
+  *  more suggestions will go here. . .
 
 ###Week 9 -- Advanced Graphics: Nov 6
 * P3D 
