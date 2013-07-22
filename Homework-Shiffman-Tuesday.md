@@ -1,4 +1,4 @@
-# Homework Guidelines
+## Homework Guidelines
 
 * Each week you must complete two items for your homework.
     * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.  
