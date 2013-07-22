@@ -10,8 +10,6 @@
 * [Robert Hodgin](http://flight404.com/)
 * [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/) (ITP alum)
 
-# testing anyone adding an edit
-
 ## 2011 ICM Final Project Samples
 
 * [Yucef Merhi](http://itpcomputationalmedia.blogspot.com/)
