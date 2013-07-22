@@ -1,8 +1,8 @@
 This year we are using github wikis for ICM content that is shared and editable by all students.  For example:
 
-## Interesting projects made with Processing and computational Media: 
+### Interesting projects made with Processing and computational media: 
 * [[Projects]]
 
-## Homework documentation
+### Homework documentation
 * [[Homework-Shiffman-Tuesday]]
 * etc.
