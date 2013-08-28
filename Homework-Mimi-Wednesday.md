@@ -17,5 +17,5 @@ Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D 
 * What does void mean?
 
 ### Add Your Homework
-* Mimi : View Sketch: Blue Circle with Green Halo on Orange Background | [Get Code (Dropbox)(https://www.dropbox.com/sh/h5g2h8e3comj9k8/O0vEFJQy3V)
+* Mimi : View Sketch: Blue Circle with Green Halo on Orange Background | [Get Code (Dropbox)](https://www.dropbox.com/sh/h5g2h8e3comj9k8/O0vEFJQy3V)
 * 
