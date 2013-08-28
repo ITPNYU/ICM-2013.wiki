@@ -9,14 +9,13 @@
 
 ---------------------------
 ## Week 1
-- Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
-- [WATCH VIDEOS](http://icm.shiffman.net/): 0.2 - 4.3
-- Contribute at least 1 question below.
+[WATCH VIDEOS](http://icm.shiffman.net/): 0.2 - 4.3 Contribute at least 1 question below.
 
-## Questions
+### Questions
+* What does void mean?
 
 
-
-* 
+* Mimi : View Sketch | Get Code (Dropbox)
 * 
