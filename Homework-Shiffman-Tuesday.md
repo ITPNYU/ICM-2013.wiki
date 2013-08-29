@@ -1,7 +1,7 @@
 ### Guidelines
 
 * Each week you must complete two items for your homework.
-    * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.  
+    * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.   It should include something visual and your source code.
     * Place a **copy** of your sketch folder in our class' shared dropbox folder.  Contact @shiffman if you do not have access to the folder.
 
 * A word about JavaScript mode and Processing.js
