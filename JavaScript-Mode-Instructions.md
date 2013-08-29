@@ -63,7 +63,7 @@ Once this is completed you can move onto step 4 and upload the three files to th
 
 ## Step 5: Test the sketch and link from the class wiki
 
-- Go to your URL: [http://www.]  (address is case specific)
+- Go to your URL: http://www.mysite.com/icm/week1  (address is case specific)
 - For an example, see mine here: [[http://itp.nyu.edu/~dts204/icm2011/week1/]]
 
 ## Step 6: Enter the link on the class wiki
