@@ -13,7 +13,7 @@ Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D 
 
 [WATCH VIDEOS](http://icm.shiffman.net/): 0.2 - 4.3 Contribute at least 1 question below. (Name optional.)
 
-### Questions [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Break it down, please. Syntax. Whys and Whatfors. Hows. More examples! 
 
 ### Add Your Homework
