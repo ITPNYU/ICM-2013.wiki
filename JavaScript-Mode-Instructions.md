@@ -69,13 +69,17 @@ Once this is completed you can move onto step 4 and upload the three files to th
 ## Step 6: Enter the link on the class wiki
 
 - Find homework link for your class.
-- click on "Edit" link
+    - Shiffman, [Tuesday Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Shiffman-Tuesday), [Wednesday Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Shiffman-Wednesday)
+    - Danny, Wednesday [Morning Section Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Rozin-Wed_Morning) [Afternoon Section Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Rozin-Wed-afternoon)
+    - Dano, [Tuesday Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Dano-Tuesday), [Wednesday Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Dano-Wednesday)
+    - Mimi, [Wednesday Homework](https://github.com/ITPNYU/ICM-2013/wiki/Homework-Mimi-Wednesday)
 - Edit the page, entering the URL path of the applet we just made, the format is:
 
-`Name - [Project Title](http://urltoyourhomework.com/icm/week1)`
+```
+Name - [Project Title](http://urltoyourhomework.com/icm/week1)
+```
 
 - Don't forget to CLICK SAVE!!!!
-
 
 ## Alternate methods!
 * Don't forget you can always document your work with video, screenshots, written text, etc. and post a link to a blog post.  Don't let JavaScript mode get in your way.
