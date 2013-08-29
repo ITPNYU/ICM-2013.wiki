@@ -10,6 +10,7 @@ When you download Processing it does not come with JavaScript mode.  You have to
 
 Then select "Install" for "JavaScript Mode"
 
+[[http://itp.nyu.edu/~dts204/ICM/images/install-js.png]]
 
 ## Step 2: Write your Processing code and run your sketch in "standard" mode.
 
