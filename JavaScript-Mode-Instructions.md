@@ -50,14 +50,14 @@ Once this is completed you can move onto step 4 and upload the three files to th
 
 - You need some FTP software.  A nice option is [[http://cyberduck.ch/ | Cyberduck]]. Other options are [[http://rsug.itd.umich.edu/software/fugu/ | FUGU]], Fetch (available for free from: [[http://www.nyu.edu/its/software/]]), or  [[http://ftp.ssh.com/pub/ssh/ |SSH Secure Shell]](windows)
 - Here is the info you will need to enter (screenshot is from Cyberduck)
--- Select SFTP (SSH File Transfer Protocol)
--- Server: server address like "mysite.com"
--- Username: your login
--- Password: your password
+   - Select SFTP (SSH File Transfer Protocol)
+   - Server: server address like "mysite.com"
+   - Username: your login
+   - Password: your password
 - Once connected follow these steps
--- Create a new folder FILE --> NEW FOLDER (&#8679;&#8984;N), called perhaps "ICM"
--- Create a new folder inside ICM, called perhaps "week1"
--- Drag the files from "web-export" into "week1"
+   - Create a new folder FILE --> NEW FOLDER (&#8679;&#8984;N), called perhaps "ICM"
+   - Create a new folder inside ICM, called perhaps "week1"
+   - Drag the files from "web-export" into "week1"
 
 [[http://itp.nyu.edu/~dts204/ICM/images/cyberduck2.png]]
 
