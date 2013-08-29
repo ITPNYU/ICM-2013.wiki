@@ -6,6 +6,7 @@ Later in the semester, when you start building more complex Processing applicati
 
 When you download Processing it does not come with JavaScript mode.  You have to add it.  Click on "Java" in the upper right and select "add mode".
 
+[[http://itp.nyu.edu/~dts204/ICM/images/addmode-js.png]]
 
 Then select "Install" for "JavaScript Mode"
 
