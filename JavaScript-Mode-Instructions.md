@@ -12,6 +12,8 @@ Then select "Install" for "JavaScript Mode"
 
 [[http://itp.nyu.edu/~dts204/ICM/images/install-js2.png]]
 
+After you install JavaScript mode, restart Processing.
+
 ## Step 2: Write your Processing code and run your sketch in "standard" mode.
 
 - Launch Processing
