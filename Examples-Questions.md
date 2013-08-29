@@ -2,7 +2,6 @@ Figuring out how to ask questions in a technical class can be a learning process
 
 ### I need a break down!
 * What does this error message mean exactly? 
-
 ```
 The method rect(float, float, float, float) in the type PApplet is not applicable for the arguments (int, int).
 ```
