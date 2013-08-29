@@ -2,7 +2,7 @@
 
 * Each week you must complete two items for your homework.
     * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.  
-    * Place a **copy** of your sketch folder in our class' shared dropbox folder. Also provide link to your specific dropbox folder below.
+    * Place a **copy** of your sketch folder in [our class' shared dropbox folder](https://www.dropbox.com/sh/h5g2h8e3comj9k8/O0vEFJQy3V). Also provide link to your specific dropbox folder below.
 
 * A word about JavaScript mode and Processing.js
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
