@@ -22,7 +22,7 @@
 
     - Chapters 1-2 from [Learning Processing](http://www.learningprocessing.com).
     - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
-    - [Try Examples](https://github.com/shiffman/LearningProcessing) Take a look at Chapter 1 and 2 (3 if you are feeling ambitious).
+    - [Try Examples](https://github.com/shiffman/LearningProcessing)
    - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
 
 Contribute at least 1 question below. (Name optional.) 
