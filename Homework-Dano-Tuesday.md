@@ -2,7 +2,7 @@
 
 * Each week you must complete two items for your homework.
     * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.   It should include something visual and your source code.
-    * Place a **copy** of your sketch folder in our class' shared dropbox folder.  Contact @shiffman if you do not have access to the folder.
+    * Place a **copy** of your sketch folder in our class' shared [google drive folder](https://drive.google.com/a/nyu.edu/#folders/0B8tvs6qSwn3lZGZyNFB4MzlDVHc)  You have to part of this [group](https://groups.google.com/a/nyu.edu/d/forum/icm-dano-f13-tues-group@nyu.edu) to see that folder in your google drive.
 
 * A word about JavaScript mode and Processing.js
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
