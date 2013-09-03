@@ -12,6 +12,15 @@
 * Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
 * [WATCH VIDEOS](http://icm.shiffman.net/): 0.2 - 4.3 Contribute at least 1 question below. (Name optional.)
+    - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations
+* Related Reading
+    - Chapters 1-2 from [Learning Processing](http://www.learningprocessing.com).
+    - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
+* Examples: https://github.com/shiffman/LearningProcessing -- take a look at Chapter 1 and 2 (3 if you are feeling ambitious).
+
+* [Downloading Processing 2.0](http://www.processing.org/download/) 
+* Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) (also sign up for your section's group)
+* Sign up for a [Github Account](http://github.com).  You are not required to use github, but you will need an account to edit the wiki here.
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Break it down, please. Syntax. Whys and Whatfors. Hows. More examples! 
