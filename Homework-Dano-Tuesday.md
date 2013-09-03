@@ -13,5 +13,5 @@
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
 * Daniel O'Sullivan -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* 
+* Amelia Winger-Bearskin coming soon
 * Shiffman -- [Twerking](http://itp.nyu.edu/~dts204/icm2011/week1/) also in google and because I am a fancy pants [Twerking on the Web](http://itp.nyu.edu/~dts204/icm2011/week1/)
