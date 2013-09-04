@@ -46,3 +46,8 @@ Contribute at least 1 question below. (Name optional.)
 * Nevena
 * Sabrina
 * Zoe
+
+### Links from Class
+* [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
+* [Shadow Monsters by Phillip Worthington](https://www.youtube.com/watch?v=g0TOQo_7te4)
+* [Robert Hodgin](http://roberthodgin.com/)
