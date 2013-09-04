@@ -1,4 +1,4 @@
-## Some links
+### Projects made with Processing
 
 * First, you can always look at the [Processing exhibition](http://processing.org/exhibition/)
 * [Camille Utterback](http://camilleutterback.com/) (ITP alum)
@@ -10,7 +10,11 @@
 * [Robert Hodgin](http://flight404.com/)
 * [Scrollables by Filippo Vanucci](http://www.filippovanucci.com/work/scrollables/) (ITP alum)
 
-## 2011 ICM Final Project Samples
+### A few other links referenced in Tuesday Shiffman ICM
+* [Technology is Not Enough: The Story of NYU’s Interactive Telecommunications Program](http://rhizome.org/editorial/2011/dec/15/technology-not-enough-story-nyus-interactive-telec/)
+* [Tron Legacy, Josh Nimoy](http://jtnimoy.net/?q=178)
+
+### 2011 ICM Final Project Samples
 
 * [Yucef Merhi](http://itpcomputationalmedia.blogspot.com/)
 * [Love, OutofBounds - Karolina & Jason](http://itp.nyu.edu/~krz212/nosleeptillbrooklyn/2012/01/love-outofbounds/)
