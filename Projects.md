@@ -13,6 +13,7 @@
 ### A few other links referenced in Tuesday Shiffman ICM
 * [Technology is Not Enough: The Story of NYU’s Interactive Telecommunications Program](http://rhizome.org/editorial/2011/dec/15/technology-not-enough-story-nyus-interactive-telec/)
 * [Tron Legacy, Josh Nimoy](http://jtnimoy.net/?q=178)
+* [Casey Reas show at Bitforms](http://www.bitforms.com/current.html#id=169&num=1)
 
 ### 2011 ICM Final Project Samples
 
