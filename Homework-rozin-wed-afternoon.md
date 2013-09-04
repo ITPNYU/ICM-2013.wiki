@@ -13,3 +13,4 @@
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 * Danny Rozin -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).  [Dropbox](https://www.dropbox.com/sh/6udsb94bue34nrn/DzvM81qz6y)
 * Kina Smith -- [A Flower](http://kinasmith.com/icmweek1homework). 
+* Alina Balean -- [iPhone like phone](http://alinabalean.com/?p=3260). 
