@@ -31,21 +31,21 @@ Contribute at least 1 question below. (Name optional.)
 * Break it down, please. Syntax. Whys and Whatfors. Hows. More examples! 
 
 ### Add Your Homework
-* Mimi : [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
+* Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
 * Aankit:
 * Alexander:
-* Allison
-* Barbara
-* Chinazo
-* Devin
-* Hellyn
-* Hongeun
-* Jacob
-* Jerllin
-* Joelle
-* Nevena
-* Sabrina
-* Zoe
+* Allison:
+* Barbara:
+* Chinazo:
+* Devin:
+* Hellyn:
+* Hongeun:
+* Jacob:
+* Jerllin:
+* Joelle:
+* Nevena:
+* Sabrina:
+* Zoe:
 
 ### Links from Class
 * [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
