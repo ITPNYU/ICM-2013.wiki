@@ -29,7 +29,7 @@
 Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* YOUR QUESTIONS HERE!!!
+* This is actually a very general question and something I've always wondered about when it comes to coding/programming. Any advice/tips/tricks for remembering documentation/references? (My coders always tell me that they just _know_ that so-and-so piece of documentation exists.) Are some people just kind of rockstars at intuitively knowing about different parameters, or is it really just learning from experience? (Jerllin)
 
 ### Add Your Homework
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
