@@ -35,7 +35,7 @@ Contribute at least 1 question below. (Name optional.)
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
 * Aankit: [View Blog] (http://www.aantiks.com/category/icm)
 * Allison:
-* Barbara:
+* Sisa:
 * Chinazo:
 * Devin:
 * Hellyn:
