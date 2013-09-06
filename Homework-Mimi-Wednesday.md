@@ -40,7 +40,7 @@ Contribute at least 1 question below. (Name optional.)
 * Hellyn:
 * Hongeun:
 * Jacob:
-* Jerllin:
+* Jerllin: [View Sketch: My Medium of Expression] (http://www.jerllin.com/?p=15)
 * Joelle:
 * Nevena:
 * Sabrina:
