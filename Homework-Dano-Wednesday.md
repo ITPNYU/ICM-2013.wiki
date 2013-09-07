@@ -14,3 +14,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 * Daniel O'Sullivan -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Amelia Winger-Bearskin -- [first assignment](http://www.inventioninbrooklyn.com/?cat=3).
+* Dimelsa A Medina -- [Week 1- Elephant](http://www.dimelsamedina.com/ITP/).
