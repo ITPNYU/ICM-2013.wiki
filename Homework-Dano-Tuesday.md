@@ -14,5 +14,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 * Daniel O'Sullivan -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Amelia Winger-Bearskin coming soon
-* Dana Reginiano- coming soon
+* Dana Reginiano- [Conos](http://danareginiano.com/?p=22)
 * Shiffman -- [Twerking](http://itp.nyu.edu/~dts204/icm2011/week1/) also in google and because I am a fancy pants [Twerking on the Web](http://itp.nyu.edu/~dts204/icm2011/week1/)
