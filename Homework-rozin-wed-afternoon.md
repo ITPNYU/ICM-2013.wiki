@@ -14,3 +14,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Danny Rozin -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).  [Dropbox](https://www.dropbox.com/sh/6udsb94bue34nrn/DzvM81qz6y)
 * Kina Smith -- [A Flower](http://kinasmith.com/icmweek1homework). 
 * Alina Balean -- [iPhone like phone](http://alinabalean.com/?p=3260). 
+* Susanne Forchheimer -- [vivid coffee](http://www.forchheimer.se/susanne/ITP/?cat=3)
