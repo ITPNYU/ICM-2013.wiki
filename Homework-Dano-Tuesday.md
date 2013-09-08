@@ -16,5 +16,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Amelia Winger-Bearskin coming soon
 * Dana Reginiano- [Conos](http://danareginiano.com/?p=22)
 * Vicci Ho -- [Figure with a soccer ball!](http://www.vicciho.com/icm-week-1-basic-drawing/).
-* Clio Davis -- [Fox head](http://www.cysdavis.com/?p=14) and (http://127.0.0.1:62101/).
+* Clio Davis -- [Fox head](http://www.cysdavis.com/?p=14) and [here too](http://127.0.0.1:62101/).
 * Shiffman -- [Twerking](http://itp.nyu.edu/~dts204/icm2011/week1/) also in google and because I am a fancy pants [Twerking on the Web](http://itp.nyu.edu/~dts204/icm2011/week1/)
