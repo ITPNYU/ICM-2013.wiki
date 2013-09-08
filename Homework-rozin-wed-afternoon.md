@@ -15,3 +15,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Kina Smith -- [A Flower](http://kinasmith.com/icmweek1homework). 
 * Alina Balean -- [iPhone like phone](http://alinabalean.com/?p=3260). 
 * Susanne Forchheimer -- [vivid coffee](http://www.forchheimer.se/susanne/ITP/?cat=3)
+* Rosalie Yu -- [Midnight in Brooklyn](http://www.rosalieyu.com/wp-content/uploads/2013/09/Midnight-Brooklyn.png)
