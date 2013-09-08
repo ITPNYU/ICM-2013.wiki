@@ -16,3 +16,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alina Balean -- [iPhone like phone](http://alinabalean.com/?p=3260). 
 * Susanne Forchheimer -- [vivid coffee](http://www.forchheimer.se/susanne/ITP/?cat=3)
 * Rosalie Yu -- [Midnight in Brooklyn](http://www.rosalieyu.com/wp-content/uploads/2013/09/Midnight-Brooklyn.png)
+* Dan Melancon -- [Monster wearing hat](http://www.danmelancon.com/icm/week-1-homework/)
