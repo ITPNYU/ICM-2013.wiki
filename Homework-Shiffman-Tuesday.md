@@ -18,3 +18,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Sharang Biswas -- [Chameleon Tattoo] (http://sharangbiswas.wordpress.com/2013/09/04/hw-week-1-static-image-chameleon-tattoo/)
 * Laura Juo-Hsin Chen -- [Stoned Spider](http://www.jhclaura.com/?p=56)
 * Caitlin Weaver -- [Source](http://www.phasesofsputnik.com/blog/?p=32)
+* Brian Clifton -- [Graph](http://briancliftonstudio.com/introduction-to-computational-media/icm_01-static-image-graph/)
