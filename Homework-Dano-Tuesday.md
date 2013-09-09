@@ -12,8 +12,7 @@
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
-* Daniel O'Sullivan -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* Amelia Winger-Bearskin coming soon
+
 * Dana Reginiano- [Conos](http://danareginiano.com/?p=22)
 * Vicci Ho -- [Figure with a soccer ball!](http://www.vicciho.com/icm-week-1-basic-drawing/).
 * Clio Davis -- [Fox head](http://www.cysdavis.com/?p=14) and [here too](http://127.0.0.1:62101/).
@@ -21,4 +20,12 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alejandro Puentes -- [Homework 1] (http://itping.wordpress.com/icm/) 
 * Kate Sukpisan -- [Flowers] (http://) 
 * Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
-* Shiffman -- [Twerking](http://itp.nyu.edu/~dts204/icm2011/week1/) also in google and because I am a fancy pants [Twerking on the Web](http://itp.nyu.edu/~dts204/icm2011/week1/)
+* Billy Dang
+* Alon Chitayat
+* Claire Kearney-Volpe
+* Corey Boling
+* Justin Restauri
+* Leslie Lin
+* Monique Saunders
+* Yiyang Liang
+* Zhuoying Li
