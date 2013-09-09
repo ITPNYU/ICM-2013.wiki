@@ -24,7 +24,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alon Chitayat
 * Claire Kearney-Volpe --[Toon Self] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling
-* Justin Restauri
+* Justin Restauri -- [S.O.S., Diver Down & Dark Side of the Moon] (http://justinr.me/?p=31)
 * Leslie Lin
 * Monique Saunders [Monster](http://www.moniquenaoumitp.com/?page_id=30)
 * Yiyang Liang
