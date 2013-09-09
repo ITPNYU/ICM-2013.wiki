@@ -12,9 +12,19 @@
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
-* Daniel O'Sullivan -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
+
 * Amelia Winger-Bearskin -- [first assignment](http://www.inventioninbrooklyn.com/?cat=3).
 * Dimelsa A Medina -- [Week 1- Elephant](http://www.dimelsamedina.com/ITP/).
 * Woonyung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
 * Michelle Lin -- [Week 1: Geometric Bloom](http://www.whatthebagel.com/2013/09/09/week-1-geometric-bloom/).
+* David Tracy, David,
+* Alejandra Medina
+* Roy Park
+* Kristina Budelis
+* Maximo Sica
+* Saki Hayashi
+* Seiya Kobayashi
+* Sharon De La Cruz
+* WoonYung Choi
+* Yu Ji 
