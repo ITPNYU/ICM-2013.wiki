@@ -16,3 +16,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Amelia Winger-Bearskin -- [first assignment](http://www.inventioninbrooklyn.com/?cat=3).
 * Dimelsa A Medina -- [Week 1- Elephant](http://www.dimelsamedina.com/ITP/).
 * Woonyung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
+* John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
