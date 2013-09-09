@@ -20,3 +20,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Caitlin Weaver -- [Source](http://www.phasesofsputnik.com/blog/?p=32)
 * Brian Clifton -- [Graph](http://briancliftonstudio.com/introduction-to-computational-media/icm_01-static-image-graph/)
 * Sam Lavigne -- [Sun (and hands)](http://lav.io/2013/09/make-something-static/)
+* Adarsh Kosuru -- [Elephant](http://blog.adarshk.com/posts/icm-week-1)
