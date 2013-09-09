@@ -30,6 +30,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Gladys Chan --
 * Michael Ricca --
 * Pamela Liou --
-* Rucha Patwardhan --
+* Rucha Patwardhan -- [ManyFaces](http://simplytwistedblog.wordpress.com/)
 * Salem Almansooro --
 * Xinyi Deng --
