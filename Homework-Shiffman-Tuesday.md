@@ -31,5 +31,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Michael Ricca --
 * Pamela Liou --
 * Rucha Patwardhan -- [ManyFaces](http://simplytwistedblog.wordpress.com/)
-* Salem Almansooro --
+* Salem Almansoori -- [Perlin-noise Polygon Stacks](http://www.rbknrbkn.com/workandprogress/?p=22)
 * Xinyi Deng --
