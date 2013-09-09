@@ -18,7 +18,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Clio Davis -- [Fox head](http://www.cysdavis.com/?p=14) and [here too](http://127.0.0.1:62101/).
 * Kyle Greenberg -- [Chester, The Monster] (http://www.kgitp.com/?p=93)
 * Alejandro Puentes -- [Homework 1] (http://itping.wordpress.com/icm/) 
-* Kate Sukpisan -- [Flowers] (http://) 
+* Kate Sukpisan -- [Flowers] (http://www.katevisuth.net/week-1-create-your-own-screen-drawing-with-processing/) 
 * Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
 * Billy Dang
 * Alon Chitayat
