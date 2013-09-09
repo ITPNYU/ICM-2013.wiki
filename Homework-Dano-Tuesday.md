@@ -22,7 +22,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
 * Billy Dang
 * Alon Chitayat
-* Claire Kearney-Volpe
+* Claire Kearney-Volpe --[Toon Self] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling
 * Justin Restauri
 * Leslie Lin
