@@ -30,6 +30,10 @@ Contribute at least 1 question below. (Name optional.)
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * This is actually a very general question and something I've always wondered about when it comes to coding/programming. Any advice/tips/tricks for remembering documentation/references? (My coders always tell me that they just _know_ that so-and-so piece of documentation exists.) Are some people just kind of rockstars at intuitively knowing about different parameters, or is it really just learning from experience? (Jerllin)
+* Have you guys heard of Resonate? It is a great festival of new media but also is a platform for networking, knowledge sharing and education? Go check the talks, you'll see Casey Reas speaking, Jer Thorp, Kyle McDonald, Karsten Schmidt.. 
+[Resonate / talks] (http://resonate.io/main/category/talk/)
+(Nevena)
+
 
 ### Add Your Homework
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
