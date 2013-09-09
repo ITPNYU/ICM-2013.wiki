@@ -17,3 +17,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Dimelsa A Medina -- [Week 1- Elephant](http://www.dimelsamedina.com/ITP/).
 * Woonyung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
+* Michelle Lin -- [Week 1- Geometric Bloom](http://www.whatthebagel.com/2013/09/09/week-1-geometric-bloom/).
