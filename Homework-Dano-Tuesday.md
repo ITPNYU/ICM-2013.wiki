@@ -20,7 +20,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alejandro Puentes -- [Homework 1] (http://itping.wordpress.com/icm/) 
 * Kate Sukpisan -- [Flowers] (http://www.katevisuth.net/week-1-create-your-own-screen-drawing-with-processing/) 
 * Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
-* Billy Dang
+* Billy Dang -- [Whaley] (http://ifiwerericher.com/2013/09/09/processing_primitive-shapes-excercise/)  
 * Alon Chitayat
 * Claire Kearney-Volpe --[Toon Self] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling
