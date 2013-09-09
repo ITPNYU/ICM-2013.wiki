@@ -26,6 +26,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Corey Boling
 * Justin Restauri
 * Leslie Lin
-* Monique Saunders
+* Monique Saunders [Monster](http://www.moniquenaoumitp.com/?page_id=30)
 * Yiyang Liang
 * Zhuoying Li
