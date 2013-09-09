@@ -19,3 +19,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Laura Juo-Hsin Chen -- [Stoned Spider](http://www.jhclaura.com/?p=56)
 * Caitlin Weaver -- [Source](http://www.phasesofsputnik.com/blog/?p=32)
 * Brian Clifton -- [Graph](http://briancliftonstudio.com/introduction-to-computational-media/icm_01-static-image-graph/)
+* Sam Lavigne -- [Sun (and hands)](http://lav.io/2013/09/make-something-static/)
