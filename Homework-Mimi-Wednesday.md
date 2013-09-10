@@ -34,6 +34,7 @@ Contribute at least 1 question below. (Name optional.)
 [Resonate / talks] (http://resonate.io/main/category/talk/)
 (Nevena)
 * Will we get into writing functions next class? Does anyone else find the list of instructions style difficult to follow? Are there web tools for understanding Processing's coordinate system? (Joelle)
+* I was wondering how to properly rotate ellipses. I tried to do so in my homework but without success. (Devin)
 
 
 ### Add Your Homework
@@ -41,7 +42,7 @@ Contribute at least 1 question below. (Name optional.)
 * Aankit: [View Blog] (http://www.aantiks.com/category/icm)
 * Allison:[View Sketch: catman](http://www.allisonye.com/icm/wp-content/uploads/2013/09/catman.png) | [Download Code: Dropbox](https://www.dropbox.com/sh/sww36v8lsk9fvoz/IEvXjvZk5Y)
 * Chinazo:
-* Devin:
+* Devin: [View Sketch: Jungle Cat](http://www.speakofthedevin.com/icmweek01/) | [Download Code: Dropbox] (https://www.dropbox.com/s/wf4fgg9rf6dkenb/Homework_Week_1_v1.pde)
 * Hellyn:
 * Hongeun:
 * Jake: [View Sketch: Bird] (http://jakeontheinternet.com/ICM/Week1/Bird) | [Download Code: Dropbox] 
