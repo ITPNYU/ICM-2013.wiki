@@ -24,7 +24,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Kate Godwin -- [Patterns](http://make.kategodwin.com/post/60771279270/icm1)
 * Aaron Arntz -- [Psychedelic Dandelion](http://www.ambientisotopy.com/?p=76)
 * Federico Burch --
-* Jason Sigal --
+* Jason Sigal -- [Blinds](http://www.itp.jasonsigal.cc/icm-week-1-hw/)
 * Jiaying Peng --
 * John Farrell --
 * Gladys Chan --
