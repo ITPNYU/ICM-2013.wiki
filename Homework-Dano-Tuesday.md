@@ -33,5 +33,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 ---------------------------
 ## Week 2
-Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to your section's wiki). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
+
 
