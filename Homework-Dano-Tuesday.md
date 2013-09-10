@@ -21,7 +21,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Kate Sukpisan -- [Flowers] (http://www.katevisuth.net/week-1-create-your-own-screen-drawing-with-processing/) 
 * Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
 * Billy Dang -- [Whaley] (http://ifiwerericher.com/2013/09/09/processing_primitive-shapes-excercise/)  
-* Alon Chitayat
+* Alon Chitayat -- [Week 1- NYC Skyline](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
 * Claire Kearney-Volpe --[Toon Self] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling --[Geometric Dog] (http://cjb418.wix.com/nyuitp#!icm/c1rvo)
 * Justin Restauri -- [S.O.S., Diver Down & Dark Side of the Moon] (http://justinr.me/?p=31)
