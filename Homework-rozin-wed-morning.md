@@ -15,3 +15,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Danny Rozin -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).  [Dropbox](https://www.dropbox.com/sh/6udsb94bue34nrn/DzvM81qz6y)
 * Chrisanthy Surya -- [Mickey Mouse](http://www.alilsegue.com/?p=20).
 * Jinyi Fu -- [Mason in 2D](http://www.ginnyfu.com/?p=6).
+* Amanda Gelb -- [The Code Scream: A Self Portrait In Abstract] http://www.amandagelbitp.com/intro-to-computational-media/
