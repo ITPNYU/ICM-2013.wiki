@@ -34,3 +34,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Salem Almansoori -- [Perlin-noise Polygon Stacks](http://www.rbknrbkn.com/workandprogress/?p=22)
 * Xinyi Deng -- [Me](http://www.dforxinyi.com/?p=6)
 * Eamon O'Connor -- [Detention!](http://www.eamonabraham.com/?p=13)
+* Federico Burch -- [Owl](http://www.discoverfed.com/?cat=15)
