@@ -27,5 +27,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Justin Restauri -- [S.O.S., Diver Down & Dark Side of the Moon] (http://justinr.me/?p=31)
 * Leslie Lin
 * Monique Saunders [Monster](http://www.moniquenaoumitp.com/?page_id=30)
-* Yiyang Liang
+* Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on github (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
 * Zhuoying Li
