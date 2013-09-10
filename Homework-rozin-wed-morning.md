@@ -16,3 +16,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Chrisanthy Surya -- [Mickey Mouse](http://www.alilsegue.com/?p=20).
 * Jinyi Fu -- [Mason in 2D](http://www.ginnyfu.com/?p=6).
 * Amanda Gelb -- [The Code Scream: A Self Portrait In Abstract] http://www.amandagelbitp.com/intro-to-computational-media/
+* Neil Solomon -- [Instagram Skyline](http://neilsolomon.me/itp/?p=15).
