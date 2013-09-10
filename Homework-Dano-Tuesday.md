@@ -26,7 +26,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Corey Boling --[Geometric Dog] (http://cjb418.wix.com/nyuitp#!icm/c1rvo)
 * Justin Restauri -- [S.O.S., Diver Down & Dark Side of the Moon] (http://justinr.me/?p=31)
 * Leslie Lin
-* Monique Saunders [Monster](http://www.moniquenaoumitp.com/?page_id=30)
+* Monique Saunders [Monster](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
 * Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
 
