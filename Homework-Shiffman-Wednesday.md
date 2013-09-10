@@ -13,8 +13,17 @@
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
 * Daniel Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* Diana Freed -- [My blog post](http://www.dianacreates.com/?p=1)
-* Michelle Chandra -- [Neurons](http://www.michellechandra.com/processing/drawingneurons/)
-* Clara Santamaria -- [Dandelions] (http://cjsantamaria.wordpress.com/2013/09/10/dandelion-via-processing/)
-* Jiwon Yoon -- [An orchid] (http://www.jiwonyoonworks.com/?p=29)
+* Michelle -- [Neurons](http://www.michellechandra.com/processing/drawingneurons/)
+* Clara -- [Dandelions] (http://cjsantamaria.wordpress.com/2013/09/10/dandelion-via-processing/)
+* Jiwon -- [An orchid] (http://www.jiwonyoonworks.com/?p=29)
+* Adrian --
+* Benjamin --
+* Diana --
+* Fletcher -- 
+* Inpyo Chang --
+* Julia --
+* Kelly --
+* TK --
+* Uttam --
+* Ziv --
 
