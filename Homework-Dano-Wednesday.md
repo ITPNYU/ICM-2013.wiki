@@ -26,6 +26,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Maximo Sica
 * Saki Hayashi
 * Seiya Kobayashi
-* Sharon De La Cruz
+* Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
 * WoonYung Choi
 * Yu Ji 
