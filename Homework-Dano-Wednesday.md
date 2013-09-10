@@ -23,7 +23,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Kristina Budelis
 * Maximo Sica - [Primitive self portrait](http://babelbubble.com/?p=23).
 * Saki Hayashi
-* Seiya Kobayashi
+* Seiya Kobayashi [Week 1: portrait](http://s5884.com/itp/2013/09/10/drawing-a-portrait-on-processing/).
 * Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
 * WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * Yu Ji -- [Week 1- A Miserable Crab](http://yuji2015.net/itp/icm-01-a-miserable-crab/)
