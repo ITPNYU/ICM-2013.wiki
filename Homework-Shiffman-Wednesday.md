@@ -15,3 +15,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Daniel Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Diana Freed -- [My blog post](http://www.dianacreates.com/?p=1)
 * Michelle Chandra -- [Neurons](http://www.michellechandra.com/processing/drawingneurons/)
+* Clara Santamaria -- [Dandelions] (http://cjsantamaria.wordpress.com/2013/09/10/dandelion-via-processing/)
