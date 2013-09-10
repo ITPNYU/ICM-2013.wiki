@@ -27,7 +27,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Jason Sigal -- [Blinds](http://www.itp.jasonsigal.cc/icm-week-1-hw/)
 * Jiaying Peng --
 * John Farrell --
-* Gladys Chan --
+* Gladys Chan -- [Random piece of rock](http://www.bewarehandbag.com/kangaroo/icm-week-1-assignment/)
 * Michael Ricca --
 * Pamela Liou -- [Pinwheel](http://pamelaliou.com/blog/?p=8)
 * Rucha Patwardhan -- [ManyFaces](http://simplytwistedblog.wordpress.com/)
