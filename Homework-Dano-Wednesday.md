@@ -21,7 +21,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alon Chitayat -- [Week 1- NYC Skyline](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
 * David Tracy, David,
 * Alejandra Medina
-* Roy Park
+* Roy Park  -- [Week 1- OOF](http://www.roynyc.com/?cat=2).
 * Kristina Budelis
 * Maximo Sica
 * Saki Hayashi
