@@ -29,7 +29,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * John Farrell --
 * Gladys Chan --
 * Michael Ricca --
-* Pamela Liou --
+* Pamela Liou -- [Pinwheel](http://pamelaliou.com/blog/?p=8)
 * Rucha Patwardhan -- [ManyFaces](http://simplytwistedblog.wordpress.com/)
 * Salem Almansoori -- [Perlin-noise Polygon Stacks](http://www.rbknrbkn.com/workandprogress/?p=22)
 * Xinyi Deng -- [Me](http://www.dforxinyi.com/?p=6)
