@@ -25,7 +25,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Aaron Arntz -- [Psychedelic Dandelion](http://www.ambientisotopy.com/?p=76)
 * Federico Burch --
 * Jason Sigal -- [Blinds](http://www.itp.jasonsigal.cc/icm-week-1-hw/)
-* Jiaying Peng --
+* Jiaying Peng --[Casey's Rules](http://blog.karenlabs.com/2013/09/10/my-first-icm-homework/)
 * John Farrell --
 * Gladys Chan -- [Random piece of rock](http://www.bewarehandbag.com/kangaroo/icm-week-1-assignment/)
 * Michael Ricca -- [Time Exposed Random Array](http://kinetec.org/itp-icm/)
