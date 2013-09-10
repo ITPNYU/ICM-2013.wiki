@@ -33,7 +33,7 @@ Contribute at least 1 question below. (Name optional.)
 * Have you guys heard of Resonate? It is a great festival of new media but also is a platform for networking, knowledge sharing and education? Go check the talks, you'll see Casey Reas speaking, Jer Thorp, Kyle McDonald, Karsten Schmidt.. 
 [Resonate / talks] (http://resonate.io/main/category/talk/)
 (Nevena)
-* Will we get into writing functions next class? Does anyone else find the list of instructions style difficult to follow? (Joelle)
+* Will we get into writing functions next class? Does anyone else find the list of instructions style difficult to follow? Are there web tools for understanding Processing's coordinate system? (Joelle)
 
 
 ### Add Your Homework
