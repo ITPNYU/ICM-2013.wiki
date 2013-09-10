@@ -21,7 +21,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alejandra Medina -- [Week 1 - Elephant](http://www.dimelsamedina.com/ITP/portfolio-posts/new/).
 * Roy Park  -- [Week 1- OOF](http://www.roynyc.com/?cat=2).
 * Kristina Budelis
-* Maximo Sica -- [Primitive self portrait](http://babelbubble.com/?p=23).
+* Maximo Sica - [Primitive self portrait](http://babelbubble.com/?p=23).
 * Saki Hayashi
 * Seiya Kobayashi
 * Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
