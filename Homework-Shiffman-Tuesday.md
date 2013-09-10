@@ -23,7 +23,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Adarsh Kosuru -- [Elephant](http://blog.adarshk.com/posts/icm-week-1)
 * Kate Godwin -- [Patterns](http://make.kategodwin.com/post/60771279270/icm1)
 * Aaron Arntz -- [Psychedelic Dandelion](http://www.ambientisotopy.com/?p=76)
-* Federico Burch --
+* Federico Burch -- [Owl](http://www.discoverfed.com/?cat=15)
 * Jason Sigal -- [Blinds](http://www.itp.jasonsigal.cc/icm-week-1-hw/)
 * Jiaying Peng --[Casey's Rules](http://blog.karenlabs.com/2013/09/10/my-first-icm-homework/)
 * John Farrell -- [Space Oddity](http://www.jefarrell.com/itp/?p=28)
@@ -34,4 +34,3 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Salem Almansoori -- [Perlin-noise Polygon Stacks](http://www.rbknrbkn.com/workandprogress/?p=22)
 * Xinyi Deng -- [Me](http://www.dforxinyi.com/?p=6)
 * Eamon O'Connor -- [Detention!](http://www.eamonabraham.com/?p=13)
-* Federico Burch -- [Owl](http://www.discoverfed.com/?cat=15)
