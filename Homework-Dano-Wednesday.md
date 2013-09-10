@@ -29,3 +29,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
 * WoonYung Choi
 * Yu Ji 
+* Leslie Lin
