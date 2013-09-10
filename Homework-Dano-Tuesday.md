@@ -39,10 +39,10 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Dana Reginiano / Alejandro Puentes
 * Vicci Ho  / Clio Davis
 * Kyle Greenberg / Corey Boling
-* Jeff Ong / Kate Sukpisan 
+* Yiyang Liang/ Kate Sukpisan 
 * Billy Dang / Justin Restauri
 * Claire Kearney / Volpe -Monique Saunders
-* Yiyang Liang / Zhuoying Li
+* Jeff Ong  / Zhuoying Li
 * Alon Chitayat / Leslie Lin
 
 **Or Post Separately**
