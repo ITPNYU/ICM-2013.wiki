@@ -29,3 +29,9 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Monique Saunders [Monster](http://www.moniquenaoumitp.com/?page_id=30)
 * Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
 * Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
+
+
+---------------------------
+## Week 2
+Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+
