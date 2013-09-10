@@ -28,4 +28,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Leslie Lin
 * Monique Saunders [Monster](http://www.moniquenaoumitp.com/?page_id=30)
 * Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
-* Zhuoying Li
+* Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
