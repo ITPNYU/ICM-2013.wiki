@@ -15,7 +15,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 * Amelia Winger-Bearskin -- [first assignment](http://www.inventioninbrooklyn.com/?cat=3).
 * Dimelsa A Medina -- [Week 1- Elephant](http://www.dimelsamedina.com/ITP/).
-* Woonyung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
 * Michelle Lin -- [Week 1: Geometric Bloom](http://www.whatthebagel.com/2013/09/09/week-1-geometric-bloom/).
 * Alon Chitayat -- [Week 1- NYC Skyline](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
@@ -27,6 +26,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Saki Hayashi
 * Seiya Kobayashi
 * Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
-* WoonYung Choi
+* WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * Yu Ji 
 * Leslie Lin
