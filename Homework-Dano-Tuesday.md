@@ -36,14 +36,14 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
 
 **Post Together**
-* Dana Reginiano- Alejandro Puentes
-* Vicci Ho -Clio Davis
-* Kyle Greenberg - Kate Sukpisan --
-* Jeff Ong --Corey Boling
-* Billy Dang --Justin Restauri
-* Claire Kearney-Volpe -Monique Saunders
-* Yiyang Liang - Zhuoying Li
-* Alon Chitayat - Leslie Lin
+* Dana Reginiano / Alejandro Puentes
+* Vicci Ho  / Clio Davis
+* Kyle Greenberg / Kate Sukpisan --
+* Jeff Ong / Corey Boling
+* Billy Dang / Justin Restauri
+* Claire Kearney / Volpe -Monique Saunders
+* Yiyang Liang / Zhuoying Li
+* Alon Chitayat / Leslie Lin
 
 **Or Post Separately**
 * Dana Reginiano- 
