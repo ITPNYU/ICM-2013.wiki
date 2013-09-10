@@ -16,16 +16,6 @@
     - As an exercise, try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/Traditional%20GUI).  Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?  
     - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
 
-* Karam : Sharang
-* Laura : Caitlin
-* Brian : Sam
-* Adarsh, Aaron
-* Kate, Jason
-* Pamela, John
-* Karen, Eamon
-* Michael, Federico
-* Rucha, Salem
-* Xinyi, Gladys
 
 ---------------------------
 ## Week 1
@@ -53,3 +43,13 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Salem Almansoori -- [Perlin-noise Polygon Stacks](http://www.rbknrbkn.com/workandprogress/?p=22)
 * Xinyi Deng -- [Me](http://www.dforxinyi.com/?p=6)
 * Eamon O'Connor -- [Detention!](http://www.eamonabraham.com/?p=13)
+* Karam, Sharang
+* Laura, Caitlin
+* Brian, Sam
+* Adarsh, Aaron
+* Kate, Jason
+* Pamela, John
+* Karen, Eamon
+* Michael, Federico
+* Rucha, Salem
+* Xinyi, Gladys
