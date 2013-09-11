@@ -39,6 +39,7 @@ Contribute at least 1 question below. (Name optional.)
 * I found it difficult to accurately place arcs on my sketch. This was in part due to the difficulty in mapping out lines without a graph/grid coordinate system and in part because of a long lost knowledge of trigonometry. Is there a resource I can use to refresh this stuff in the context of processing? Also, the image of my sketch is only a screen shot- I could not screen shot the image as precisely as I would have liked.(Sabrina)
 * Yes Sabrina I too am interested to know if there is a way to pinpoint navigational coordinates or otherwise find out the extents and locations of shapes in relation to each other. For instance if I have an arc and want to place a line or any other object touching it is there a way to find the coordinates of the arc besides extrapolating them manually? Snap points would be awesome but I figure it's not possible. (Zoe)
 *Applet publishing, how is this different than the sketch?
+*I understand how to create interactivity going forward with functions like "mousePressed" and keyPressed" however, I was unable to go backwards. Is this something deeper in events, or an inner loop that can be made after a certain number of key presses and/mouse mouse clicks? (Rena)
 
 ### Add Your Homework
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
