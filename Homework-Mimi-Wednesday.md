@@ -34,7 +34,8 @@ Contribute at least 1 question below. (Name optional.)
 [Resonate / talks] (http://resonate.io/main/category/talk/)
 (Nevena)
 * Will we get into writing functions next class? Does anyone else find the list of instructions style difficult to follow? Are there web tools for understanding Processing's coordinate system? (Joelle)
-* I was wondering how to properly rotate ellipses. I tried to do so in my homework but without success. (Devin)
+* I was wondering how to properly rotate ellipses. I tried to do so in my homework but without success. (Devin) 
+* I second Devin's question. I found [this] (http://criticalzero.co.uk/code-examples-for-rotation-in-processing-js) but I think he's only rotating rectangles, still with ellipseMode(Center) shouldn't the rotate() work? Also, I'm still working on it, but I don't think I'll be able to figure out how to post my javascript sketch on my blog. I can get it working locally, but am failing to get it on the blog. (Aankit)
 
 
 ### Add Your Homework
