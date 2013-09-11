@@ -43,3 +43,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
 * Danqing Wang -- [pixel myself](https://www.dropbox.com/home/victoria?select=victoria.pde)
 * Batu Sayici -- [Giant Spider Crane of Death](http://http://batusayici.com/?p=32)
+* Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
