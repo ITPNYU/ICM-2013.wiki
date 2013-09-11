@@ -17,7 +17,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
 * Michelle Lin -- [Week 1: Geometric Bloom](http://www.whatthebagel.com/2013/09/09/week-1-geometric-bloom/).
 * Alon Chitayat -- [Week 1- NYC Skyline](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
-* David Tracy -- [Week 1- Self Portrait](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
+* David Tracy -- [Week 1- Self Portrait](http://www.davidptracy.com/?p=55).
 * Alejandra Medina -- [Week 1 - Elephant](http://www.dimelsamedina.com/ITP/portfolio-posts/new/).
 * Roy Park  -- [Week 1- OOF](http://www.roynyc.com/?cat=2).
 * Kristina Budelis- [Week 1-Cat!](http://www.kristinabudelis.com/i-programmed-a-cat/)
