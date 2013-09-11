@@ -47,7 +47,7 @@ Contribute at least 1 question below. (Name optional.)
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
 * Aankit: [View Blog] (http://www.aantiks.com/category/icm)
 * Allison:[View Sketch: catman](http://www.allisonye.com/icm/wp-content/uploads/2013/09/catman.png) | [Download Code: Dropbox](https://www.dropbox.com/sh/sww36v8lsk9fvoz/IEvXjvZk5Y)
-* Chinazo:
+* Chinazo: [View Blog] (http://aspaceforsound.com/itpblog) | [Download Code: Dropbox] (https://www.dropbox.com/sh/9pvo2uuztql1bej/PEH6SSVWzz)
 * Devin: [View Sketch: Jungle Cat](http://www.speakofthedevin.com/icmweek01/) | [Download Code: Dropbox] (https://www.dropbox.com/s/wf4fgg9rf6dkenb/Homework_Week_1_v1.pde)
 * Hellyn: [View Sketch: Machine] (http://www.hellyn.com/?page_id=23) | [Download Code: Dropbox] (https://www.dropbox.com/s/oru8oxm9914zhiv/Hellyn_Sketch_091013.pde)
 * Hongeun:
