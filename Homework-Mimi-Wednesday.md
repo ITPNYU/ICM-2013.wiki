@@ -44,7 +44,7 @@ Contribute at least 1 question below. (Name optional.)
 * Allison:[View Sketch: catman](http://www.allisonye.com/icm/wp-content/uploads/2013/09/catman.png) | [Download Code: Dropbox](https://www.dropbox.com/sh/sww36v8lsk9fvoz/IEvXjvZk5Y)
 * Chinazo:
 * Devin: [View Sketch: Jungle Cat](http://www.speakofthedevin.com/icmweek01/) | [Download Code: Dropbox] (https://www.dropbox.com/s/wf4fgg9rf6dkenb/Homework_Week_1_v1.pde)
-* Hellyn: [View Sketch: Machine] (http://www.hellyn.com/?page_id=23)
+* Hellyn: [View Sketch: Machine] (http://www.hellyn.com/?page_id=23) | [Download Code: Dropbox] (https://www.dropbox.com/s/oru8oxm9914zhiv/Hellyn_Sketch_091013.pde)
 * Hongeun:
 * Jake: [View Sketch: Bird] (http://jakeontheinternet.com/ICM/Week1/Bird) | [Download Code: Dropbox] 
 (https://www.dropbox.com/s/m5qnloi330qhsbh/Bird.pde)
