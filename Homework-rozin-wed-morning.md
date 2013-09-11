@@ -9,6 +9,30 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Week 2 pairs
+"Amanda Gelb" <ag4288@nyu.edu>,
+"Arielle Hein" <aeh437@nyu.edu>,
+"Chrisanthy Surya" <crs506@nyu.edu>,
+"Edwin Reed-Sanchez" <elr210@nyu.edu>,
+"Eojin Chae" <ec1958@nyu.edu>,
+"Isioma Azu" <ioa213@nyu.edu>,
+"Jacob Wasserman" <jrw458@nyu.edu>,
+"Jinyi Fu" <jf2685@nyu.edu>,
+"Jung Min Hong" <jmh810@nyu.edu>,
+"Megan Studer" <mcs694@nyu.edu>,
+"Neil Solomon" <nss274@nyu.edu>,
+"Neil Solomon" <nss274@nyu.edu>,
+"Qingyuan Chen" <qc359@nyu.edu>,
+"Tan Ma" <tm1947@nyu.edu>,
+"Yu Hu" <yh1300@nyu.edu>
+
+
+
+
+
+
+
+
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
