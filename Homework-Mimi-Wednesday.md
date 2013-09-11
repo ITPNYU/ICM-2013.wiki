@@ -53,7 +53,7 @@ Contribute at least 1 question below. (Name optional.)
 * Jake: [View Sketch: Bird] (http://jakeontheinternet.com/ICM/Week1/Bird) | [Download Code: Dropbox] 
 (https://www.dropbox.com/s/m5qnloi330qhsbh/Bird.pde)
 * Jerllin: [View Sketch: My Medium of Expression] (http://www.jerllin.com/?p=15) | [Download Code: Dropbox] (https://www.dropbox.com/s/hwmsnd2n0t13mbk/guitar_body.pde)
-* Joelle: [View Blog](http://flowersandatin.com/2013/09/ICM-BUG.html) | [Download Code: Dropbox](https://www.dropbox.com/s/idfxpzm5ue8he6c/Joelle_FirstSketch.pde)
+* Joelle: [View Blog](http://flowersandatin.com/icm/ICM-BUG.html) | [Download Code: Dropbox](https://www.dropbox.com/s/idfxpzm5ue8he6c/Joelle_FirstSketch.pde)
 * Nevena: [View Blog] (http://nevaneva.net/category/itp/icm/) | [Download Code: Dropbox](https://www.dropbox.com/sh/aismgn203qfqif1/i7cXqiYdsE)
 * Sabrina: [View Sketch: Hypnotic Pikachu] (http://www.itpadventures.com/icm) | [Download Code: Dropbox](https://www.dropbox.com/sh/0ahmlhchbdykef9/MRbk4oNxZG/Sketch1.pde)
 * Sisa:
