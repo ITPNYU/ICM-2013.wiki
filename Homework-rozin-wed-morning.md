@@ -53,4 +53,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Luna Chen --[Luna's Cat] --(http://chenqingyuan.me/itp/week1-2d-screen-drawing/)
 * Eozin Che -- [Portrait of Smiling Girl](http://www.eozinche.com/?p=8). [Dropbox](https://www.dropbox.com/s/iur1kb42vtt9hzi/week1_eozin.pde)
 * Isi Azu --[Mini Bear] --(http://isiazu.com/archives/16)
-* Arielle Hein -- [Record Player](http://www.coloringchaos.cc/2-dsketch/) [Dropbox](https://www.dropbox.com/sh/4b2kaqivbkrht35/5gXKu_nAcz).
+* Arielle Hein -- [Record Player].(http://www.coloringchaos.cc/2-dsketch/) [Dropbox](https://www.dropbox.com/sh/4b2kaqivbkrht35/5gXKu_nAcz).
