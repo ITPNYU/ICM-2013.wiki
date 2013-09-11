@@ -39,7 +39,8 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alejandra Medina / Sharon De La Cruz 
 * Roy Park / Kristina Budelis
 * Maximo Sica / WoonYung Choi 
-* Seiya Kobayashi / Saki Hayashi /Amelia Winger-Bearskin 
+* Seiya Kobayashi / Saki Hayashi 
+* Tessa Ndiaye /Amelia Winger-Bearskin 
 
 **Or Post Seperately**
 
