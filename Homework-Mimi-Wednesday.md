@@ -36,7 +36,7 @@ Contribute at least 1 question below. (Name optional.)
 * Will we get into writing functions next class? Does anyone else find the list of instructions style difficult to follow? Are there web tools for understanding Processing's coordinate system? (Joelle)
 * I was wondering how to properly rotate ellipses. I tried to do so in my homework but without success. (Devin) 
 * I second Devin's question. I found [this] (http://criticalzero.co.uk/code-examples-for-rotation-in-processing-js) but I think he's only rotating rectangles, still with ellipseMode(Center) shouldn't the rotate() work? Also, I'm still working on it, but I don't think I'll be able to figure out how to post my javascript sketch on my blog. I can get it working locally, but am failing to get it on the blog. (Aankit)
-
+* I found it difficult to accurately place arcs on my sketch. This was in part due to the difficulty in mapping out lines without a graph/grid coordinate system and in part because of a long lost knowledge of trigonometry. Is there a resource I can use to refresh this stuff in the context of processing? Also, the image of my sketch is only a screen shot- I could not screen shot the image as precisely as I would have liked.(Sabrina)
 
 ### Add Your Homework
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
@@ -51,7 +51,7 @@ Contribute at least 1 question below. (Name optional.)
 * Jerllin: [View Sketch: My Medium of Expression] (http://www.jerllin.com/?p=15) | [Download Code: Dropbox] (https://www.dropbox.com/s/hwmsnd2n0t13mbk/guitar_body.pde)
 * Joelle: [View Blog](http://flowersandatin.com/2013/09/ICM-BUG.html) | [Download Code: Dropbox](https://www.dropbox.com/s/idfxpzm5ue8he6c/Joelle_FirstSketch.pde)
 * Nevena: [View Blog] (http://nevaneva.net/category/itp/icm/) | [Download Code: Dropbox](https://www.dropbox.com/sh/aismgn203qfqif1/i7cXqiYdsE)
-* Sabrina:[View Sketch: Hypnotic Pikachu] (http://www.itpadventures.com/icm) | [Download Code: Dropbox](https://www.dropbox.com/sh/0ahmlhchbdykef9/MRbk4oNxZG/Sketch1.pde)
+* Sabrina: [View Sketch: Hypnotic Pikachu] (http://www.itpadventures.com/icm) | [Download Code: Dropbox](https://www.dropbox.com/sh/0ahmlhchbdykef9/MRbk4oNxZG/Sketch1.pde)
 * Sisa:
 * Zander: [VIEW SKETCH: SELF PORTRAIT] (http://www.zanderwhitehurst.com/ITP/?cat=11)
 * Zoe:
