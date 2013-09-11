@@ -42,3 +42,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Rodrigo Narciso -- [Nature](http://www.rodrigonarciso.com.br/blog/icm-1/)
 * Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
 * Danqing Wang -- [myself](https://www.dropbox.com/home/victoria?select=victoria.pde)
+* Batu Sayici -- [Giant Spider Crane of Death](http://http://batusayici.com/?p=32)
