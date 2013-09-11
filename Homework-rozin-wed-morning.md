@@ -20,3 +20,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Meg Studer --[Interior Landscapes (which may be a bit off topic)] (http://www.specious-space.org/processing-portrait/). [Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk1)
 * Tan Ma -- [My Dog](http://www.mamatantan.com/?p=24).
 * Edwin Reed-Sanchez -- [Aliking Monster](http://itp.junglebrains.com/assignment-1-v-2/).
+* Luna Chen --[Luna's Cat] --(http://chenqingyuan.me/itp/week1-2d-screen-drawing/)
