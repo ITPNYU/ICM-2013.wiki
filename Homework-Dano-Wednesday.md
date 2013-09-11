@@ -27,3 +27,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
 * WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * Yu Ji -- [Week 1- A Miserable Crab](http://yuji2015.net/itp/icm-01-a-miserable-crab/)
+* Saki Hayashi -- [assignment_week01](http://www.sakihayashi.net/?p=23)
