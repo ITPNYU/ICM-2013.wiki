@@ -9,6 +9,28 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Week 2 pairs
+*"Alina Balean" <ab4218@nyu.edu>,
+"Batu Sayici" <bs736@nyu.edu>,
+
+*"Bing Huang" <bh865@nyu.edu>,
+"Daniel Melancon" <dpm346@nyu.edu>,
+
+*"Danqing Wang" <dw1545@nyu.edu>, 
+"Eamon O'Connor" <eao280@nyu.edu>,
+
+*"Eunjin Kim" <ek1920@nyu.edu>,
+"Hsiang-Ying Yu" <hyy228@nyu.edu>,
+
+*"Kina Smith" <kbs323@nyu.edu>,
+"Ran Mo" <rm3599@nyu.edu>,
+
+*"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,
+"Sheri Manson" <sm5234@nyu.edu>,
+"Susanne Forchheimer" <csf305@nyu.edu>
+
+
+
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 * Danny Rozin -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).  [Dropbox](https://www.dropbox.com/sh/6udsb94bue34nrn/DzvM81qz6y)
