@@ -17,7 +17,8 @@
 "Daniel Melancon" <dpm346@nyu.edu>,
 
 *"Danqing Wang" <dw1545@nyu.edu>, 
-"Eamon O'Connor" <eao280@nyu.edu>,
+"Yu, Hsiang-Ying"
+
 
 *"Eunjin Kim" <ek1920@nyu.edu>,
 "Hsiang-Ying Yu" <hyy228@nyu.edu>,
@@ -28,6 +29,7 @@
 *"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,
 "Sheri Manson" <sm5234@nyu.edu>,
 "Susanne Forchheimer" <csf305@nyu.edu>
+
 
 
 
