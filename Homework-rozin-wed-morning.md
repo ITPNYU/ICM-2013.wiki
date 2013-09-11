@@ -21,4 +21,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Tan Ma -- [My Dog](http://www.mamatantan.com/?p=24).
 * Edwin Reed-Sanchez -- [Aliking Monster](http://itp.junglebrains.com/assignment-1-v-2/).
 * Luna Chen --[Luna's Cat] --(http://chenqingyuan.me/itp/week1-2d-screen-drawing/)
-* Eozin Che --[Portrait of Smiling Girl](http://www.eozinche.com/?p=8).[Dropbox](https://www.dropbox.com/s/iur1kb42vtt9hzi/week1_eozin.pde)
+* Eozin Che -- [Portrait of Smiling Girl](http://www.eozinche.com/?p=8). [Dropbox](https://www.dropbox.com/s/iur1kb42vtt9hzi/week1_eozin.pde)
