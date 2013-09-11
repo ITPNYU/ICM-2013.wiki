@@ -40,6 +40,7 @@ Contribute at least 1 question below. (Name optional.)
 * Yes Sabrina I too am interested to know if there is a way to pinpoint navigational coordinates or otherwise find out the extents and locations of shapes in relation to each other. For instance if I have an arc and want to place a line or any other object touching it is there a way to find the coordinates of the arc besides extrapolating them manually? Snap points would be awesome but I figure it's not possible. (Zoe)
 *Applet publishing, how is this different than the sketch?
 * I understand how to create interactivity going forward with functions like "mousePressed" and keyPressed" however, I was unable to go backwards. Is this something deeper in events, or an inner loop that can be made after a certain number of key presses and/mouse mouse clicks? (Rena)
+* Also had a bit of an issue understanding arcs. I was trying to figure out how to create an arc/curve for lower part of the circle but was unable to find a solution. I did a search and found a sample code for creating an upper half of a circle: arc(105, 35, 50, 50, -PI, 0);  // upper half of circle. But couldn't seem to work out how to inverse that shape. (Hellyn)
 
 ### Add Your Homework
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
