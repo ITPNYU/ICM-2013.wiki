@@ -9,6 +9,16 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+
+## Week 2
+Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Start by working in pairs (according to list below).  You can post together or break off and complete the assignment individually.
+* Michelle, Ziv
+* Clara, Jiwon
+* Benjamin, Julia
+* Inpyo, Uttam
+* Fletcher, Diana
+* Kelly, TK, Adrian
+
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
 
@@ -26,4 +36,3 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * TK --
 * Uttam --
 * Ziv --
-
