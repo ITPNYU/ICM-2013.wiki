@@ -41,5 +41,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Dan Melancon -- [Monster wearing hat](http://www.danmelancon.com/icm/week-1-homework/)
 * Rodrigo Narciso -- [Nature](http://www.rodrigonarciso.com.br/blog/icm-1/)
 * Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
-* Danqing Wang -- [myself](https://www.dropbox.com/home/victoria?select=victoria.pde)
+* Danqing Wang -- [pixel myself](https://www.dropbox.com/home/victoria?select=victoria.pde)
 * Batu Sayici -- [Giant Spider Crane of Death](http://http://batusayici.com/?p=32)
