@@ -54,7 +54,7 @@ Contribute at least 1 question below. (Name optional.)
 * Sabrina: [View Sketch: Hypnotic Pikachu] (http://www.itpadventures.com/icm) | [Download Code: Dropbox](https://www.dropbox.com/sh/0ahmlhchbdykef9/MRbk4oNxZG/Sketch1.pde)
 * Sisa:
 * Zander: [VIEW SKETCH: SELF PORTRAIT] (http://www.zanderwhitehurst.com/ITP/?cat=11)
-* Zoe: [View Sketch] (http://zklogan.net/blog/icm-2/first-processing/)
+* Zoe: [View Sketch] (http://zklogan.net/blog/icm-2/first-processing/) [Download Code: Dropbox] (https://www.dropbox.com/s/wjoleio7mzokrjq/sketch_0911_first_circle.pde)
 
 ### Links from Class
 * [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
