@@ -42,5 +42,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Rodrigo Narciso -- [Nature](http://www.rodrigonarciso.com.br/blog/icm-1/)
 * Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
 * Danqing Wang -- [pixel](https://www.dropbox.com/home/victoria?select=victoria.pde)
-* Batu Sayici -- [Giant Spider Crane of Death](http://http://batusayici.com/?p=32)
+* Batu Sayici -- [Giant Spider Crane of Death](http://batusayici.com/?p=32)
 * Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
