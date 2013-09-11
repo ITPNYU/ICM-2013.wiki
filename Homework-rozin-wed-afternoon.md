@@ -44,3 +44,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Danqing Wang -- [pixel](http://www.wangdanqing.com/?p=4)
 * Batu Sayici -- [Giant Spider Crane of Death](http://batusayici.com/?p=32)
 * Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
+* Ran Mo--  [8-bit](http://www.ranmoo.com/?p=182)
