@@ -21,9 +21,38 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Roy Park  -- [Week 1- OOF](http://www.roynyc.com/?cat=2).
 * Kristina Budelis- [Week 1-Cat!](http://www.kristinabudelis.com/i-programmed-a-cat/)
 * Maximo Sica - [Primitive self portrait](http://babelbubble.com/?p=23).
-* Saki Hayashi
 * Seiya Kobayashi [Week 1: portrait](http://s5884.com/itp/2013/09/10/drawing-a-portrait-on-processing/).
 * Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
 * WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * Yu Ji -- [Week 1- A Miserable Crab](http://yuji2015.net/itp/icm-01-a-miserable-crab/)
 * Saki Hayashi -- [assignment_week01](http://www.sakihayashi.net/?p=23)
+
+
+## Week 2
+
+**Assignment**: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
+
+**Post Together**
+
+* John Choi / Michelle Lin 
+* David Tracy / Yu Ji 
+* Alejandra Medina / Sharon De La Cruz 
+* Roy Park / Kristina Budelis
+* Maximo Sica / WoonYung Choi 
+* Seiya Kobayashi / Saki Hayashi /Amelia Winger-Bearskin 
+
+**Or Post Seperately**
+
+* Amelia Winger-Bearskin 
+* John Choi 
+* Michelle Lin 
+* David Tracy
+* Alejandra Medina 
+* Roy Park  
+* Kristina Budelis
+* Maximo Sica 
+* Seiya Kobayashi 
+* Sharon De La Cruz 
+* WoonYung Choi 
+* Yu Ji 
+* Saki Hayashi 
