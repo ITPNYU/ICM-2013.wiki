@@ -17,4 +17,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Jinyi Fu -- [Mason in 2D](http://www.ginnyfu.com/?p=6).
 * Amanda Gelb -- [The Code Scream: A Self Portrait In Abstract] http://www.amandagelbitp.com/intro-to-computational-media/
 * Neil Solomon -- [Instagram Skyline](http://neilsolomon.me/itp/?p=15). [Dropbox](https://www.dropbox.com/sh/g7wzcxqb8s902e8/u0G5R_rSdI)
-* Meg Studer --[Interior Landscapes (which may be a bit off topic)] (http://www.specious-space.org/processing-portrait/) [Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk1)
+* Meg Studer --[Interior Landscapes (which may be a bit off topic)] (http://www.specious-space.org/processing-portrait/). [Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk1)
