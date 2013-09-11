@@ -40,3 +40,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Rosalie Yu -- [Midnight in Brooklyn](http://www.rosalieyu.com/wp-content/uploads/2013/09/Midnight-Brooklyn.png)
 * Dan Melancon -- [Monster wearing hat](http://www.danmelancon.com/icm/week-1-homework/)
 * Rodrigo Narciso -- [Nature](http://www.rodrigonarciso.com.br/blog/icm-1/)
+* Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
