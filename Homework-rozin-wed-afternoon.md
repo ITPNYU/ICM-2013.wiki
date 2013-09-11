@@ -45,4 +45,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Batu Sayici -- [Giant Spider Crane of Death](http://batusayici.com/?p=32)
 * Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
 * Ran Mo--  [8-bit](http://www.ranmoo.com/?p=182)
-*Eunjin Kim -- [Nature](http://www.eu-nice.macsny.com)
+
+*Eunjin Kim -- [None](http://www.eu-nice.macsny.com)
