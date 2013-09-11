@@ -51,7 +51,7 @@ Contribute at least 1 question below. (Name optional.)
 * Jerllin: [View Sketch: My Medium of Expression] (http://www.jerllin.com/?p=15) | [Download Code: Dropbox] (https://www.dropbox.com/s/hwmsnd2n0t13mbk/guitar_body.pde)
 * Joelle: [View Blog](http://flowersandatin.com/2013/09/ICM-BUG.html) | [Download Code: Dropbox](https://www.dropbox.com/s/idfxpzm5ue8he6c/Joelle_FirstSketch.pde)
 * Nevena: [View Blog] (http://nevaneva.net/category/itp/icm/) | [Download Code: Dropbox](https://www.dropbox.com/sh/aismgn203qfqif1/i7cXqiYdsE)
-* Sabrina:
+* Sabrina:[View Sketch: Hypnotic Pikachu] (http://www.itpadventures.com/icm) | [Download Code: Dropbox](https://www.dropbox.com/sh/0ahmlhchbdykef9/MRbk4oNxZG/Sketch1.pde)
 * Sisa:
 * Zander: [VIEW SKETCH: SELF PORTRAIT] (http://www.zanderwhitehurst.com/ITP/?cat=11)
 * Zoe:
