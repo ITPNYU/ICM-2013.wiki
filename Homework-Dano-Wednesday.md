@@ -44,7 +44,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 **Or Post Seperately**
 
-* Amelia Winger-Bearskin 
+* Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi 
 * Michelle Lin 
 * David Tracy
