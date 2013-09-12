@@ -10,7 +10,7 @@
 ---------------------------
 ## Week 2
 * DO
-   - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX, mouseY, width, height, random(). Try using variables to change colors over time.
+   - Create an animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX, mouseY, width, height, random(). Try using variables to change colors over time.
 
 * READ AND WATCH:
    - [WATCH VIDEOS](http://icm.shiffman.net/): 5.0 to 6.6
