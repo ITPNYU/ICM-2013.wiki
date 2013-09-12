@@ -27,7 +27,7 @@
 "Megan Studer" <mcs694@nyu.edu>,
 
 *"Neil Solomon" <nss274@nyu.edu>,
-"Hongeun Jung"<hj766@nyu.edu>,
+"Hongeun Jung"<hailey.jung@nyu.edu>,
 
 
 *"Qingyuan Chen" <qc359@nyu.edu>,
