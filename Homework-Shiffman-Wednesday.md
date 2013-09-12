@@ -26,7 +26,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Michelle -- [Neurons](http://www.michellechandra.com/processing/drawingneurons/)
 * Clara -- [Dandelions] (http://cjsantamaria.wordpress.com/2013/09/10/dandelion-via-processing/)
 * Jiwon -- [An orchid] (http://www.jiwonyoonworks.com/?p=29)
-* Adrian --
+* Adrian -- [Rotation](http://www.sasitp.com/?cat=2)
 * Benjamin --
 * Diana --
 * Fletcher -- [Skein, Tubes](http://www.fletcherlearns.com/icm)
