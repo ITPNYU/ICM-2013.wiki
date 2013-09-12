@@ -34,5 +34,5 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Julia --
 * Kelly --
 * TK --
-* Uttam -- [Hello World] (http://utt.am/blog/2013/09/11/icm-hello-world/)
+* Uttam -- [Hello World!] (http://utt.am/blog/2013/09/11/icm-hello-world/)
 * Ziv --
