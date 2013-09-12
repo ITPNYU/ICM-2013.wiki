@@ -8,6 +8,20 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
 ---------------------------
+## Week 2
+* DO
+   - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX, mouseY, width, height, random(). Try using variables to change colors over time.
+
+* READ AND WATCH:
+   - [WATCH VIDEOS](http://icm.shiffman.net/): 5.0 to 6.6
+    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com).
+    - Chapters 4-5 from [Getting Started with Processing]
+
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* 
+
+---------------------------
 ## Week 1
 * SET UP:
    - [Downloading Processing 2.0](http://www.processing.org/download/) 
