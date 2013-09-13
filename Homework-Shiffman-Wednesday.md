@@ -32,7 +32,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Jiwon -- [An orchid] (http://www.jiwonyoonworks.com/?p=29)
 * Adrian -- [Rotation](http://www.sasitp.com/?cat=2)
 * Benjamin --
-* Diana --
+* Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
 * Fletcher -- [Skein, Tubes](http://www.fletcherlearns.com/icm)
 * Inpyo Chang --
 * Julia --
