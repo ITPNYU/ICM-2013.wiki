@@ -17,7 +17,7 @@
 "Daniel Melancon" <dpm346@nyu.edu>,
 
 *"Danqing Wang" <dw1545@nyu.edu>, 
-"Yu, Hsiang-Ying"
+"Chin-Hsuan Wu" <chw323@nyu.edu>,
 
 
 *"Eunjin Kim" <ek1920@nyu.edu>,
