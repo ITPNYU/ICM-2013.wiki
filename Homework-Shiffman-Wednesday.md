@@ -11,7 +11,7 @@
 ---------------------------
 
 ## Week 2
-Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Start by working in pairs (according to list below).   You can post together or break off and complete the assignment individually.
+Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Start by working in pairs (according to list below).   You can post together or break off and complete the assignment individually.  If you are stuck, here are some ideas.
 
 1. Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? A circle that spirals around the window?  How could user interaction affect the shape's motion?
 2. Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week2-exercises/random%20paintings).  
