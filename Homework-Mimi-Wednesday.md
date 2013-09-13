@@ -75,6 +75,7 @@ Contribute at least 1 question below. (Name optional.)
 * Also had a bit of an issue understanding arcs. I was trying to figure out how to create an arc/curve for lower part of the circle but was unable to find a solution. I did a search and found a sample code for creating an upper half of a circle: arc(105, 35, 50, 50, -PI, 0);  // upper half of circle. But couldn't seem to work out how to inverse that shape. (Hellyn)
 * Why is the term "void" used? (Devin)
 * What is coffeescript mode? (Jake)
+* If the Draw function does not know the variable that is declared in Setup function, how can it know the Weight and Height that are also declared in Setup function? (Neva)
 
 ### Add Your Homework
 * Mimi: [View Sketch: Blue Circle](http://icm.degreesofchance.co/ICM-Fall-2013/Week-1/Circle/index.html) | [Download Code: Dropbox](https://www.dropbox.com/sh/64y0i0m7jebwbkq/pMzfOzqg8i)
