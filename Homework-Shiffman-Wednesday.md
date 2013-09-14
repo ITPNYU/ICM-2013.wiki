@@ -35,7 +35,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
 * Fletcher -- [Skein, Tubes](http://www.fletcherlearns.com/icm)
 * Inpyo Chang --
-* Julia --
+* Julia -- [Running Woman](http://www.juliasbetablog.com/?cat=2)
 * Kelly --
 * TK --
 * Uttam -- [Hello World!] (http://utt.am/blog/2013/09/11/icm-hello-world/)
