@@ -36,7 +36,7 @@ Contribute a question!
 * Nevena: 
 * Sabrina: 
 * Sisa:
-* Zander: file:///Users/alexanderwhitehurst/Desktop/TAXI/web-export/index.html 
+* Zander: <a href="url">http://www.zanderwhitehurst.com/ITP/?p=129 </a>
 * Zoe: 
 
 ---------------------------
