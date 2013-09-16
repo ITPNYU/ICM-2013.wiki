@@ -17,7 +17,7 @@ In general this week, you should work with rule-based animation, motion, and int
 4. Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
 5. Invent your own exercise related to animation and interaction.
 
-* Karam, Sharang
+* [Karam](http://www.byunnnn.com/?p=106), Sharang
 * Laura, Caitlin
 * Brian, Sam
 * Adarsh, Aaron
