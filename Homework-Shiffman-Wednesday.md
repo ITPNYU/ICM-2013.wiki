@@ -20,7 +20,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Clara, Jiwon
 * Benjamin, Julia
 * Inpyo, Uttam
-* Fletcher, Diana[Raindrops](http://www.dianacreates.com/?p=31)
+* Fletcher, Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
 * Kelly, TK, Adrian
 
 ## Week 1
