@@ -49,4 +49,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
 * Ran Mo--  [8-bit](http://www.ranmoo.com/?p=182)
 * Eunjin Kim -- [None](http://www.eu-nice.macsny.com)
-* Sabrina Osmany--[Hypnotic Pikachu](http://www.itpadventures.com/icm
+* Sabrina Osmany -- [Hypnotic Pikachu](http://www.itpadventures.com/icm)
