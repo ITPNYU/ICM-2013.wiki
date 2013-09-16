@@ -20,7 +20,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Clara, Jiwon
 * Benjamin, Julia
 * Inpyo, Uttam
-* Fletcher, Diana
+* Fletcher, Diana[Raindrops](http://www.dianacreates.com/?p=31)
 * Kelly, TK, Adrian
 
 ## Week 1
@@ -32,7 +32,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Jiwon -- [An orchid] (http://www.jiwonyoonworks.com/?p=29)
 * Adrian -- [Rotation](http://www.sasitp.com/?cat=2)
 * Benjamin --
-* Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
+* Diana -- 
 * Fletcher -- [Skein, Tubes](http://www.fletcherlearns.com/icm)
 * Inpyo Chang --
 * Julia -- [Running Woman](http://www.juliasbetablog.com/?cat=2)
