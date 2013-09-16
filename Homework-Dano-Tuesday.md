@@ -52,7 +52,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Kyle Greenberg -- 
 * Alejandro Puentes --
 * Kate Sukpisan -- 
-* Jeff Ong -- 
+* Jeff Ong -- [It's raining](127.0.0.1:54198).
 * Billy Dang -- 
 * Claire Kearney-Volpe --
 * Corey Boling --
