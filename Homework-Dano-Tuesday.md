@@ -36,7 +36,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
 
 **Post Together**
-* Dana Reginiano / Alejandro Puentes
+* Dana Reginiano / Alejandro Puentes - [Samba Boy] (http://www.itping.wordpress.com/icm/)
 * Vicci Ho  / Clio Davis - [animated fishies](http://www.vicciho.com/icm-week-2-animated-fishies/).
 * Kyle Greenberg / Corey Boling
 * Yiyang Liang/ Kate Sukpisan 
