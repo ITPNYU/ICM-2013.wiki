@@ -37,7 +37,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 
 **Post Together**
 * Dana Reginiano / Alejandro Puentes
-* Vicci Ho  / Clio Davis
+* Vicci Ho  / Clio Davis - [animated fishies](http://www.vicciho.com/icm-week-2-animated-fishies/).
 * Kyle Greenberg / Corey Boling
 * Yiyang Liang/ Kate Sukpisan 
 * Billy Dang / Justin Restauri
