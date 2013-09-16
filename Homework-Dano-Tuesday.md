@@ -51,7 +51,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Clio Davis --
 * Kyle Greenberg -- 
 * Alejandro Puentes --
-* Kate Sukpisan -- [Can you feel the love tonight?] (http://www.katevisuth.net/can-you-feel-the-love-tonight/).
+* Kate Sukpisan -- [Can you feel the love tonight?] (http://www.katevisuth.net/can-you-feel-the-love-tonight/)
 * Jeff Ong -- [It's raining](http://127.0.0.1:54198).
 * Billy Dang -- 
 * Claire Kearney-Volpe --
