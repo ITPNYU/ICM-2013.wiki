@@ -33,7 +33,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Kate Sukpisan -- [Can you feel the love tonight?] (http://www.katevisuth.net/can-you-feel-the-love-tonight/)
 * Jeff Ong -- [It's raining](http://www.jffng.com/ITP/Processing/91713/).
 * Billy Dang -- [Dancing Cube](http://ifiwerericher.com/2013/09/17/icm_wk2_mousex-mousey-sketch/)
-* Claire Kearney-Volpe --
+* Claire Kearney-Volpe --[Black Skies Are Going To Clear Up!](http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling -- [Jaws] (http://cjb418.wix.com/nyuitp#!week-2-code/c1mya)
 * Justin Restauri -- 
 * Leslie Lin
