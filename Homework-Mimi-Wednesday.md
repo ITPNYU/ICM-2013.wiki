@@ -22,7 +22,14 @@
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* 
+* I may be getting ahead of myself here, but I keep wondering if there's a way to set a range of numbers for parameters besides random
+
+     example:
+     float lineColor;
+     lineColor = random(80-250);
+
+Now let's say I want to use mouseX to allow the user to change the color of something, or frameRate of  the program. For each of those, the screensize may exceed the maximum value allowed (250 for color) or the maximum value the program can feasibly handle (in the case of frameRate). Is there a way I can set limits on mouseX or a simple way to use variables convert the mouseX input into something usable? (Devin)
+*
 
 ### Add Your Homework
 * Aankit: 
