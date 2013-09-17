@@ -30,6 +30,9 @@ Contribute a question!
 
 Now let's say I want to use mouseX to allow the user to change the color of something, or frameRate of  the program. For each of those, the screensize may exceed the maximum value allowed (250 for color) or the maximum value the program can feasibly handle (in the case of frameRate). Is there a way I can set limits on mouseX or a simple way to use variables convert the mouseX input into something usable? (Devin)
 *
+* Good afternoon! I had good fun working with the if/else function and in reading I noticed the "for" slip in. I think I have got to grips with it but would be good to have clarity. (Zander)
+* Apologies for asking but how on earth do I whack my code onto my blog so it appears instead of uploading a record of it? (Zander)
+* How can we add text i.e to generate score/time? (Zander)
 
 ### Add Your Homework
 * Aankit: 
