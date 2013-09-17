@@ -18,7 +18,7 @@ In general this week, you should work with rule-based animation, motion, and int
 5. Invent your own exercise related to animation and interaction.
 
 * [Karam](http://www.byunnnn.com/?p=106), Sharang
-* Laura, Caitlin
+* Laura, [Caitlin](http://www.phasesofsputnik.com/blog/?p=50)
 * [Brian, Sam] (http://lav.io/2013/09/prisms/)
 * Adarsh, [Aaron](http://www.ambientisotopy.com/?cat=3)
 * Kate, Jason
