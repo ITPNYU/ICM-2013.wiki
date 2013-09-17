@@ -25,6 +25,7 @@
 
 *"Jung Min Hong" <jmh810@nyu.edu>,
 "Megan Studer" <mcs694@nyu.edu>,
+[Ice Trade...] (http://www.specious-space.org/ice-trade-ice-melt-messy-code/). [Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk2)
 
 *"Neil Solomon" <nss274@nyu.edu>,
 "Hongeun Jung"<hailey.jung@nyu.edu>,
