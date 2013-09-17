@@ -8,6 +8,19 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+## Week 3
+
+* Laura, Karam
+* Sharang, Brian
+* Sam, Aaron
+* Adarsh, Jason
+* Kate, Pamela
+* Caitlin, Karen
+* Eamon, Federico
+* Michael, Rucha
+* Salem, Xinyi
+* Gladys, John
+
 ## Week 2
 In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs according to the wiki.  Can you divide an idea into two parts and combine those parts?  You can post together or break off and complete the assignment individually.
 
