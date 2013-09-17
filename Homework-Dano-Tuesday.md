@@ -76,11 +76,12 @@ Invent your own exercise related to animation and interaction.
 **Post Together**
 Kyle/ Monique
 Dana / Leslie
-Billy / Alexjandro
+Billy / Alejandro
 Vicci /Kate
 Jeff / Yiyang
 Joy / Alon
 Justin / Clio
+Corey /Claire
 
 
 **Or Post Separately**
@@ -99,4 +100,4 @@ Justin / Clio
 * Leslie Lin
 * Monique Saunders 
 * Yiyang Liang --
-* Zhuoying Li-- 
+* Joy Li-- 
