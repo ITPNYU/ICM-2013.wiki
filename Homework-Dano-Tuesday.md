@@ -52,7 +52,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Kyle Greenberg -- [The Dude Abides] (http://www.kgitp.com/?p=136)
 * Alejandro Puentes -- [Interactive NG] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- [Can you feel the love tonight?] (http://www.katevisuth.net/can-you-feel-the-love-tonight/)
-* Jeff Ong -- [It's raining](http://127.0.0.1:54198).
+* Jeff Ong -- [It's raining](http://www.jffng.com/ITP/Processing/91713/).
 * Billy Dang -- [Dancing Cube](http://ifiwerericher.com/2013/09/17/icm_wk2_mousex-mousey-sketch/)
 * Claire Kearney-Volpe --
 * Corey Boling -- [Jaws] (http://cjb418.wix.com/nyuitp#!week-2-code/c1mya)
