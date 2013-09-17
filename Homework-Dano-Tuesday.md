@@ -58,6 +58,6 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Corey Boling --
 * Justin Restauri -- 
 * Leslie Lin
-* Monique Saunders 
+* Monique Saunders [Week2](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- 
 * Zhuoying Li-- 
