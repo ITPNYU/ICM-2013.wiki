@@ -22,7 +22,8 @@
 
 *"Eunjin Kim" <ek1920@nyu.edu>,
 "Hsiang-Ying Yu" <hyy228@nyu.edu>,
-
+-- [THE END](https://vimeo.com/74681845), [Rainbow](https://vimeo.com/74681490) 
+ 
 *"Kina Smith" <kbs323@nyu.edu>,
 "Ran Mo" <rm3599@nyu.edu>,
 
