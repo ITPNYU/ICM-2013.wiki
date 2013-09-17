@@ -21,7 +21,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * Laura, [Caitlin](http://www.phasesofsputnik.com/blog/?p=50)
 * [Brian, Sam] (http://lav.io/2013/09/prisms/)
 * Adarsh, [Aaron](http://www.ambientisotopy.com/?cat=3)
-* Kate, [Jason](http://www.itp.jasonsigal.cc/icm-week-2/)
+* [Kate](http://make.kategodwin.com/tagged/icm), [Jason](http://www.itp.jasonsigal.cc/icm-week-2/)
 * Pamela, [John](http://www.jefarrell.com/itp/?p=54)
 * Karen, Eamon
 * Michael, Federico
