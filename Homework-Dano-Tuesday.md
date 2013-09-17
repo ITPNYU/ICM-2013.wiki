@@ -71,14 +71,14 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 
 
 **Post Together**
-Kyle/ Monique
-Dana / Leslie
-Billy / Alejandro
-Vicci /Kate
-Jeff / Yiyang
-Joy / Alon
-Justin / Clio
-Corey /Claire
+* Kyle/ Monique
+* Dana / Leslie
+* Billy / Alejandro
+* Vicci /Kate
+* Jeff / Yiyang
+* Joy / Alon
+* Justin / Clio
+* Corey /Claire
 
 
 **Or Post Separately**
