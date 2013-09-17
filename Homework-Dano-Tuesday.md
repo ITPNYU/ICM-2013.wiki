@@ -8,28 +8,6 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
----------------------------
-## Week 1
-Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
-
-
-* Dana Reginiano- [Conos](http://danareginiano.com/?p=22)
-* Vicci Ho -- [Figure with a soccer ball!](http://www.vicciho.com/icm-week-1-basic-drawing/).
-* Clio Davis -- [Fox head](http://www.cysdavis.com/?p=14) and [here too](http://127.0.0.1:62101/).
-* Kyle Greenberg -- [Chester, The Monster] (http://www.kgitp.com/?p=93)
-* Alejandro Puentes -- [Homework 1] (http://itping.wordpress.com/icm/) 
-* Kate Sukpisan -- [Flowers] (http://www.katevisuth.net/week-1-create-your-own-screen-drawing-with-processing/) 
-* Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
-* Billy Dang -- [Whaley] (http://ifiwerericher.com/2013/09/09/processing_primitive-shapes-excercise/)  
-* Alon Chitayat -- [Week 1- NYC Skyline](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
-* Claire Kearney-Volpe --[Toon Self] (http://ckvitp.blogspot.com/p/icm.html)
-* Corey Boling --[Geometric Dog] (http://cjb418.wix.com/nyuitp#!icm/c1rvo)
-* Justin Restauri -- [S.O.S., Diver Down & Dark Side of the Moon] (http://justinr.me/?p=31)
-* Leslie Lin -[Moonrise (kingdom?)](http://www.leslieslin.com/?p=90)
-* Monique Saunders [Monster](http://www.moniquenaoumitp.com/fine-art/icm/)
-* Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
-* Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
-
 
 ---------------------------
 ## Week 2
@@ -61,3 +39,25 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Monique Saunders [Week2](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- 
 * Zhuoying Li-- [Ball Game](http://www.joyliatitp.com/?p=34)
+
+---------------------------
+## Week 1
+Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+
+
+* Dana Reginiano- [Conos](http://danareginiano.com/?p=22)
+* Vicci Ho -- [Figure with a soccer ball!](http://www.vicciho.com/icm-week-1-basic-drawing/).
+* Clio Davis -- [Fox head](http://www.cysdavis.com/?p=14) and [here too](http://127.0.0.1:62101/).
+* Kyle Greenberg -- [Chester, The Monster] (http://www.kgitp.com/?p=93)
+* Alejandro Puentes -- [Homework 1] (http://itping.wordpress.com/icm/) 
+* Kate Sukpisan -- [Flowers] (http://www.katevisuth.net/week-1-create-your-own-screen-drawing-with-processing/) 
+* Jeff Ong -- ["Logical" art] (http://www.jffng.com/ITP/why-draw-things-in-paint-when-you-can-use-code-instead/) 
+* Billy Dang -- [Whaley] (http://ifiwerericher.com/2013/09/09/processing_primitive-shapes-excercise/)  
+* Alon Chitayat -- [Week 1- NYC Skyline](http://itp.animishmish.com/itp/2013/09/09/icm-homework-01/).
+* Claire Kearney-Volpe --[Toon Self] (http://ckvitp.blogspot.com/p/icm.html)
+* Corey Boling --[Geometric Dog] (http://cjb418.wix.com/nyuitp#!icm/c1rvo)
+* Justin Restauri -- [S.O.S., Diver Down & Dark Side of the Moon] (http://justinr.me/?p=31)
+* Leslie Lin -[Moonrise (kingdom?)](http://www.leslieslin.com/?p=90)
+* Monique Saunders [Monster](http://www.moniquenaoumitp.com/fine-art/icm/)
+* Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
+* Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
