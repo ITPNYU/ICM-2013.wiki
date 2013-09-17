@@ -35,7 +35,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Billy Dang -- [Dancing Cube](http://ifiwerericher.com/2013/09/17/icm_wk2_mousex-mousey-sketch/)
 * Claire Kearney-Volpe --[Black Skies Are Going To Clear Up!](http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling -- [Jaws] (http://cjb418.wix.com/nyuitp#!week-2-code/c1mya)
-* Justin Restauri -- [Trafalgar Square(s)] http://justinr.me/?p=86
+* Justin Restauri -- [Trafalgar Square(s)] (http://justinr.me/?p=86)
 * Leslie Lin
 * Monique Saunders [Week2](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- [passing](http://www.openprocessing.org/sketch/109984) & [noise](http://www.openprocessing.org/sketch/110037)
