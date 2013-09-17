@@ -45,7 +45,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 **Or Post Seperately**
 
 * Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
-* John Choi 
+* John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
 * Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
 * David Tracy
 * Alejandra Medina 
