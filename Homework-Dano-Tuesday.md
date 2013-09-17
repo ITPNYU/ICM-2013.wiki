@@ -74,6 +74,13 @@ Invent your own exercise related to animation and interaction.
 
 
 **Post Together**
+Kyle/ Monique
+Dana / Leslie
+Billy / Alexjandro
+Vicci /Kate
+Jeff / Yiyang
+Joy / Alon
+Justin / Clio
 
 
 **Or Post Separately**
