@@ -62,3 +62,29 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Monique Saunders [Monster](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
 * Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
+
+
+---------------------------
+## Week 3
+Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
+
+**Post Together**
+
+
+**Or Post Separately**
+* Alon Chitayat 
+* Dana Reginiano- 
+* Vicci Ho --
+* Clio Davis --
+* Kyle Greenberg --
+* Alejandro Puentes --
+* Kate Sukpisan -- 
+* Jeff Ong -- 
+* Billy Dang -- 
+* Claire Kearney-Volpe --
+* Corey Boling -- 
+* Justin Restauri -- 
+* Leslie Lin
+* Monique Saunders 
+* Yiyang Liang --
+* Zhuoying Li-- 
