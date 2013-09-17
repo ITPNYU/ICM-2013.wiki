@@ -37,7 +37,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Justin Restauri -- 
 * Leslie Lin
 * Monique Saunders [Week2](http://www.moniquenaoumitp.com/fine-art/icm/)
-* Yiyang Liang -- 
+* Yiyang Liang -- [passing](http://www.openprocessing.org/sketch/109984) & [noise](http://www.openprocessing.org/sketch/110037)
 * Zhuoying Li-- [Ball Game](http://www.joyliatitp.com/?p=34)
 
 ---------------------------
