@@ -43,7 +43,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Billy Dang / Justin Restauri
 * Claire Kearney / Volpe -Monique Saunders
 * Jeff Ong  / Zhuoying Li
-* Alon Chitayat / Leslie Lin
+* Alon Chitayat / Leslie Lin - [Carnival](http://itp.animishmish.com/itp/2013/09/17/homework-02-co-work-with-lin-leslie/)
 
 **Or Post Separately**
 * Dana Reginiano- 
