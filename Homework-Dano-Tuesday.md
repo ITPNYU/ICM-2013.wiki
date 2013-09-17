@@ -55,7 +55,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Jeff Ong -- [It's raining](http://127.0.0.1:54198).
 * Billy Dang -- [Dancing Cube](http://ifiwerericher.com/2013/09/17/icm_wk2_mousex-mousey-sketch/)
 * Claire Kearney-Volpe --
-* Corey Boling --
+* Corey Boling -- [Jaws] (http://cjb418.wix.com/nyuitp#!week-2-code/c1mya)
 * Justin Restauri -- 
 * Leslie Lin
 * Monique Saunders [Week2](http://www.moniquenaoumitp.com/fine-art/icm/)
