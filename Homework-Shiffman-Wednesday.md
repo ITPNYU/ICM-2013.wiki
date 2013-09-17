@@ -21,7 +21,8 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Benjamin, Julia
 * Inpyo, Uttam
 * Fletcher, Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
-* Kelly, TK, Adrian
+* Kelly, TK, Adrian -- 
+  a) Adrian's Sunset: http://www.sasitp.com/?p=57
 
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
