@@ -19,7 +19,7 @@ In general this week, you should work with rule-based animation, motion, and int
 
 * [Karam](http://www.byunnnn.com/?p=106), Sharang
 * Laura, Caitlin
-* Brian, Sam
+* [Brian, Sam] (http://lav.io/2013/09/prisms/)
 * Adarsh, Aaron
 * Kate, Jason
 * Pamela, John
