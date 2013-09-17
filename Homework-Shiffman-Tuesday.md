@@ -25,7 +25,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * Pamela, [John](http://www.jefarrell.com/itp/?p=54)
 * Karen, Eamon
 * Michael, Federico
-* Rucha, Salem
+* Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
 * Xinyi, Gladys
 
 ## Week 1
