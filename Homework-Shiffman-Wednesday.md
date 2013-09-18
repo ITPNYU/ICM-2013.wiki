@@ -19,7 +19,8 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Michelle -- [Painterly Effects](http://www.michellechandra.com/processing/generative-art/), Ziv --
 * Clara --, Jiwon --
 * Benjamin --, Julia --
-* Inpyo --, Uttam --
+* Inpyo --, 
+* Uttam -- [Random Painting](http://localhost:4000/blog/2013/09/18/random-painting/)
 * Fletcher --, Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
 * Kelly --, TK --, Adrian -- [Sunset](http://www.sasitp.com/?p=57)
 
