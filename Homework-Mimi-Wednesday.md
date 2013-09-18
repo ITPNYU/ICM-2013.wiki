@@ -34,7 +34,7 @@ Contribute a question!
 * I was really hoping to establish a range of coordinates so that whenever a mouse hovered over a specific ellipse that I was using as petals that it would change color. I was working on it until the very last minute,  but I was not successful. Any thoughts? (Sisa)
 
 ### Add Your Homework
-* Aankit: [View Sketch: Birth of the Universe?] (http://aantiks.com/sketches/universe/index.html) | [Code] (https://www.dropbox.com/s/nhvqfoxfvws7khc/galaxies.pde)
+* Aankit: [View Sketch: Birth of the Universe?] (http://aantiks.com/sketches/universe/index.html) [View Sketch: Magic Wand] (http://aantiks.com/sketches/magicwand/index.html) | [Code] (https://www.dropbox.com/s/nhvqfoxfvws7khc/galaxies.pde)
 * Allison:[View Sketch: shooting stars](http://www.allisonye.com/icm/?p=20) | [Download Code: Dropbox](https://www.dropbox.com/s/csnxrkb6d69bbit/shootingstars.pde)
 * Rena: 
 * Devin: [View Sketch: Rain v3] (http://www.speakofthedevin.com/icmweek02/) | [Download Code: Dropbox] (https://www.dropbox.com/s/22v2o86lfou75p2/Rain_v3.pde)
