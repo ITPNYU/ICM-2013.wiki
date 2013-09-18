@@ -42,7 +42,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Seiya Kobayashi / Saki Hayashi 
 * Tessa Ndiaye /Amelia Winger-Bearskin 
 
-**Or Post Seperately**
+**Or Post Separately**
 
 * Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
@@ -51,7 +51,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Alejandra Medina 
 * Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi 
-* Sharon De La Cruz 
+* Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
 * WoonYung Choi 
 * Yu Ji 
 * Saki Hayashi 
