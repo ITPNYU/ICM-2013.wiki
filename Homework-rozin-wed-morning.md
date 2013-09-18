@@ -16,7 +16,7 @@
 *"Chrisanthy Surya" <crs506@nyu.edu>, -- [Bouncing Suns & Rays of Circles](http://www.alilsegue.com/?p=113).
 "Edwin Reed-Sanchez" <elr210@nyu.edu>,
 
-*"Eojin Chae" <ec1958@nyu.edu>, -- [Dancing Monkey in a Crazy World](http://isiazu.com/?p=96)[ ***Dropbox***](https://www.dropbox.com/l/sum7yDPa2Mvrkqwk1fMI98)
+*"Eojin Chae" <ec1958@nyu.edu>, -- [Dancing Monkey in a Crazy World](http://isiazu.com/?p=96)  [***Dropbox***](https://www.dropbox.com/l/sum7yDPa2Mvrkqwk1fMI98)
  -- "Isioma Azu" <ioa213@nyu.edu>,
 
 
