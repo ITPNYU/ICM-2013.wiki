@@ -16,7 +16,7 @@
 
 * John Choi / Michelle Lin 
 * David Tracy / Yu Ji 
-* Alejandra Medina / Sharon De La Cruz [CAT] (http://www.dimelsamedina.com/ITP/portfolio-posts/clickme/)
+* Alejandra Medina / Sharon De La Cruz -- [CAT] (http://www.dimelsamedina.com/ITP/portfolio-posts/clickme/)
 * Roy Park / Kristina Budelis [Oof, Animated] (http://www.kristinabudelis.com/animating-oof/)
 * Maximo Sica / WoonYung Choi -- [Rescuing unborn brother] (http://www.woonyungchoi.com/itpblog/?p=172)
 * Seiya Kobayashi / Saki Hayashi 
@@ -28,7 +28,7 @@
 * John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
 * Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
 * David Tracy -- [A Great Wave] (http://www.davidptracy.com/?p=89)
-* Alejandra Medina 
+* Alejandra Medina -- [CAT] (http://www.dimelsamedina.com/ITP/portfolio-posts/clickme/)
 * Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi -- [Surfing Pikachu] (http://s5884.com/itp/2013/09/18/surfing-pikachu-with-processing/)
 * Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
