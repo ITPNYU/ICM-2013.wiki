@@ -45,7 +45,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Dan Melancon -- [Monster wearing hat](http://www.danmelancon.com/icm/week-1-homework/)
 * Rodrigo Narciso -- [Nature](http://www.rodrigonarciso.com.br/blog/icm-1/)
 * Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
-* Danqing Wang -- [pixel](http://www.wangdanqing.com/?p=4)
+* Danqing Wang -- [pinball](http://www.wangdanqing.com/?p=98)
 * Batu Sayici -- [Giant Spider Crane of Death](http://batusayici.com/?p=32)
 * Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
 * Ran Mo--  [8-bit](http://www.ranmoo.com/?p=182)
