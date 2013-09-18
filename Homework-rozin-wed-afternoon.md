@@ -31,7 +31,7 @@
 *"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,  - [Colors poetry] (http://www.rodrigonarciso.com.br/blog/action-mouse-and-sound/)
 "Sheri Manson" <sm5234@nyu.edu>,
 "Susanne Forchheimer" <csf305@nyu.edu>
-*"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](https://https://vimeo.com/74789510)
+*"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](http://www.itpadventures.com/icm)
 
 "Tan Ma" <tm1947@nyu.edu>,[My Dog 2](http://mamatantan.com/?p=88)
 
