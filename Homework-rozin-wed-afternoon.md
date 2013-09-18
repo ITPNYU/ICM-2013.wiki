@@ -30,7 +30,7 @@
 *"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,
 "Sheri Manson" <sm5234@nyu.edu>,
 "Susanne Forchheimer" <csf305@nyu.edu>
-
+*"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](https://https://vimeo.com/74789510)
 
 
 
