@@ -41,7 +41,7 @@ Now let's say I want to use mouseX to allow the user to change the color of some
 * Devin: 
 * Hellyn: 
 * Jake: 
-* Jerllin: [View Sketch: Processing Pains](http://jerllin.com/ICM/HW2/web-export/index.html)
+* Jerllin: [View Sketch: Processing Pains](http://www.jerllin.com/?p=22)
 * Joelle: 
 * Nevena: 
 * Sisa:
