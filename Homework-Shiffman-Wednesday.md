@@ -10,6 +10,14 @@
 
 ---------------------------
 
+## Week 3
+* Michelle, Diana
+* Kelly,TK
+* Clara, Benjamin
+* Jiwon, Julia
+* Adrian, Ziv
+* Inpyo, Uttam, Fletcher
+
 ## Week 2
 Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Start by working in pairs (according to list below).   You can post together or break off and complete the assignment individually.  If you are stuck, here are some ideas.
 
