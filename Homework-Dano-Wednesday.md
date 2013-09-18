@@ -32,7 +32,7 @@
 * Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi -- [Surfing Pikachu] (http://s5884.com/itp/2013/09/18/surfing-pikachu-with-processing/)
 * Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
-* Tessa Ndiaye [Midnightblue](http://tessandiaye.wordpress.com/?p=12&preview=true)
+* Tessa Ndiaye [Midnightblue](http://tessandiaye.wordpress.com/2013/09/18/23/)
 * Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
 * Saki Hayashi [abstract drawings](http://www.sakihayashi.net/?p=182)
 
