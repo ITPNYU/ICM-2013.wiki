@@ -31,7 +31,7 @@
 "Hongeun Jung"<hailey.jung@nyu.edu>,
 
 
-*"Qingyuan Chen" <qc359@nyu.edu>,
+*"Qingyuan Chen" <qc359@nyu.edu>-[http://chenqingyuan.me/itp/week2-animation-drawing/],
 "Tan Ma" <tm1947@nyu.edu>,
 
 
