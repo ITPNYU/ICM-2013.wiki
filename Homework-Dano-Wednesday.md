@@ -67,21 +67,21 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * John Choi / Michelle Lin 
 * David Tracy / Yu Ji 
 * Alejandra Medina / Sharon De La Cruz 
-* Roy Park / Kristina Budelis [Oof, Animated] (http://www.kristinabudelis.com/animating-oof/)
-* Maximo Sica / WoonYung Choi -- [Rescuing unborn brother] (http://www.woonyungchoi.com/itpblog/?p=172)
+* Roy Park / Kristina Budelis 
+* Maximo Sica / WoonYung Choi -- 
 * Seiya Kobayashi / Saki Hayashi 
 * Tessa Ndiaye /Amelia Winger-Bearskin 
 
 **Or Post Separately**
 
-* Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
-* John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
-* Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
-* David Tracy -- [A Great Wave] (http://www.davidptracy.com/?p=89)
+* Amelia Winger-Bearskin --
+* John Choi -- 
+* Michelle Lin -- 
+* David Tracy -- 
 * Alejandra Medina 
-* Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
-* Seiya Kobayashi -- [Surfing Pikachu] (http://s5884.com/itp/2013/09/18/surfing-pikachu-with-processing/)
-* Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
+* Roy Park  
+* Seiya Kobayashi -- 
+* Sharon De La Cruz- 
 * WoonYung Choi 
-* Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
-* Saki Hayashi [abstract drawings](http://www.sakihayashi.net/?p=182)
+* Yu Ji --
+* Saki Hayashi 
