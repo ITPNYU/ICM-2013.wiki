@@ -56,3 +56,32 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Saki Hayashi -- [assignment_week01](http://www.sakihayashi.net/?p=23)
 
 
+---------------------------
+## Week 3
+Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
+
+
+**Post Together**
+
+* John Choi / Michelle Lin 
+* David Tracy / Yu Ji 
+* Alejandra Medina / Sharon De La Cruz 
+* Roy Park / Kristina Budelis [Oof, Animated] (http://www.kristinabudelis.com/animating-oof/)
+* Maximo Sica / WoonYung Choi -- [Rescuing unborn brother] (http://www.woonyungchoi.com/itpblog/?p=172)
+* Seiya Kobayashi / Saki Hayashi 
+* Tessa Ndiaye /Amelia Winger-Bearskin 
+
+**Or Post Separately**
+
+* Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
+* John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
+* Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
+* David Tracy -- [A Great Wave] (http://www.davidptracy.com/?p=89)
+* Alejandra Medina 
+* Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
+* Seiya Kobayashi -- [Surfing Pikachu] (http://s5884.com/itp/2013/09/18/surfing-pikachu-with-processing/)
+* Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
+* WoonYung Choi 
+* Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
+* Saki Hayashi [abstract drawings](http://www.sakihayashi.net/?p=182)
