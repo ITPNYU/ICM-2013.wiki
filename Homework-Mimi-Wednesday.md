@@ -45,7 +45,7 @@ Contribute a question!
 * Nevena:  [View Sketch ](http://nevaneva.net/2013/09/18/week-2/) | [Download Sketch](https://www.dropbox.com/home/ICM-2013/Week-2/nevena/lowrider_week2)
 * Sisa:
 * Zander: <a href="url">http://www.zanderwhitehurst.com/ITP/?p=129 </a>
-* Zoe: 
+* Zoe: [Download Sketch](https://www.dropbox.com/home/ICM/Zoe/ball_and_lamp)
 
 ---------------------------
 ## Week 1
