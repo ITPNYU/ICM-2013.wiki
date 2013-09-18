@@ -49,9 +49,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
 * David Tracy
 * Alejandra Medina 
-* Roy Park  
-* Kristina Budelis
-* Maximo Sica 
+* Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi 
 * Sharon De La Cruz 
 * WoonYung Choi 
