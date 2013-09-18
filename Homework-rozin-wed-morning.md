@@ -20,7 +20,7 @@
  -- "Isioma Azu" <ioa213@nyu.edu>,
 
 
-*"Jinyi Fu" <jf2685@nyu.edu> &"Yu Hu" <yh1300@nyu.edu> --[Teamwork: Happy Halloween!](http://www.yuhu2015itper.com/?page_id=125).
+*"Jinyi Fu" <jf2685@nyu.edu> &"Yu Hu" <yh1300@nyu.edu> --[Teamwork: Happy Halloween!](http://www.yuhu2015itper.com/?page_id=125).[Dropbox](https://www.dropbox.com/sh/zsz0daqaxtugefd/ZoBX_2fcRf)
 
 *"Jung Min Hong" <jmh810@nyu.edu>,[Pac Man] (http://reginahjm.wordpress.com/2013/09/18/icm_2week_pacman/)
 "Megan Studer" <mcs694@nyu.edu>,
@@ -56,4 +56,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Eozin Che -- [Portrait of Smiling Girl](http://www.eozinche.com/?p=8). [Dropbox](https://www.dropbox.com/s/iur1kb42vtt9hzi/week1_eozin.pde)
 * Isi Azu --[Mini Bear] --(http://isiazu.com/archives/16)
 * Arielle Hein -- [Record Player].(http://www.coloringchaos.cc/2-dsketch/) [Dropbox](https://www.dropbox.com/sh/4b2kaqivbkrht35/5gXKu_nAcz).
-* Yu HU -- [Logo].(http://www.yuhu2015itper.com/?page_id=9) [Dropbox]
+* Yu HU -- [Logo].(http://www.yuhu2015itper.com/?page_id=9) [Dropbox](https://www.dropbox.com/sh/377rv5813nutlnb/r3XtcF1B4f).
