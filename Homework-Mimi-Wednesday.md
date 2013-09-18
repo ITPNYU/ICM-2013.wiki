@@ -36,7 +36,7 @@ Contribute a question!
 * Rena: 
 * Devin: 
 * Hellyn: 
-* Jake: [View Sketch: Day and Night](http://jakeontheinternet.com/ICM/Week2/day_n_night/)
+* Jake: [View Sketch: Day and Night](http://jakeontheinternet.com/ICM/Week2/day_n_night/) | 
 [Download Sketch](https://www.dropbox.com/home/ICM-2013/Week-2/Jake)
 * Jerllin: [View Sketch: Processing Pains](http://www.jerllin.com/?p=22)
 * Joelle: [Download Sketch](https://www.dropbox.com/home/ICM-2013/Joelle_SecondSketch)
