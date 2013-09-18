@@ -26,8 +26,8 @@
 "Megan Studer" <mcs694@nyu.edu>,
 [Ice Trade...] (http://www.specious-space.org/ice-trade-ice-melt-messy-code/). [Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk2)
 
-*"Neil Solomon" <nss274@nyu.edu>,
-"Hongeun Jung"<hailey.jung@nyu.edu>,
+*"Neil Solomon" <nss274@nyu.edu>, 
+"Hongeun Jung"<hailey.jung@nyu.edu>, [Hidden Message] (http://neilsolomon.me/itp/?p=35). [Dropbox] (https://www.dropbox.com/s/kn4xnwqilmhp6u9/Neil_Haylee_ICM.pde)
 
 
 *"Qingyuan Chen" <qc359@nyu.edu>-[http://chenqingyuan.me/itp/week2-animation-drawing/],
