@@ -16,7 +16,7 @@
 
 * John Choi / Michelle Lin 
 * David Tracy / Yu Ji 
-* Alejandra Medina / Sharon De La Cruz 
+* Alejandra Medina / Sharon De La Cruz [CAT] (http://www.dimelsamedina.com/ITP/portfolio-posts/clickme/)
 * Roy Park / Kristina Budelis [Oof, Animated] (http://www.kristinabudelis.com/animating-oof/)
 * Maximo Sica / WoonYung Choi -- [Rescuing unborn brother] (http://www.woonyungchoi.com/itpblog/?p=172)
 * Seiya Kobayashi / Saki Hayashi 
