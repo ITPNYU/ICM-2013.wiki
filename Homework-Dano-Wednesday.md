@@ -50,7 +50,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * David Tracy -- [A Great Wave] (http://www.davidptracy.com/?p=89)
 * Alejandra Medina 
 * Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
-* Seiya Kobayashi 
+* Seiya Kobayashi -- [Surfing Pikachu] (http://s5884.com/itp/2013/09/18/surfing-pikachu-with-processing/)
 * Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
 * WoonYung Choi 
 * Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
