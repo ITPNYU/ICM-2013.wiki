@@ -8,26 +8,6 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
----------------------------
-## Week 1
-Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
-
-
-* Amelia Winger-Bearskin -- [first assignment](http://www.inventioninbrooklyn.com/?cat=3).
-* John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
-* Michelle Lin -- [Week 1: Geometric Bloom](http://www.whatthebagel.com/2013/09/09/week-1-geometric-bloom/).
-* David Tracy -- [Week 1- Self Portrait](http://www.davidptracy.com/?p=55).
-* Alejandra Medina -- [Week 1 - Elephant](http://www.dimelsamedina.com/ITP/portfolio-posts/new/).
-* Roy Park  -- [Week 1- OOF](http://www.roynyc.com/?cat=2).
-* Kristina Budelis- [Week 1-Cat!](http://www.kristinabudelis.com/i-programmed-a-cat/)
-* Maximo Sica - [Primitive self portrait](http://babelbubble.com/?p=23).
-* Seiya Kobayashi [Week 1: portrait](http://s5884.com/itp/2013/09/10/drawing-a-portrait-on-processing/).
-* Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
-* WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
-* Yu Ji -- [Week 1- A Miserable Crab](http://yuji2015.net/itp/icm-01-a-miserable-crab/)
-* Saki Hayashi -- [assignment_week01](http://www.sakihayashi.net/?p=23)
-
-
 ## Week 2
 
 **Assignment**: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
@@ -55,3 +35,24 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * WoonYung Choi 
 * Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
 * Saki Hayashi [abstract drawings](http://www.sakihayashi.net/?p=182)
+
+---------------------------
+## Week 1
+Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+
+
+* Amelia Winger-Bearskin -- [first assignment](http://www.inventioninbrooklyn.com/?cat=3).
+* John Choi -- [Week 1- Pattern](http://www.j-namuchoi.com/?cat=4).
+* Michelle Lin -- [Week 1: Geometric Bloom](http://www.whatthebagel.com/2013/09/09/week-1-geometric-bloom/).
+* David Tracy -- [Week 1- Self Portrait](http://www.davidptracy.com/?p=55).
+* Alejandra Medina -- [Week 1 - Elephant](http://www.dimelsamedina.com/ITP/portfolio-posts/new/).
+* Roy Park  -- [Week 1- OOF](http://www.roynyc.com/?cat=2).
+* Kristina Budelis- [Week 1-Cat!](http://www.kristinabudelis.com/i-programmed-a-cat/)
+* Maximo Sica - [Primitive self portrait](http://babelbubble.com/?p=23).
+* Seiya Kobayashi [Week 1: portrait](http://s5884.com/itp/2013/09/10/drawing-a-portrait-on-processing/).
+* Sharon De La Cruz -- [Week 1 - "Lenox"](http://itp.unoseistres.com/?p=24)
+* WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
+* Yu Ji -- [Week 1- A Miserable Crab](http://yuji2015.net/itp/icm-01-a-miserable-crab/)
+* Saki Hayashi -- [assignment_week01](http://www.sakihayashi.net/?p=23)
+
+
