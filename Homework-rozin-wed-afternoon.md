@@ -27,7 +27,7 @@
 *"Kina Smith" <kbs323@nyu.edu>,
 "Ran Mo" <rm3599@nyu.edu>,
 
-*"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,
+*"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,  - [color poetry] (http://www.rodrigonarciso.com.br/blog/action-mouse-and-sound/)
 "Sheri Manson" <sm5234@nyu.edu>,
 "Susanne Forchheimer" <csf305@nyu.edu>
 *"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](https://https://vimeo.com/74789510)
