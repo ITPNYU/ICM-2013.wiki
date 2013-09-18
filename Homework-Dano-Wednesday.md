@@ -84,6 +84,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Roy Park  
 * Seiya Kobayashi -- 
 * Sharon De La Cruz- 
+* Maximo Sica 
 * WoonYung Choi 
 * Yu Ji --
 * Saki Hayashi 
