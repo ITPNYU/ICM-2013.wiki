@@ -31,6 +31,7 @@ Contribute a question!
 * I'm having trouble making cumulatively changing variables. For instance I'd love to sequence events but use the same float acting on the behavior of the previous iteration. A rectangle crossing a boundary and thus triggering other behaviors sequentially. I'm using "if" right now but it seems heavy. (Zoe)
 * If two circles are moving across a frame and the ellipse mode of one is corner but the other is center shouldn't they behave differently when interacting with the extents? Also sizes, a circle of radius 50 will reach the width of a frame faster than one of 10 but they both bounce back at the same time. Is it whichever hits first resetting the loop? (Zoe)
 *My background color is completely different viewed in a web browser in JS then when I created the sketch.  Any ideas?
+* I was really hoping to establish a range of coordinates so that whenever a mouse hovered over a specific ellipse that I was using as petals that it would change color. I was working on it until the very last minute,  but I was not successful. Any thoughts? (Sisa)
 
 ### Add Your Homework
 * Aankit: [View Sketch: Birth of the Universe?] (http://aantiks.com/sketches/universe/index.html) | [Code] (https://www.dropbox.com/s/nhvqfoxfvws7khc/galaxies.pde)
