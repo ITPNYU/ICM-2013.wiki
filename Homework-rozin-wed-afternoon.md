@@ -32,7 +32,7 @@
 "Sheri Manson" <sm5234@nyu.edu>,(CTU_CPU_Animation: http://bit.ly/1dpDGW9)
 "Susanne Forchheimer" <csf305@nyu.edu> (dropbox PaintSonic : http://bit.ly/1a4IjDk)
 
-*"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](http://www.itpadventures.com/icm) [Video] (https://vimeo.com/74789510)
+*"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](http://www.itpadventures.com/icm) | [Video] (https://vimeo.com/74789510)
 
 "Tan Ma" <tm1947@nyu.edu>,[My Dog 2](http://mamatantan.com/?p=88)
 
