@@ -17,7 +17,7 @@
 "Edwin Reed-Sanchez" <elr210@nyu.edu>,
 
 *"Eojin Chae" <ec1958@nyu.edu>, -- [Dancing Monkey in a Crazy World](https://www.dropbox.com/l/sum7yDPa2Mvrkqwk1fMI98)[Dropbox](https://www.dropbox.com/l/sum7yDPa2Mvrkqwk1fMI98)
-"Isioma Azu" <ioa213@nyu.edu>,
+ -- "Isioma Azu" <ioa213@nyu.edu>,
 
 
 *"Jinyi Fu" <jf2685@nyu.edu>,
