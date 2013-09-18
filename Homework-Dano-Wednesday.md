@@ -54,4 +54,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
 * WoonYung Choi 
 * Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
-* Saki Hayashi 
+* Saki Hayashi [abstract drawings](http://www.sakihayashi.net/?p=182)
