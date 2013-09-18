@@ -23,7 +23,7 @@
 *"Jinyi Fu" <jf2685@nyu.edu>,
 "Yu Hu" <yh1300@nyu.edu>
 
-*"Jung Min Hong" <jmh810@nyu.edu>,
+*"Jung Min Hong" <jmh810@nyu.edu>,[Pac Man] (http://reginahjm.wordpress.com/2013/09/18/icm_2week_pacman/)
 "Megan Studer" <mcs694@nyu.edu>,
 [Ice Trade...] (http://www.specious-space.org/ice-trade-ice-melt-messy-code/). [Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk2)
 
