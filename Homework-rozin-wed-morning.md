@@ -31,7 +31,7 @@
 
 
 *"Qingyuan Chen" <qc359@nyu.edu>-[http://chenqingyuan.me/itp/week2-animation-drawing/],
-"Tan Ma" <tm1947@nyu.edu>,
+"Tan Ma" <tm1947@nyu.edu>,[My dog2 (http://mamatantan.com/?p=88).
 
 
 
