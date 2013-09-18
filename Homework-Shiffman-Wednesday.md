@@ -40,4 +40,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Kelly --
 * TK --
 * Uttam -- [Hello World!] (http://utt.am/blog/2013/09/11/icm-hello-world/)
-* Ziv --
+* Ziv -- [Pattern] (http://ziv.bz/wp-content/uploads/2013/09/Ziv_HW_week_1_screenshot.png)
