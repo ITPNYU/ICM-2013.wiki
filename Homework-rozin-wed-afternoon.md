@@ -26,6 +26,7 @@
  
 *"Kina Smith" <kbs323@nyu.edu>,
 "Ran Mo" <rm3599@nyu.edu>,
+-- [Our World](http://kinasmith.com/wk2-homework)
 
 *"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,  - [Colors poetry] (http://www.rodrigonarciso.com.br/blog/action-mouse-and-sound/)
 "Sheri Manson" <sm5234@nyu.edu>,
