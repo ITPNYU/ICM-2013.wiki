@@ -37,7 +37,7 @@ Contribute a question!
 * Allison:[View Sketch: shooting stars](http://www.allisonye.com/icm/?p=20) | [Download Code: Dropbox](https://www.dropbox.com/s/csnxrkb6d69bbit/shootingstars.pde)
 * Rena: 
 * Devin: [View Sketch: Rain v3] (http://www.speakofthedevin.com/icmweek02/) | [Download Code: Dropbox] (https://www.dropbox.com/s/22v2o86lfou75p2/Rain_v3.pde)
-* Hellyn: 
+* Hellyn: [View Sketch: Random] (http://hellyn.com/ICM/week1/web-export/index.html) 
 * Jake: [View Sketch: Day and Night](http://jakeontheinternet.com/ICM/Week2/day_n_night/) | 
 [Download Sketch](https://www.dropbox.com/home/ICM-2013/Week-2/Jake)
 * Jerllin: [View Sketch: Processing Pains](http://www.jerllin.com/?p=22)
