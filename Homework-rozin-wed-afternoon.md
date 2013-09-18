@@ -29,7 +29,7 @@
 -- [Our World](http://kinasmith.com/wk2-homework) [dropbox](http://www.dropbox.com/s/cgzu895vxy6eq97/sketch_animation_130914b.pde)
 
 *"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,  - [Colors poetry] (http://www.rodrigonarciso.com.br/blog/action-mouse-and-sound/)
-"Sheri Manson" <sm5234@nyu.edu>,
+"Sheri Manson" <sm5234@nyu.edu>,(CTU_CPU_Animation: http://bit.ly/1dpDGW9)
 "Susanne Forchheimer" <csf305@nyu.edu>
 *"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](http://www.itpadventures.com/icm)
 
