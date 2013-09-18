@@ -28,6 +28,7 @@ Contribute a question!
 * How can we add text i.e to generate score/time? (Zander)
 * Is P3D a library that I need to download and install? I thought that there was an option to change modes like the JavaScript/Java/CoffeeScript button, but I guess not?
 * I got an error that says "It looks like you're mixing "active" and "static" modes." How do I correct this? (Devin)
+* I'm having trouble making cumulatively changing variables. For instance I'd love to sequence events but use the same float acting on the behavior of the previous iteration. A rectangle crossing a boundary and thus triggering other behaviors sequentially. I'm using "if" right now but it seems heavy. (Zoe)
 
 ### Add Your Homework
 * Aankit: 
