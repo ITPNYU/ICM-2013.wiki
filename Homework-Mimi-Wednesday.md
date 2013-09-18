@@ -42,7 +42,7 @@ Contribute a question!
 [Download Sketch](https://www.dropbox.com/home/ICM-2013/Week-2/Jake)
 * Jerllin: [View Sketch: Processing Pains](http://www.jerllin.com/?p=22)
 * Joelle: [Download Sketch](https://www.dropbox.com/home/ICM-2013/Joelle_SecondSketch)
-* Nevena: 
+* Nevena: [Download Sketch](https://www.dropbox.com/home/ICM-2013/Week-2/nevena/lowrider_week2)
 * Sisa:
 * Zander: <a href="url">http://www.zanderwhitehurst.com/ITP/?p=129 </a>
 * Zoe: 
