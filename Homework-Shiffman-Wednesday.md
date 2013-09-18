@@ -16,13 +16,12 @@ Assignment: Create a animated application. Start over from scratch and build som
 1. Experiment with motion using a single simple shape. Can you create a [randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2013/blob/master/examples/week2-exercises/motion/nervous_square/nervous_square.pde)). A circle that spirals around the window?  How could user interaction affect the shape's motion?
 2. Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week2-exercises/random%20paintings).  
 
-* Michelle, Ziv
-* Clara, Jiwon
-* Benjamin, Julia
-* Inpyo, Uttam
-* Fletcher, Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
-* Kelly, TK, Adrian -- 
-  a) Adrian's Sunset: http://www.sasitp.com/?p=57
+* Michelle -- , Ziv --
+* Clara --, Jiwon --
+* Benjamin --, Julia --
+* Inpyo --, Uttam --
+* Fletcher --, Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
+* Kelly --, TK --, Adrian -- [Sunset](http://www.sasitp.com/?p=57)
 
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
