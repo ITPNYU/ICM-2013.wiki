@@ -66,13 +66,13 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 
 **Post Together**
 
-* John Choi / Michelle Lin 
-* David Tracy / Yu Ji 
-* Alejandra Medina / Sharon De La Cruz 
-* Roy Park / Kristina Budelis 
-* Maximo Sica / WoonYung Choi -- 
-* Seiya Kobayashi / Saki Hayashi 
-* Tessa Ndiaye /Amelia Winger-Bearskin 
+* Amelia / Alejandra
+* John / Michelle
+* Tracy / Seiya
+* Roy / Tessa 
+* Sharon / Yu
+* Maxi / Saki
+* Kristina / WoonYung
 
 **Or Post Separately**
 
@@ -83,6 +83,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Alejandra Medina 
 * Roy Park  
 * Seiya Kobayashi -- 
+* Kristina Budelis
 * Sharon De La Cruz- 
 * Maximo Sica 
 * WoonYung Choi 
