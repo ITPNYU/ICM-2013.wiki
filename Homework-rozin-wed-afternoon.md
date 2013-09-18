@@ -11,7 +11,7 @@
 ---------------------------
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
-"Batu Sayici" <bs736@nyu.edu>,
+"Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
 
 *"Bing Huang" <bh865@nyu.edu>,
 "Daniel Melancon" <dpm346@nyu.edu>,
