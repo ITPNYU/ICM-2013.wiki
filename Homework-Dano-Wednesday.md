@@ -37,7 +37,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * John Choi / Michelle Lin 
 * David Tracy / Yu Ji 
 * Alejandra Medina / Sharon De La Cruz 
-* Roy Park / Kristina Budelis
+* Roy Park / Kristina Budelis [Oof, Animated] (http://www.kristinabudelis.com/animating-oof/)
 * Maximo Sica / WoonYung Choi -- [Rescuing unborn brother] (http://www.woonyungchoi.com/itpblog/?p=172)
 * Seiya Kobayashi / Saki Hayashi 
 * Tessa Ndiaye /Amelia Winger-Bearskin 
