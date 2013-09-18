@@ -13,7 +13,7 @@
 *"Amanda Gelb" <ag4288@nyu.edu>,
 "Arielle Hein" <aeh437@nyu.edu>,
 
-*"Chrisanthy Surya" <crs506@nyu.edu>,
+*"Chrisanthy Surya" <crs506@nyu.edu>, -- [Bouncing Suns & Rays of Circles](http://www.alilsegue.com/?p=113).
 "Edwin Reed-Sanchez" <elr210@nyu.edu>,
 
 *"Eojin Chae" <ec1958@nyu.edu>,
