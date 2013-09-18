@@ -14,7 +14,7 @@
 "Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
 
 *"Bing Huang" <bh865@nyu.edu>,
-"Daniel Melancon" <dpm346@nyu.edu>,
+"Daniel Melancon" <dpm346@nyu.edu>, [Psychedelic Pong] (http://www.danmelancon.com/icm/icm-week-2-homework-pong/)
 
 *"Danqing Wang" <dw1545@nyu.edu>, 
 "Chin-Hsuan Wu" <chw323@nyu.edu>,
