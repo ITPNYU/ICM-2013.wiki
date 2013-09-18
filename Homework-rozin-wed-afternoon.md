@@ -18,7 +18,7 @@
 
 *"Danqing Wang" <dw1545@nyu.edu>, 
 "Chin-Hsuan Wu" <chw323@nyu.edu>,
-
+-- [THE LINES](http://www.wuchinhsuan.com/blog/?p=23), [PINGPONG](http://www.wangdanqing.com/) 
 
 *"Eunjin Kim" <ek1920@nyu.edu>,
 "Hsiang-Ying Yu" <hyy228@nyu.edu>,
