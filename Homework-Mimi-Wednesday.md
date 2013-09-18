@@ -33,6 +33,7 @@ Now let's say I want to use mouseX to allow the user to change the color of some
 * Good afternoon! I had good fun working with the if/else function and in reading I noticed the "for" slip in. I think I have got to grips with it but would be good to have clarity. (Zander)
 * Apologies for asking but how on earth do I whack my code onto my blog so it appears instead of uploading a record of it? (Zander)
 * How can we add text i.e to generate score/time? (Zander)
+* Is P3D a library that I need to download and install? I thought that there was an option to change modes like the JavaScript/Java/CoffeeScript button, but I guess not?
 
 ### Add Your Homework
 * Aankit: 
@@ -42,7 +43,7 @@ Now let's say I want to use mouseX to allow the user to change the color of some
 * Hellyn: 
 * Jake: 
 * Jerllin: [View Sketch: Processing Pains](http://www.jerllin.com/?p=22)
-* Joelle: 
+* Joelle: [Download Sketch](https://www.dropbox.com/home/ICM-2013/Joelle_SecondSketch)
 * Nevena: 
 * Sisa:
 * Zander: <a href="url">http://www.zanderwhitehurst.com/ITP/?p=129 </a>
