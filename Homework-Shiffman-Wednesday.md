@@ -20,7 +20,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Clara --, Jiwon --
 * Benjamin --, Julia --
 * Inpyo --, 
-* Uttam -- [Random Painting](http://localhost:4000/blog/2013/09/18/random-painting/)
+* Uttam -- [Random Painting](http://utt.am/blog/2013/09/18/random-painting/)
 * Fletcher --, Diana -- [Raindrops](http://www.dianacreates.com/?p=31)
 * Kelly --, TK --, Adrian -- [Sunset](http://www.sasitp.com/?p=57)
 
