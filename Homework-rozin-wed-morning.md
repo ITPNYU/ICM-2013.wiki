@@ -11,7 +11,7 @@
 ---------------------------
 ## Week 2 pairs
 *"Amanda Gelb" <ag4288@nyu.edu>,
-"Arielle Hein" <aeh437@nyu.edu>, -- [Coloring Mondrian](http://www.coloringchaos.cc/coloring-mondrian/) [Dropbox](https://www.dropbox.com/s/k7d6g7tjfhra4se/AHein_ColoringMondrian.pde)
+"Arielle Hein" <aeh437@nyu.edu>, -- [**Coloring Mondrian**](http://www.coloringchaos.cc/coloring-mondrian/), [_Dropbox_](https://www.dropbox.com/s/k7d6g7tjfhra4se/AHein_ColoringMondrian.pde)
 
 *"Chrisanthy Surya" <crs506@nyu.edu>, -- [Bouncing Suns & Rays of Circles](http://www.alilsegue.com/?p=113).
 "Edwin Reed-Sanchez" <elr210@nyu.edu> -- [Mexican Independence](http://itp.junglebrains.com/googly-eyes-mexican-party/) 
