@@ -32,7 +32,7 @@
 "Susanne Forchheimer" <csf305@nyu.edu>
 *"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](https://https://vimeo.com/74789510)
 
-
+"Tan Ma" <tm1947@nyu.edu>,[My Dog 2](http://mamatantan.com/?p=88)
 
 
 ## Week 1
