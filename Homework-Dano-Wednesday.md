@@ -47,7 +47,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
 * Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
-* David Tracy
+* David Tracy -- [A Great Wave] (http://www.davidptracy.com/?p=89)
 * Alejandra Medina 
 * Roy Park  [OOF RAIN] (http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi 
