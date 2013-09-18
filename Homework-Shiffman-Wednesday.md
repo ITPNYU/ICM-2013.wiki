@@ -16,7 +16,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 1. Experiment with motion using a single simple shape. Can you create a [randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2013/blob/master/examples/week2-exercises/motion/nervous_square/nervous_square.pde)). A circle that spirals around the window?  How could user interaction affect the shape's motion?
 2. Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week2-exercises/random%20paintings).  
 
-* Michelle -- , Ziv --
+* Michelle -- [Painterly Effects](http://www.michellechandra.com/processing/generative-art/), Ziv --
 * Clara --, Jiwon --
 * Benjamin --, Julia --
 * Inpyo --, Uttam --
