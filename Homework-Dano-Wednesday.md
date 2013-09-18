@@ -34,7 +34,7 @@
 * Sharon De La Cruz- [NEWTON'S CRADLE-REMIX] (http://itp.unoseistres.com/?p=152) 
 * WoonYung Choi 
 * Maximo Sica 
-* Tessa Ndiaye 
+* Tessa Ndiaye http://tessandiaye.wordpress.com/?p=12&preview=true
 * Yu Ji -- [Tetris!Tetris!](http://yuji2015.net/itp/icm-02-tetris-tetris/)
 * Saki Hayashi [abstract drawings](http://www.sakihayashi.net/?p=182)
 
