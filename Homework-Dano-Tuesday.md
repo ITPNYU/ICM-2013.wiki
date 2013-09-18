@@ -10,6 +10,41 @@
 
 
 ---------------------------
+## Week 3
+Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
+
+
+**Post Together**
+* Kyle/ Monique
+* Dana / Leslie
+* Billy / Alejandro
+* Vicci /Kate
+* Jeff / Yiyang
+* Joy / Alon
+* Justin / Clio
+* Corey /Claire
+
+
+**Or Post Separately**
+* Alon Chitayat 
+* Dana Reginiano- 
+* Vicci Ho --
+* Clio Davis --
+* Kyle Greenberg --
+* Alejandro Puentes --
+* Kate Sukpisan -- 
+* Jeff Ong -- 
+* Billy Dang -- 
+* Claire Kearney-Volpe --
+* Corey Boling -- 
+* Justin Restauri -- 
+* Leslie Lin
+* Monique Saunders 
+* Yiyang Liang --
+* Joy Li--
+
+---------------------------
 ## Week 2
 Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
 
@@ -63,38 +98,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Yiyang Liang -- [me] (http://www.yiyang-liang.com/?cat=1) and on [github] (https://github.com/lyyvalhalla/ICM/blob/master/week%201%20--%20me)
 * Zhuoying Li-- [Face](http://www.joyliatitp.com/?p=19)
 
-
----------------------------
-## Week 3
-Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
-As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
-
-
-**Post Together**
-* Kyle/ Monique
-* Dana / Leslie
-* Billy / Alejandro
-* Vicci /Kate
-* Jeff / Yiyang
-* Joy / Alon
-* Justin / Clio
-* Corey /Claire
-
-
-**Or Post Separately**
-* Alon Chitayat 
-* Dana Reginiano- 
-* Vicci Ho --
-* Clio Davis --
-* Kyle Greenberg --
-* Alejandro Puentes --
-* Kate Sukpisan -- 
-* Jeff Ong -- 
-* Billy Dang -- 
-* Claire Kearney-Volpe --
-* Corey Boling -- 
-* Justin Restauri -- 
-* Leslie Lin
-* Monique Saunders 
-* Yiyang Liang --
-* Joy Li-- 
+ 
