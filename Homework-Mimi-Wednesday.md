@@ -10,6 +10,37 @@
 ---------------------------
 ## Week 2
 * DO
+   - Homework: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.
+    - As an exercise, try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/Traditional%20GUI).  Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
+    - Create an algorithmic design with simple parameters.  A good model is 10PRINT based on the [examples provided here](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/10print).  There is also a [nice discussion on the Processing forum](https://forum.processing.org/topic/challenge-processing-variations-of-10-print-chr-205-5-rnd-1-goto-10).  You can also read the [10 Print book online as a PDF](http://10print.org/).
+    - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
+    - Invent your own exercise related to animation and interaction.
+* READ AND WATCH:
+   - [WATCH VIDEOS](http://icm.shiffman.net/): 7.0-7.3
+    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com).
+    - Chapters 4-5 from [Getting Started with Processing]
+
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* 
+
+### Add Your Homework
+* Aankit: 
+* Allison:
+* Rena: Sketch: 
+* Devin: 
+* Hellyn: 
+* Jake: 
+* Jerllin:
+* Joelle: 
+* Nevena: 
+* Sisa: 
+* Zander: 
+* Zoe: 
+
+---------------------------
+## Week 2
+* DO
     - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. If you are stuck, here are some ideas.
         - Come up with a simple formula to change colors gradually over time. 
         - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2013/blob/master/examples/week2-exercises/motion/nervous_square/nervous_square.pde)). A circle that spirals around the window?  How could user interaction affect the shape's motion?
@@ -17,7 +48,7 @@
 
 * READ AND WATCH:
    - [WATCH VIDEOS](http://icm.shiffman.net/): 5.0 to 6.6
-    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com).
+    - Chapters 3-4 from [Learning Processing](http://www.learningprocessing.com).
     - Chapters 4-5 from [Getting Started with Processing]
 
 Contribute a question!
