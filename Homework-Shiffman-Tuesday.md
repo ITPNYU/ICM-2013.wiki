@@ -9,6 +9,8 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ## Week 3
+1. Re-organize the code of a previous assignment or example (or invent something new if you prefer) using object-oriented programming.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects. If you are stuck for an idea consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  Particle system can be used to simulate rain, snow, fireworks, explosions, smoke, etc.  Create a Particle class to describe a single particle and try to get multiple particles on the screen using separate variables. (Later, with arrays and ArrayLists, we'll look at how to visualize many particles on the screen.)
+2. E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
 
 * Laura, Karam
 * Sharang, Brian
