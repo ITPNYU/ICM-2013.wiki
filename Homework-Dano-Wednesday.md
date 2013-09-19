@@ -8,6 +8,41 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+
+---------------------------
+## Week 3
+Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
+
+
+**Post Together**
+
+* Amelia / Alejandra
+* John / Michelle
+* Tracy / Seiya
+* Roy / Tessa 
+* Sharon / Yu
+* Maxi / Saki
+* Kristina / WoonYung
+
+**Or Post Separately**
+
+* Amelia Winger-Bearskin --
+* John Choi -- 
+* Michelle Lin -- 
+* David Tracy -- 
+* Alejandra Medina 
+* Roy Park  
+* Seiya Kobayashi -- 
+* Kristina Budelis
+* Sharon De La Cruz- 
+* Maximo Sica 
+* WoonYung Choi 
+* Yu Ji --
+* Saki Hayashi 
+
+---------------------------
+
 ## Week 2
 
 **Assignment**: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). We will allocate some time in class for this. You can post together or break off and complete the assignment individually.
@@ -54,36 +89,3 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * WoonYung Choi -- [Week 1- Composition](http://www.woonyungchoi.com/itpblog/?p=76).
 * Yu Ji -- [Week 1- A Miserable Crab](http://yuji2015.net/itp/icm-01-a-miserable-crab/)
 * Saki Hayashi -- [assignment_week01](http://www.sakihayashi.net/?p=23)
-
-
----------------------------
-## Week 3
-Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
-As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
-
-
-**Post Together**
-
-* Amelia / Alejandra
-* John / Michelle
-* Tracy / Seiya
-* Roy / Tessa 
-* Sharon / Yu
-* Maxi / Saki
-* Kristina / WoonYung
-
-**Or Post Separately**
-
-* Amelia Winger-Bearskin --
-* John Choi -- 
-* Michelle Lin -- 
-* David Tracy -- 
-* Alejandra Medina 
-* Roy Park  
-* Seiya Kobayashi -- 
-* Kristina Budelis
-* Sharon De La Cruz- 
-* Maximo Sica 
-* WoonYung Choi 
-* Yu Ji --
-* Saki Hayashi 
