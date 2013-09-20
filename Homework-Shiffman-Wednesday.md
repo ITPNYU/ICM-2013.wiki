@@ -55,6 +55,6 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Inpyo Chang --
 * Julia -- [Running Woman](http://www.juliasbetablog.com/?cat=2)
 * Kelly --
-* TK --
+* TK -- [Impossible Illusion](http://yourfriendtk.wordpress.com/2013/09/18/icm-week1-impossible-illusion/)
 * Uttam -- [Hello World!] (http://utt.am/blog/2013/09/11/icm-hello-world/)
 * Ziv -- [Pattern] (http://ziv.bz/wp-content/uploads/2013/09/Ziv_HW_week_1_screenshot.png)
