@@ -38,7 +38,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * Adarsh, [Aaron](http://www.ambientisotopy.com/?cat=3)
 * [Kate](http://make.kategodwin.com/tagged/icm), [Jason](http://www.itp.jasonsigal.cc/icm-week-2/)
 * Pamela, [John](http://www.jefarrell.com/itp/?p=54)
-* Karen, Eamon
+* [Karen](http://itp.karenbeta.com/?p=19), Eamon
 * Michael, Federico
 * Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
 * Xinyi, Gladys
@@ -57,6 +57,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Adarsh Kosuru -- [Elephant](http://blog.adarshk.com/posts/icm-week-1)
 * Kate Godwin -- [Patterns](http://make.kategodwin.com/post/60771279270/icm1)
 * Aaron Arntz -- [Psychedelic Dandelion](http://www.ambientisotopy.com/?p=76)
+* Jiaying Peng -- [Chaos & Order](http://itp.karenbeta.com/?p=11)
 * Federico Burch -- [Owl](http://www.discoverfed.com/?cat=15)
 * Jason Sigal -- [Blinds](http://www.itp.jasonsigal.cc/icm-week-1-hw/)
 * John Farrell -- [Space Oddity](http://www.jefarrell.com/itp/?p=28)
