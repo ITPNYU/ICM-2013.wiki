@@ -38,6 +38,8 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Uttam -- [Random Painting](http://utt.am/blog/2013/09/18/random-painting/)
 * Fletcher --, Diana -- [Raindrops](http://www.dianacreates.com/?p=31) [On Off Triangle Pattern](http://www.fletcherlearns.com/icm)
 * Kelly --, TK --, Adrian -- [Sunset](http://www.sasitp.com/?p=57)
+* TK -- [circleGenMousePosColor](http://yourfriendtk.wordpress.com/2013/09/18/icm-week-2-random-ellipse-generator-with-mouse-position-color-control/)
+
 
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
