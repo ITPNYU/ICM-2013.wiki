@@ -34,7 +34,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 * Michelle -- [Painterly Effects](http://www.michellechandra.com/processing/generative-art/), Ziv --[Random Drawing](http://ziv.bz/?p=1126)
 * Clara --, Jiwon -- [Catch Apple!] (http://www.jiwonyoonworks.com/?p=84/)
 * Benjamin --, Julia -- [Fibonacci Rectangles](http://www.juliasbetablog.com/?cat=2)
-* Inpyo --, 
+* Inpyo --, [Snow Angel, Homer Simpson](http://ip-chang.com/blog/2013/09/icm_week2_animated-applicatin/)
 * Uttam -- [Random Painting](http://utt.am/blog/2013/09/18/random-painting/)
 * Fletcher --, Diana -- [Raindrops](http://www.dianacreates.com/?p=31) [On Off Triangle Pattern](http://www.fletcherlearns.com/icm)
 * Kelly --, TK --, Adrian -- [Sunset](http://www.sasitp.com/?p=57)
