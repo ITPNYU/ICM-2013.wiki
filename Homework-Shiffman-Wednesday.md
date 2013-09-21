@@ -52,7 +52,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Benjamin --
 * Diana -- 
 * Fletcher -- [Skein, Tubes](http://www.fletcherlearns.com/icm)
-* Inpyo Chang --
+* Inpyo Chang -- [Bart](http://ip-chang.com/blog/2013/09/icm_week1_screen-drawing/)
 * Julia -- [Running Woman](http://www.juliasbetablog.com/?cat=2)
 * Kelly --
 * TK -- [Impossible Illusion](http://yourfriendtk.wordpress.com/2013/09/18/icm-week1-impossible-illusion/)
