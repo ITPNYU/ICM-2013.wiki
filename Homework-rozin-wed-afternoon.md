@@ -9,6 +9,11 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+
+
+## Week 3
+*"Kina Smith" <kbs323@nyu.edu>, -- [wk3Homework] (http://kinasmith.com/experimentation-with-logitisticmap-equation), [dropbox] (https://www.dropbox.com/sh/8j84inmvmkjy3r2/kMCXpV95VH)
+
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
