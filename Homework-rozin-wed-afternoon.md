@@ -13,6 +13,7 @@
 
 ## Week 3
 *"Kina Smith" <kbs323@nyu.edu>, -- [wk3Homework] (http://kinasmith.com/experimentation-with-logitisticmap-equation), [dropbox] (https://www.dropbox.com/sh/8j84inmvmkjy3r2/kMCXpV95VH)
+*"Susanne Forchheimer" <csf305@nyu.edu>, -- [Buttongame and 10Print] (http://www.forchheimer.se/susanne/ITP/?cat=3)
 
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
