@@ -19,7 +19,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Kyle/ Monique
 * Dana / Leslie
 * Billy / Alejandro
-* Vicci /Kate
+* Vicci /Kate - [Week 3 pattern] (http://www.vicciho.com/icm-week-3/)
 * Jeff / Yiyang
 * Joy / Alon
 * Justin / Clio
@@ -29,7 +29,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 **Or Post Separately**
 * Alon Chitayat 
 * Dana Reginiano- 
-* Vicci Ho --
+* Vicci Ho -- 
 * Clio Davis --
 * Kyle Greenberg --
 * Alejandro Puentes --
