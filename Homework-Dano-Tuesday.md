@@ -32,7 +32,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Vicci Ho -- 
 * Clio Davis --
 * Kyle Greenberg --
-* Alejandro Puentes --
+* Alejandro Puentes -- [Fibonacci] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- 
 * Jeff Ong -- 
 * Billy Dang -- 
