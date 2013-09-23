@@ -17,7 +17,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 
 **Post Together**
 
-* Amelia / Alejandra
+* Amelia / Alejandra [Our Week 3 homework](http://www.inventioninbrooklyn.com/?cat=3)
 * John / Michelle
 * Tracy / Seiya
 * Roy / Tessa 
