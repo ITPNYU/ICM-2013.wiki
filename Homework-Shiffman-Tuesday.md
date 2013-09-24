@@ -14,7 +14,7 @@
 
 * [Laura](http://www.jhclaura.com/icm_3_rainman-triangles/), [Karam](http://www.byunnnn.com/?p=191)[ 1 ](http://www.byunnnn.com/?p=148)[ 2 ](http://www.byunnnn.com/?p=200)
 * Sharang, Brian
-* Sam, Aaron
+* [Sam](http://lav.io/2013/09/turning-a-camera-into-an-instrument-of-sorts), Aaron
 * Adarsh, Jason
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), Karen
