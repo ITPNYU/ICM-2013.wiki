@@ -14,7 +14,7 @@
 
 * [Laura](http://www.jhclaura.com/icm_3_rainman-triangles/), [Karam](http://www.byunnnn.com/?p=191)[ 1 ](http://www.byunnnn.com/?p=148)[ 2 ](http://www.byunnnn.com/?p=200)
 * [Sharang](http://sharangbiswas.wordpress.com/2013/09/24/hw-week-3-classes-and-objects-runic-spells/), Brian
-* [Sam](http://lav.io/2013/09/turning-a-camera-into-an-instrument-of-sorts), Aaron
+* [Sam](http://lav.io/2013/09/turning-a-camera-into-an-instrument-of-sorts), [Aaron](http://www.ambientisotopy.com/?cat=3)
 * [Adarsh, Jason](http://www.itp.jasonsigal.cc/icm-week-3-many-ripples/)
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), Karen
