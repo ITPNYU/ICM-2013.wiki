@@ -23,7 +23,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Jeff / Yiyang 
 * Joy / Alon - [Drawing Pad] (http://www.joyliatitp.com/?p=82)
 * Justin / Clio
-* Corey /Claire
+* Corey /Claire[Hauling Ass](http://ckvitp.blogspot.com/)
 
 
 **Or Post Separately**
