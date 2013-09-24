@@ -23,7 +23,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Roy / Tessa 
 * Sharon / Yu
 * Maxi / Saki
-* Kristina / WoonYung
+* Kristina / WoonYung [Digital Ryan Gosling coloring book] (http://www.kristinabudelis.com/digital-ryan-gosling-coloring-book/)
 
 **Or Post Separately**
 
