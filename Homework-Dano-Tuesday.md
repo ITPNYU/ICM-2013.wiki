@@ -22,7 +22,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Vicci /Kate - [Week 3 pattern] (http://www.vicciho.com/icm-week-3/)
 * Jeff / Yiyang 
 * Joy / Alon - [Drawing Pad] (http://www.joyliatitp.com/?p=82)
-* Justin / Clio
+* Justin / Clio - [Foxy Sunset] (http://justinr.me/?p=123)
 * Corey /Claire[Hauling Ass](http://ckvitp.blogspot.com/)
 
 
