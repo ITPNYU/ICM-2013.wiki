@@ -16,7 +16,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 
 
 **Post Together**
-* Kyle/ Monique [Beatles Clock] (http://www.kgitp.com/?p=176]
+* Kyle/ Monique - [Beatles Clock] (http://www.kgitp.com/?p=176)
 * Dana / Leslie - [Bizarre triangle] (http://www.leslieslin.com/?p=197)
 * Billy / Alejandro
 * Vicci /Kate - [Week 3 pattern] (http://www.vicciho.com/icm-week-3/)
