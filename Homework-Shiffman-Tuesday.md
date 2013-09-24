@@ -20,7 +20,7 @@
 * Caitlin, Karen
 * Eamon, Federico
 * Michael, Rucha
-* Salem, Xinyi
+* [Salem](http://www.rbknrbkn.com/workandprogress/?p=138), Xinyi
 * Gladys, John
 
 ## Week 2
