@@ -20,8 +20,8 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Dana / Leslie - [Bizarre triangle] (http://www.leslieslin.com/?p=197)
 * Billy / Alejandro
 * Vicci /Kate - [Week 3 pattern] (http://www.vicciho.com/icm-week-3/)
-* Jeff / Yiyang
-* Joy / Alon
+* Jeff / Yiyang 
+* Joy / Alon - [Drawing Pad] (http://www.joyliatitp.com/?p=82)
 * Justin / Clio
 * Corey /Claire
 
