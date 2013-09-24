@@ -22,7 +22,7 @@
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* 
+* So I understand how to do the "bouncing ball" sketch now. I was wondering what function I should use to add "gravity" or curves to the path of the bouncing ball, so it's not just going in a straight line. (Devin)
 
 ### Add Your Homework
 * Aankit: 
