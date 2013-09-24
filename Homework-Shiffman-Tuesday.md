@@ -13,7 +13,7 @@
 2. E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
 
 * [Laura](http://www.jhclaura.com/icm_3_rainman-triangles/), [Karam](http://www.byunnnn.com/?p=191)[ 1 ](http://www.byunnnn.com/?p=148)[ 2 ](http://www.byunnnn.com/?p=200)
-* Sharang, Brian
+* [Sharang](http://sharangbiswas.wordpress.com/2013/09/24/hw-week-3-classes-and-objects-runic-spells/), Brian
 * [Sam](http://lav.io/2013/09/turning-a-camera-into-an-instrument-of-sorts), Aaron
 * Adarsh, Jason
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
