@@ -33,7 +33,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * David Tracy -- 
 * Alejandra Medina 
 * Roy Park  
-* Seiya Kobayashi -- 
+* Seiya Kobayashi -- [bricks game](http://s5884.com/itp/2013/09/24/bricks-game-on-processing/)
 * Kristina Budelis
 * Sharon De La Cruz- 
 * Maximo Sica 
