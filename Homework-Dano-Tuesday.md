@@ -41,7 +41,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Justin Restauri -- 
 * Leslie Lin -- [Rainbow and the cloud ](http://www.leslieslin.com/?p=182)
 * Monique Saunders -- [WEEK3-Spiral] (http://www.moniquenaoumitp.com/fine-art/icm/)
-* Yiyang Liang --
+* Yiyang Liang -- [cube-unfinished] (http://www.yiyang-liang.com/?p=110)
 * Joy Li--
 
 ---------------------------
