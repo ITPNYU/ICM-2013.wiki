@@ -18,7 +18,7 @@
 * Adarsh, Jason
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), Karen
-* Eamon, Federico
+* Eamon, [Federico] (http://www.discoverfed.com/?p=249)
 * Michael, Rucha
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=138), Xinyi
 * Gladys, John
