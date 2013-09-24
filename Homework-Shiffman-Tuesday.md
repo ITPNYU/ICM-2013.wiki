@@ -16,7 +16,7 @@
 * Sharang, Brian
 * Sam, Aaron
 * Adarsh, Jason
-* Kate, Pamela
+* [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
 * Caitlin, Karen
 * Eamon, Federico
 * Michael, Rucha
