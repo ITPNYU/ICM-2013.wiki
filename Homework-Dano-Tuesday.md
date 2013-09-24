@@ -34,7 +34,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Kyle Greenberg --
 * Alejandro Puentes -- [Fibonacci] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- 
-* Jeff Ong -- 
+* Jeff Ong -- [Slider GUI] (http://www.jffng.com/ITP/assignment-3-gui-making-it-rain/)
 * Billy Dang -- 
 * Claire Kearney-Volpe --
 * Corey Boling -- 
