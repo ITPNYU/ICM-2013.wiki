@@ -18,7 +18,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 3. Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
 4. Invent your own exercise related to animation and interaction.
 
-* Michelle, Diana
+* Michelle [Animated Square](http://www.michellechandra.com/processing/conditional-statements/), Diana
 * Kelly,TK
 * Clara, Benjamin
 * Jiwon, Julia
