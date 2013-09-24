@@ -39,7 +39,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Claire Kearney-Volpe --
 * Corey Boling -- 
 * Justin Restauri -- 
-* Leslie Lin
+* Leslie Lin -- week3 ^^^ (http://www.leslieslin.com/?p=182)
 * Monique Saunders -- [WEEK3-Spiral] (http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang --
 * Joy Li--
