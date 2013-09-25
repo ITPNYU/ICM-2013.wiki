@@ -29,7 +29,7 @@ Contribute a question!
 * Allison:
 * Rena: Sketch: 
 * Devin: 
-* Hellyn: 
+* Hellyn: [Sketch] (http://hellyn.com/ICM/week3/web-export/index.html) 
 * Jake: [Sketch] (http://jakeontheinternet.com/ICM/Week3/Ellipse/) | [Download] (https://www.dropbox.com/home/ICM-2013/Week-3/Jake/Stupid_Ball)
 * Jerllin: [Sketch: ITP Space Quilt Alternate Version] (http://www.jerllin.com/?p=25) | [Download] (https://www.dropbox.com/s/mc3d44iyyq1mgnn/spacequilt_altversion.pde)
 * Joelle: [Download Sketch](https://www.dropbox.com/s/i1x8tkcl654zib6/Joelle_Lost.pde)
