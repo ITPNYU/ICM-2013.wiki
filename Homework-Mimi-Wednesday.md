@@ -36,7 +36,7 @@ Contribute a question!
 * Nevena: 
 * Sisa: 
 * Zander: [Finger boarding] (http://www.zanderwhitehurst.com/ITP/?p=223)
-* Zoe: 
+* Zoe: [Dropbox folder] (https://www.dropbox.com/home/ICM-2013/Week-3/Zoe)
 
 ---------------------------
 ## Week 2
