@@ -37,6 +37,9 @@
 
 * "Neil Solomon" <neil.solomon@nyu.edu>, -- [Pong??? - does not work :( ](http://neilsolomon.me/itp/?p=70).
 
+* "Isi Azu" <azuisioma@gmail.com>, -- [Cat for a Day](http://isiazu.com/archives/133).
+
+
 
 ## Week 2 pairs
 *"Amanda Gelb" <ag4288@nyu.edu>,
