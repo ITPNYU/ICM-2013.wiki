@@ -31,7 +31,7 @@ Contribute a question!
 * Devin: 
 * Hellyn: 
 * Jake: 
-* Jerllin:
+* Jerllin: [Sketch: ITP Space Quilt Alternate Version] (http://www.jerllin.com/?p=25) | [Download] (https://www.dropbox.com/s/mc3d44iyyq1mgnn/spacequilt_altversion.pde)
 * Joelle: [Download Sketch](https://www.dropbox.com/s/i1x8tkcl654zib6/Joelle_Lost.pde)
 * Nevena: 
 * Sisa: 
