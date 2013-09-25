@@ -19,6 +19,8 @@
 
 * "Meg Studer" <mcs694@nyu.edu>,--[Boilers...just started](http://www.specious-space.org/boilers-soon/)[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk3_almost)
 
+* "Amanda Gelb" <gelbamanda@gmail.com>, -- [I made it into an app! http://www.amandagelbitp.com/intro-to-computational-media/]
+
 
 
 
