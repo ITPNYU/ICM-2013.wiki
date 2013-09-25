@@ -25,6 +25,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 * Jiwon, Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133)
 * Adrian, Ziv [Color Squares by Click](http://www.sasitp.com/)
 * Inpyo [Clock Generator](http://ip-chang.com/blog/2013/09/icm_week3_clock-generator/), Uttam, Fletcher
+* TK [Sine Motion](http://yourfriendtk.wordpress.com/2013/09/25/icm-week-3-sinemotion/)
 
 ## Week 2
 Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Start by working in pairs (according to list below).   You can post together or break off and complete the assignment individually.  If you are stuck, here are some ideas.
