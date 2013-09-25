@@ -13,7 +13,7 @@
 
 * "Regina (JungMin) Hong" <jmh810@nyu.edu>,--[Ant Pesticide](http://reginahjm.wordpress.com/2013/09/25/icm-week-3_hw/)
 
-* "Arielle Hein" <aeh437@nyu.edu>, [Interactive Pattern](http://www.coloringchaos.cc/interactive-pattern/) [Dropbox](https://www.dropbox.com/s/d6tdcn41j10myg7/AHein_InteractivePattern.pde)
+* "Arielle Hein" <aeh437@nyu.edu>, [Interactive Pattern](http://www.coloringchaos.cc/interactive-pattern/) [_Dropbox_](https://www.dropbox.com/s/d6tdcn41j10myg7/AHein_InteractivePattern.pde)
 
 * "Edwin Reed-Sanchez" <elr210@nyu.edu>,--[Earth Comet](http://itp.junglebrains.com/earth-comets/)
 
