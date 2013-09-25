@@ -26,6 +26,8 @@
 * "Yu HU" <yh1300@nyu.edu>,& "Jinyi Fu" <jf2685@nyu.edu> -- [Data visualization of Wechat! http://www.yuhu2015itper.com/?page_id=158]
 ---[Dropbox](https://www.dropbox.com/sh/bblo2uyiuzgndio/yRx751fu8I)
 
+* "Jinyi Fu" <giny.fu@gmail.com>, -- [Dropbox](https://www.dropbox.com/s/1w65ptxowxgbfl5/bouncingBall.pde)
+
 
 
 
