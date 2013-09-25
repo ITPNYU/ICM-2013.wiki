@@ -25,7 +25,7 @@
 *"Dan Melancon" <dpm346@nyu.edu>, --[Ellipse Variations] (http://www.danmelancon.com/icm/ellipse-variations/)
 
 * Sheri Manson <sm5234@nyu.edu>, -- [PaintSonic2 - disappearing ellipses] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Sheri%20Manson)
-
+* Danqing Wang<dw1545@nyu.edu>, -- [Pac-Man] (http://www.wangdanqing.com/?p=155)
 * Chin-hsuan Wu <chw323@nyu.edu>, -- [Whac-a-mole] (http://www.wuchinhsuan.com/blog/?p=55)
 
 *"Alina Balean <ab4218@nyu.ed> & Batu Sayici" <bs736@nyu.edu>, -- [Death By Corners] (http://alinabalean.com/death-by-corners-icm-week-3/)
