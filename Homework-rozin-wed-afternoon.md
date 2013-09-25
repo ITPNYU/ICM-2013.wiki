@@ -43,7 +43,7 @@
 
 *"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](http://www.itpadventures.com/icm) | [Video] (https://vimeo.com/74789510)
 
-"Tan Ma" <tm1947@nyu.edu>,[My Dog 2](http://mamatantan.com/?p=88)
+
 
 
 ## Week 1
