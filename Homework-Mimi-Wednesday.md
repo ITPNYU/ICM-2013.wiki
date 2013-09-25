@@ -26,7 +26,7 @@ Contribute a question!
 
 ### Add Your Homework
 * Aankit: 
-* Allison: [View Sketch: wax seal](http://www.allisonye.com/icm/?p=20) | [Download Code: Dropbox](https://www.dropbox.com/s/csnxrkb6d69bbit/shootingstars.pde)
+* Allison: [View Sketch: wax seal](http://www.allisonye.com/icm/?p=30) | [Download Code: Dropbox](https://www.dropbox.com/s/csnxrkb6d69bbit/shootingstars.pde)
 * Rena: Sketch: 
 * Devin: 
 * Hellyn: [Sketch] (http://hellyn.com/ICM/week3/web-export/index.html) 
