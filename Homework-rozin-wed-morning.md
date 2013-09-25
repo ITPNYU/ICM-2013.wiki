@@ -9,6 +9,18 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Week 3 
+
+* "Regina (JungMin) Hong" <jmh810@nyu.edu>,--[**Ant Pesticide**]
+
+
+
+
+
+
+
+
+
 ## Week 2 pairs
 *"Amanda Gelb" <ag4288@nyu.edu>,
 "Arielle Hein" <aeh437@nyu.edu>, -- [**Coloring Mondrian**](http://www.coloringchaos.cc/coloring-mondrian/), [_Dropbox_](https://www.dropbox.com/s/k7d6g7tjfhra4se/AHein_ColoringMondrian.pde)
