@@ -23,7 +23,8 @@ Assignment: In general this week, you should work with rule-based animation, mot
 * Kelly,TK [Kel's Color Perception Slider](http://krsaxton.wordpress.com/icm-processing/)
 * Clara, Benjamin [Ben's Snow Machine] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Jiwon [Bouncy Balls-2 ] (http://www.jiwonyoonworks.com/?p=128), Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133) 
-* Adrian, Ziv [Color Squares by Click](http://www.sasitp.com/)
+* Adrian, Ziv [coffeeMaker](http://ziv.bz/hw3/?preview=true&preview_id=1181&preview_nonce=603f1387b7)
+[Color Squares by Click](http://www.sasitp.com/)
 * Inpyo [Clock Generator](http://ip-chang.com/blog/2013/09/icm_week3_clock-generator/), Uttam, Fletcher
 * TK [Sine Motion](http://yourfriendtk.wordpress.com/2013/09/25/icm-week-3-sinemotion/)
 
