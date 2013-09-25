@@ -24,6 +24,8 @@
 
 * Sheri Manson <sm5234@nyu.edu>, -- [PaintSonic2 - disappearing ellipses] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Sheri%20Manson)
 
+* Chin-hsuan Wu <chw323@nyu.edu>, -- [Whac-a-mole] (http://www.wuchinhsuan.com/blog/?p=55)
+
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
