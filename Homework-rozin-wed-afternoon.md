@@ -12,7 +12,7 @@
 
 
 ## Week 3
-*"Mo Ran" <rm3599@nyu.edu>, -- [wk3Homework] [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo), 
+*"Mo Ran" <rm3599@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo)
 
 *"Kina Smith" <kbs323@nyu.edu>, -- [wk3Homework] (http://kinasmith.com/experimentation-with-logitisticmap-equation), [dropbox] (https://www.dropbox.com/sh/8j84inmvmkjy3r2/kMCXpV95VH)
 
