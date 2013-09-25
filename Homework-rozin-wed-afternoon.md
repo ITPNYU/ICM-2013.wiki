@@ -26,6 +26,8 @@
 
 * Chin-hsuan Wu <chw323@nyu.edu>, -- [Whac-a-mole] (http://www.wuchinhsuan.com/blog/?p=55)
 
+*"Alina Balean <ab4218@nyu.ed> & Batu Sayici" <bs736@nyu.edu>, -- [Death By Corners] (http://alinabalean.com/death-by-corners-icm-week-3/)
+
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
