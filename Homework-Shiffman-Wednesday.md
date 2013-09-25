@@ -20,7 +20,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 
 * Michelle [Animated Square](http://www.michellechandra.com/processing/conditional-statements/), Diana      
   [Spring](http://www.dianacreates.com)
-* Kelly,TK
+* Kelly,TK [Kel's Color Perception Slider](http://krsaxton.wordpress.com/icm-processing/)
 * Clara, Benjamin [Ben's Snow Machine] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Jiwon, Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133)
 * Adrian, Ziv [Color Squares by Click](http://www.sasitp.com/)
