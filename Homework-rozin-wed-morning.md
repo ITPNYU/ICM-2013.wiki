@@ -29,7 +29,7 @@
 * "Jinyi Fu" <giny.fu@gmail.com>, -- [Dropbox](https://www.dropbox.com/s/1w65ptxowxgbfl5/bouncingBall.pde)
 
 
-* "Eojin Chae" <ec1958@nyu.edu>, -- [Catch the Sliding Bubbles](http://www.eozinche.com/?p=50) [***Dropbox***](https://www.dropbox.com/sh/6sicpz1hivzk0r9/s_y-2E4Oeo/week3_button.zip)
+* "Eojin Chae" <ec1958@nyu.edu>, -- [Catch the Sliding Bubbles](http://www.eozinche.com/?p=50),  [***Dropbox***](https://www.dropbox.com/sh/6sicpz1hivzk0r9/s_y-2E4Oeo/week3_button.zip)
 
 
 
