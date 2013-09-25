@@ -11,7 +11,7 @@
 ---------------------------
 ## Week 3 
 
-* "Regina (JungMin) Hong" <jmh810@nyu.edu>,--[**Ant Pesticide**]
+* "Regina (JungMin) Hong" <jmh810@nyu.edu>,--[Ant Pesticide](http://reginahjm.wordpress.com/2013/09/25/icm-week-3_hw/)
 
 
 
