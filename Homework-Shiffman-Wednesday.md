@@ -22,7 +22,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 * Kelly,TK
 * Clara, Benjamin [Ben's Snow Machine] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Jiwon, Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133)
-* Adrian, Ziv
+* Adrian, Ziv [Color Squares by Click](http://www.sasitp.com/)
 * Inpyo, Uttam, Fletcher
 
 ## Week 2
