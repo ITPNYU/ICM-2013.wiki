@@ -35,7 +35,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Roy Park  [Hypnotism](http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi -- [bricks game](http://s5884.com/itp/2013/09/24/bricks-game-on-processing/)
 * Kristina Budelis
-* Sharon De La Cruz- 
+* Sharon De La Cruz- ["Different Settings"](http://itp.unoseistres.com/?p=179)
 * Maximo Sica 
 * WoonYung Choi 
 * Yu Ji --
