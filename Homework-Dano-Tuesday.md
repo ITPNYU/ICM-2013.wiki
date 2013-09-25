@@ -10,6 +10,28 @@
 
 
 ---------------------------
+## Week 4
+Homework: Organize your draw loop into functions.  See if you can get one function to do slightly different things depending on what parameters you send it.
+
+**Or Post Separately**
+* Alon Chitayat 
+* Dana Reginiano- 
+* Vicci Ho -- 
+* Clio Davis --
+* Kyle Greenberg --
+* Alejandro Puentes -- 
+* Kate Sukpisan -- 
+* Jeff Ong -- 
+* Billy Dang -- 
+* Claire Kearney-Volpe --
+* Corey Boling -- 
+* Justin Restauri -- 
+* Leslie Lin -- 
+* Monique Saunders --
+* Yiyang Liang -- 
+* Joy Li--
+
+---------------------------
 ## Week 3
 Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
 As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
