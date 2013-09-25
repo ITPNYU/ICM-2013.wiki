@@ -18,6 +18,8 @@
 
 *"Rosalie Yu" <hyy228@nyu.edu>, -- [Manicolor] (https://www.dropbox.com/sh/mzb49o07m3vze1w/_1TY3yFEvS)
 
+*"Dan Melancon" <dpm346@nyu.edu>, --[Ellipse Variations] (http://www.danmelancon.com/icm/ellipse-variations/)
+
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
