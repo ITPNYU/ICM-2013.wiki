@@ -35,7 +35,7 @@
 
 * "Chrisanthy Surya" <crs506@nyu.edu>, -- [Recreating the Circling Flower Illusion](http://www.alilsegue.com/?p=204).
 
-* "Neil Solomon" <neil.solomon@nyu.edu>, -- [Pong??? - does not work :( ](http://neilsolomon.me/itp/?p=70).
+* "Neil Solomon" <neil.solomon@nyu.edu>, -- [Pong - work in progress](http://neilsolomon.me/itp/?p=70).
 
 * "Isi Azu" <ioa213@nyu.edu>, -- [Cat for a Day](http://isiazu.com/archives/133).
 
