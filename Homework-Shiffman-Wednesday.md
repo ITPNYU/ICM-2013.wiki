@@ -21,7 +21,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 * Michelle [Animated Square](http://www.michellechandra.com/processing/conditional-statements/), Diana
 * Kelly,TK
 * Clara, Benjamin [Ben's Snow Machine] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
-* Jiwon, Julia
+* Jiwon, Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133)
 * Adrian, Ziv
 * Inpyo, Uttam, Fletcher
 
