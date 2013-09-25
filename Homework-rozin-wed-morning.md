@@ -15,7 +15,7 @@
 
 * "Edwin Reed-Sanchez" <elr210@nyu.edu>,--[Earth Comet](http://itp.junglebrains.com/earth-comets/)
 
-*"Tan Ma"<tm1947@nyu.edu>[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/Tan%20Ma)
+* "Tan Ma"<tm1947@nyu.edu>,--[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/Tan%20Ma)
 
 
 
