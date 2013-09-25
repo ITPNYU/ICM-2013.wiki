@@ -37,7 +37,7 @@
 *"Bing Huang" <bh865@nyu.edu>, [Simple Pong Bing_Version] (http://bingiology.com/icm)
 "Daniel Melancon" <dpm346@nyu.edu>, [Psychedelic Pong] (http://www.danmelancon.com/icm/icm-week-2-homework-pong/)
 
-*"Danqing Wang" <dw1545@nyu.edu>, 
+*"Danqing Wang" <dw1545@nyu.edu>, [Pac-Man] (http://www.wangdanqing.com/?p=155)
 "Chin-Hsuan Wu" <chw323@nyu.edu>,
 -- [THE LINES](http://www.wuchinhsuan.com/blog/?p=23), [PINGPONG](http://www.wangdanqing.com/) 
 
