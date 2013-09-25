@@ -17,6 +17,8 @@
 
 * "Tan Ma"<tm1947@nyu.edu>,--[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/Tan%20Ma)
 
+* "Meg Studer" <mcs694@nyu.edu>,--[Boilers...just started](http://www.specious-space.org/boilers-soon/)[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk3_almost)
+
 
 
 
