@@ -19,6 +19,8 @@
 
 * "Tan Ma"<tm1947@nyu.edu>,--[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/Tan%20Ma)
 
+* "Luna Chen"(http://chenqingyuan.me/itp/week3-play-with-colorful-shell/)
+
 * "Meg Studer" <mcs694@nyu.edu>,--[Boilers...just started](http://www.specious-space.org/boilers-soon/)[Dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk3_almost)
 
 * "Amanda Gelb" <gelbamanda@gmail.com>, -- [I made it into an app! http://www.amandagelbitp.com/intro-to-computational-media/]
@@ -30,6 +32,8 @@
 
 
 * "Eojin Chae" <ec1958@nyu.edu>, -- [Catch the Sliding Bubbles](http://www.eozinche.com/?p=50),  [***Dropbox***](https://www.dropbox.com/sh/6sicpz1hivzk0r9/s_y-2E4Oeo/week3_button.zip)
+
+* "Chrisanthy Surya" <crs506@nyu.edu>, -- [Recreating the Circling Flower Illusion](http://www.alilsegue.com/?p=204).
 
 
 
