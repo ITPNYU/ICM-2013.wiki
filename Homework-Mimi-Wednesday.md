@@ -29,7 +29,7 @@ Contribute a question!
 * Allison: [View Sketch: wax seal](http://www.allisonye.com/icm/?p=30) | [Download Code: Dropbox](https://www.dropbox.com/s/7ra9q5gqdzsv9rz/waxseal.pde)
 * Rena: Sketch: 
 * Devin: 
-* Hellyn: [Sketch] (http://hellyn.com/ICM/week3/web-export/index.html) 
+* Hellyn: [Sketch] (http://hellyn.com/ICM/week3/web-export/index.html) | [Download] (https://www.dropbox.com/s/7zhqs9vlte82qk3/HW3_Noise_Deck_092513.pde)
 * Jake: [Sketch] (http://jakeontheinternet.com/ICM/Week3/Ellipse/) | [Download] (https://www.dropbox.com/home/ICM-2013/Week-3/Jake/Stupid_Ball)
 * Jerllin: [Sketch: ITP Space Quilt Alternate Version] (http://www.jerllin.com/?p=25) | [Download] (https://www.dropbox.com/s/mc3d44iyyq1mgnn/spacequilt_altversion.pde)
 * Joelle: [Download Sketch](https://www.dropbox.com/s/i1x8tkcl654zib6/Joelle_Lost.pde)
