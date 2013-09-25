@@ -39,6 +39,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Maximo Sica 
 * WoonYung Choi 
 * Yu Ji --
+* Tessa Ndiaye [Mind Control](http://tessandiaye.wordpress.com/2013/09/25/mind-controlling/)
 * Saki Hayashi - ["Controlling Gravity"](http://www.sakihayashi.net/?p=251)
 
 ---------------------------
