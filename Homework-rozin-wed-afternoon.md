@@ -16,6 +16,8 @@
 
 *"Susanne Forchheimer" <csf305@nyu.edu>, -- [Buttongame and 10Print] (http://www.forchheimer.se/susanne/ITP/?cat=3)
 
+*"Rosalie Yu" <hyy228@nyu.edu>, -- [Manicolor] (https://www.dropbox.com/sh/mzb49o07m3vze1w/_1TY3yFEvS)
+
 ## Week 2 pairs
 *"Alina Balean" <ab4218@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>, [Death by Cars] (http://alinabalean.com/death-by-car-processing-application-project/)
