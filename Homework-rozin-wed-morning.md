@@ -35,6 +35,7 @@
 
 * "Chrisanthy Surya" <crs506@nyu.edu>, -- [Recreating the Circling Flower Illusion](http://www.alilsegue.com/?p=204).
 
+* "Neil Solomon" <neil.solomon@nyu.edu>, -- [Pong??? - does not work :( ](http://neilsolomon.me/itp/?p=70).
 
 
 ## Week 2 pairs
