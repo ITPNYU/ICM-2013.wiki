@@ -30,7 +30,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Amelia Winger-Bearskin --[Week 3 homework](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- 
 * Michelle Lin -- 
-* David Tracy -- 
+* David Tracy -- [Lonely Pong](http://www.davidptracy.com/?p=119)
 * Alejandra Medina 
 * Roy Park  [Hypnotism](http://www.roynyc.com/?cat=2)
 * Seiya Kobayashi -- [bricks game](http://s5884.com/itp/2013/09/24/bricks-game-on-processing/)
