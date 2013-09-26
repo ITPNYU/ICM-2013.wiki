@@ -10,6 +10,23 @@
 
 ---------------------------
 
+## Week 4
+Re-organize the code of a previous assignment or example using functions.  If you are inspired by the power of modularity, feel free to elaborate on the assignment.  Work individually or in pairs (no pairs will be assigned this week.)
+
+* Michelle --
+* Diana -- 
+* Kelly -- 
+* TK --
+* Clara --
+* Ben --
+* Jiwon --
+* Julia --
+* Adrian --
+* Ziv --
+* Inpyo --
+* Uttam --
+* Fletcher --
+
 ## Week 3
 Assignment: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs according to the wiki.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
 
@@ -20,13 +37,13 @@ Assignment: In general this week, you should work with rule-based animation, mot
 
 * Michelle [Animated Square](http://www.michellechandra.com/processing/conditional-statements/), Diana      
   [Spring](http://www.dianacreates.com)
-* Kelly,TK [Kel's Color Perception Slider](http://krsaxton.wordpress.com/icm-processing/)
+* Kelly -- [Kel's Color Perception Slider](http://krsaxton.wordpress.com/icm-processing/)
 * Clara, Benjamin [Ben's Snow Machine] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Jiwon [Bouncy Balls-2 ] (http://www.jiwonyoonworks.com/?p=128), Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133) 
 * Adrian, Ziv [coffeeMaker](http://ziv.bz/hw3/?preview=true&preview_id=1181&preview_nonce=603f1387b7)
 [Color Squares by Click](http://www.sasitp.com/)
 * Inpyo [Clock Generator](http://ip-chang.com/blog/2013/09/icm_week3_clock-generator/), Uttam, Fletcher
-* TK [Sine Motion](http://yourfriendtk.wordpress.com/2013/09/25/icm-week-3-sinemotion/)
+* TK -- [Sine Motion](http://yourfriendtk.wordpress.com/2013/09/25/icm-week-3-sinemotion/)
 
 ## Week 2
 Assignment: Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Start by working in pairs (according to list below).   You can post together or break off and complete the assignment individually.  If you are stuck, here are some ideas.
