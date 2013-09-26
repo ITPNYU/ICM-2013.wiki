@@ -35,8 +35,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 3. Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
 4. Invent your own exercise related to animation and interaction.
 
-* Michelle [Animated Square](http://www.michellechandra.com/processing/conditional-statements/), Diana      
-  [Spring](http://www.dianacreates.com)
+* Michelle [Animated Square](http://www.michellechandra.com/processing/conditional-statements/), Diana -- [Spring](http://www.dianacreates.com)
 * Kelly -- [Kel's Color Perception Slider](http://krsaxton.wordpress.com/icm-processing/)
 * Clara, Benjamin [Ben's Snow Machine] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Jiwon [Bouncy Balls-2 ] (http://www.jiwonyoonworks.com/?p=128), Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133) 
