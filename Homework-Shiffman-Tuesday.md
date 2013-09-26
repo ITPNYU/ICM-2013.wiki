@@ -10,12 +10,11 @@
 
 ## Week 4
 Continue your work from last week and build off of some of the new concepts from class today.  Feel free to continue to work in groups and exchange classes or on your own.   Following are some ideas.  Try picking one or two.
-- Can you vary multiple objects by passing in arguments to the constructor? 
-- Can you have two objects talk to each other?
-- Can you build a class that has other objects as its data?  Tree has branches, branches have fruit, etc.
-- Do you need inheritance?
-- What built-in Processing objects can you use?
-
+* Can you vary multiple objects by passing in arguments to the constructor? 
+* Can you have two objects talk to each other?
+* Can you build a class that has other objects as its data?  Tree has branches, branches have fruit, etc.
+* Do you need inheritance?
+* What built-in Processing objects (String, PFont, PVector, PShape, PImage, etc.) can you use?
 * Laura --
 * Karam --
 * Sharang --
