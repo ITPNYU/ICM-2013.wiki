@@ -8,6 +8,35 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+## Week 4
+Continue your work from last week and build off of some of the new concepts from class today.  Feel free to continue to work in groups and exchange classes or on your own.   Following are some ideas.  Try picking one or two.
+
+- Can you vary multiple objects by passing in arguments to the constructor? 
+- Can you have two objects talk to each other?
+- Can you build a class that has other objects as its data?  Tree has branches, branches have fruit, etc.
+- Do you need inheritance?
+- What built-in Processing objects can you use?
+
+* Laura --
+* Karam --
+* Sharang --
+* Brian --
+* Sam --
+* Aaron --
+* Adarsh -- 
+* Jason -- 
+* Kate --
+* Caitlin --
+* Eamon --
+* Federico --
+* Michael -- 
+* Rucha --
+* Salem --
+* Karen --
+* Xinyi --
+* Gladys --
+* Jason --
+
 ## Week 3
 1. Re-organize the code of a previous assignment or example (or invent something new if you prefer) using object-oriented programming.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects. If you are stuck for an idea consider taking the first step towards building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  Particle system can be used to simulate rain, snow, fireworks, explosions, smoke, etc.  Create a Particle class to describe a single particle and try to get a few particles on the screen using separate variables. (Later, with arrays and ArrayLists, we'll look at how to visualize many particles on the screen.)
 2. E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
