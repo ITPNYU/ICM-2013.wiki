@@ -7,6 +7,33 @@
 * A word about JavaScript mode and Processing.js | [Instructions](https://github.com/ITPNYU/ICM-2013/wiki/JavaScript-Mode-Instructions)
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
+## Week 4
+* [EXAMPLE CODE](https://github.com/shiffman/LearningProcessing/tree/master/chp07_functions)
+* DO
+    - Re-organize the code of a previous assignment or example using functions.  If you are inspired by the power of modularity, feel free to elaborate on the assignment.  Work individually or in pairs (no pairs will be assigned this week.)
+* READ AND WATCH 
+    -  [Videos 8.0-8.3](http://icm.shiffman.net/8.0/)
+    - Chapters 7-8 from Learning Processing.
+    - Chapters 8-9 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
+
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+
+### Add Your Homework
+* Aankit: 
+* Allison: 
+* Rena:  
+* Devin: 
+* Hellyn:
+* Jake: 
+* Jerllin: 
+* Joelle: 
+* Nevena: 
+* Sisa: 
+* Zander: 
+* Zoe: 
+
+
 ---------------------------
 ## Week 3
 * DO
