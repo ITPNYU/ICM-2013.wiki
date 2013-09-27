@@ -20,7 +20,7 @@ Homework: Organize your draw loop into functions.  See if you can get one functi
 * Clio Davis --
 * Kyle Greenberg --
 * Alejandro Puentes -- 
-* Kate Sukpisan -- 
+* Kate Sukpisan -- [Interactive Pattern] (http://www.katevisuth.net/week-4-interactive-pattern/)
 * Jeff Ong -- 
 * Billy Dang -- 
 * Claire Kearney-Volpe --
