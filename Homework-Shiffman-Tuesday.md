@@ -48,7 +48,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), Karen
 * Eamon, [Federico] (http://www.discoverfed.com/?p=249)
-* Michael, Rucha
+* [Michael](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/), Rucha
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=138), Xinyi
 * Gladys, John
 
