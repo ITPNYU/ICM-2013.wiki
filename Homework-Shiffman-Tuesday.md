@@ -68,7 +68,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * [Kate](http://make.kategodwin.com/tagged/icm), [Jason](http://www.itp.jasonsigal.cc/icm-week-2/)
 * Pamela, [John](http://www.jefarrell.com/itp/?p=54)
 * [Karen](http://itp.karenbeta.com/?p=19), Eamon
-* Michael, [Federico](http://www.discoverfed.com/?cat=15)
+* [Michael](http://http://kinetec.org/inter-face/), [Federico](http://www.discoverfed.com/?cat=15)
 * Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
 * Xinyi, Gladys
 
