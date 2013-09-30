@@ -12,7 +12,7 @@
 ---------------------------
 
 ## Week 4
-Homework: 
+Homework: Modularize: organize your draw loop into functions.  Reuse: see if you can get one function to do slightly different things depending on what parameters you send it.
 
 * Amelia Winger-Bearskin --
 * John Choi -- 
