@@ -10,6 +10,26 @@
 
 
 ---------------------------
+
+## Week 4
+Homework: 
+
+* Amelia Winger-Bearskin --
+* John Choi -- 
+* Michelle Lin -- 
+* David Tracy -- 
+* Alejandra Medina 
+* Roy Park  --
+* Seiya Kobayashi -- 
+* Kristina Budelis
+* Sharon De La Cruz- 
+* Maximo Sica --
+* WoonYung Choi --
+* Yu Ji --
+* Tessa Ndiaye --
+* Saki Hayashi -- 
+
+---------------------------
 ## Week 3
 Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
 As an exercise, try making a rollover, button, or slider from scratch. Compare your code to the examples on github. Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
