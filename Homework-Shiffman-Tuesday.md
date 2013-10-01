@@ -32,7 +32,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Federico](http://www.discoverfed.com/?p=278)
 * Michael -- 
 * Rucha --
-* Salem --
+* [Salem](http://www.rbknrbkn.com/workandprogress/?p=270)
 * Karen --
 * Xinyi --
 * Gladys --
