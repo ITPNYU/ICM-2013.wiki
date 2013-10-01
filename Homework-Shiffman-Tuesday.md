@@ -17,7 +17,7 @@ Continue your work from last week and build off of some of the new concepts from
 4. Do you need inheritance?
 5. What built-in Processing objects (String, PFont, PVector, PShape, PImage, etc.) can you use?
 
-* Laura --
+* [Laura](http://www.jhclaura.com/icm_4_patchballsflies/)
 * Karam --
 * Sharang --
 * Brian --
