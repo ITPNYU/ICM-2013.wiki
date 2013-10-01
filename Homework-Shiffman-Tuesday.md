@@ -25,7 +25,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [John](http://www.jefarrell.com/itp/?p=88)
 * [Aaron](http://www.ambientisotopy.com/?cat=3)
 * Adarsh -- 
-* Jason -- 
+* [Jason](https://github.com/therewasaguy/Ripples) 
 * [Kate](http://make.kategodwin.com/post/62779081805/patterns-made-in-processing-shapes-are-translated)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=68)
 * Eamon --
