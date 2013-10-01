@@ -19,7 +19,7 @@ Continue your work from last week and build off of some of the new concepts from
 
 * [Laura](http://www.jhclaura.com/icm_4_patchballsflies/)
 * Karam --
-* [Sharang][http://sharangbiswas.wordpress.com/2013/10/01/hw-week-4-more-classes-and-objects/]
+* [Sharang](http://sharangbiswas.wordpress.com/2013/10/01/hw-week-4-more-classes-and-objects/)
 * Brian --
 * Sam --
 * [Aaron](http://www.ambientisotopy.com/?cat=3)
