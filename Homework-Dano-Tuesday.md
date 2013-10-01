@@ -22,7 +22,7 @@ Homework: Modularize: organize your draw loop into functions.  Reuse: see if you
 * Alejandro Puentes -- 
 * Kate Sukpisan -- [Interactive Pattern] (http://www.katevisuth.net/week-4-interactive-pattern/)
 * Jeff Ong -- 
-* Billy Dang -- 
+* Billy Dang -- [Bouncin Ballz_Updated] (http://ifiwerericher.com/2013/10/01/icm_wk4_boucin-ballz_function_code-update/)
 * Claire Kearney-Volpe --
 * Corey Boling -- 
 * Justin Restauri -- 
