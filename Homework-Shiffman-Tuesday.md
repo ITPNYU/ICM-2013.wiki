@@ -21,7 +21,7 @@ Continue your work from last week and build off of some of the new concepts from
 * Karam --
 * [Sharang](http://sharangbiswas.wordpress.com/2013/10/01/hw-week-4-more-classes-and-objects/)
 * Brian --
-* Sam --
+* [Sam](http://lav.io/2013/10/ticker/)
 * [John](http://www.jefarrell.com/itp/?p=88)
 * [Aaron](http://www.ambientisotopy.com/?cat=3)
 * Adarsh -- 
