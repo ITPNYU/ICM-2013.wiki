@@ -26,7 +26,7 @@ Continue your work from last week and build off of some of the new concepts from
 * Adarsh -- 
 * Jason -- 
 * [Kate](http://make.kategodwin.com/post/62779081805/patterns-made-in-processing-shapes-are-translated)
-* Caitlin --
+* [Caitlin](http://www.phasesofsputnik.com/blog/?p=68)
 * Eamon --
 * Federico --
 * Michael -- 
