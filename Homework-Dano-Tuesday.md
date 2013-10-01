@@ -27,7 +27,7 @@ Homework: Modularize: organize your draw loop into functions.  Reuse: see if you
 * Corey Boling -- 
 * Justin Restauri -- 
 * Leslie Lin -- 
-* Monique Saunders --[ocean_and_rain] (http://www.moniquenaoumitp.com/fine-art/icm/)
+* Monique Saunders --[ocean_and_rain] (http://azaar.com/processing/)
 * Yiyang Liang -- 
 * Joy Li--
 
