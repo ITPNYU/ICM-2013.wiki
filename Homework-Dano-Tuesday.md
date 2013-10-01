@@ -25,7 +25,7 @@ Homework: Modularize: organize your draw loop into functions.  Reuse: see if you
 * Billy Dang -- [Bouncin Ballz_Updated] (http://ifiwerericher.com/2013/10/01/icm_wk4_boucin-ballz_function_code-update/)
 * Claire Kearney-Volpe --
 * Corey Boling -- 
-* Justin Restauri -- 
+* Justin Restauri -- [Now With More Objects!] (http://justinr.me/?p=134)
 * Leslie Lin -- [rainbows](http://www.leslieslin.com/?p=260)
 * Monique Saunders --[ocean_and_rain] (http://azaar.com/processing/)
 * Yiyang Liang -- [Rubik in Progress] (http://www.yiyang-liang.com/?p=136)
