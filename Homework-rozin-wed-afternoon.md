@@ -14,6 +14,8 @@
 
 *"Kina Smith" <kbs323@nyu.edu>, --[dropbox] (https://www.dropbox.com/sh/3yn915fa14sjcid/DnO_mxtYvV), [wk4 Homework] (http://kinasmith.com/icm-wk-4)
 
+*"Rosalie Yu" <hyy228@nyu.edu>, --[dropbox] (https://www.dropbox.com/s/ol8lrdmdmwg0pk2/mood), [wk4 Homework] (http://www.rosalieyu.com/?p=187)
+
 ## Week 3
 *"Mo Ran" <rm3599@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo)
 
