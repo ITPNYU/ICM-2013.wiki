@@ -22,7 +22,7 @@ Continue your work from last week and build off of some of the new concepts from
 * Sharang --
 * Brian --
 * Sam --
-* Aaron --
+* [Aaron](http://www.ambientisotopy.com/?cat=3)
 * Adarsh -- 
 * Jason -- 
 * Kate --
