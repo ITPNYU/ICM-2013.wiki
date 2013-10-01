@@ -18,7 +18,7 @@ Homework: Modularize: organize your draw loop into functions.  Reuse: see if you
 * Dana Reginiano- 
 * Vicci Ho -- 
 * Clio Davis --
-* Kyle Greenberg -- [CapitalFail (WorkinProgress] (https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B6-bRV-ejRJAODItTDJRNFNnLXc)
+* Kyle Greenberg -- [CapitalFail (WorkinProgress)] (https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B6-bRV-ejRJAODItTDJRNFNnLXc)
 * Alejandro Puentes -- [Sketch_004f] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- [Interactive Pattern] (http://www.katevisuth.net/week-4-interactive-pattern/)
 * Jeff Ong -- 
