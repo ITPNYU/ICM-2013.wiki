@@ -19,6 +19,8 @@
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 
+1) Aankit says: "For those of you wanting to post your sketches on your blog, if you haven't found it already. [Rejoice!](http://wordpress.org/plugins/processing-js-easy/). Sorry not a question, but maybe people will see & read this?
+
 ### Add Your Homework
 * Aankit: 
 * Allison: 
