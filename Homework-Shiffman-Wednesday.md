@@ -19,7 +19,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * TK --
 * Clara --
 * Ben --
-* Jiwon --
+* Jiwon -- [snowflake](http://www.jiwonyoonworks.com/?p=157)
 * Julia --
 * Adrian --
 * Ziv --
