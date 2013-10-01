@@ -25,7 +25,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Aaron](http://www.ambientisotopy.com/?cat=3)
 * Adarsh -- 
 * Jason -- 
-* Kate --
+* [Kate](http://make.kategodwin.com/post/62779081805/patterns-made-in-processing-shapes-are-translated)
 * Caitlin --
 * Eamon --
 * Federico --
