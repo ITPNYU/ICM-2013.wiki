@@ -11,6 +11,7 @@
 ---------------------------
 ## Week 4
 *"Susanne Forchheimer" <csf305@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Susanne%20Forchheimer),  [Buttongame - functions] (http://www.forchheimer.se/susanne/ITP/?cat=3)
+*"Kina Smith" <kbs323@nyu.edu>, --[dropbox] (https://www.dropbox.com/sh/3yn915fa14sjcid/DnO_mxtYvV), [wk4 Homework] (http://kinasmith.com/icm-wk-4)
 
 ## Week 3
 *"Mo Ran" <rm3599@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo)
