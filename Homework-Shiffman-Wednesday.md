@@ -17,7 +17,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Diana -- 
 * Kelly -- 
 * TK --
-* Clara --
+* Clara -- http://cjsantamaria.wordpress.com/2013/10/01/peekaboo/ 
 * Ben --
 * Jiwon -- [snowflake](http://www.jiwonyoonworks.com/?p=157)
 * Julia --
