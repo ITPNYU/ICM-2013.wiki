@@ -14,7 +14,7 @@
 Re-organize the code of a previous assignment or example using functions.  If you are inspired by the power of modularity, feel free to elaborate on the assignment.  Work individually or in pairs (no pairs will be assigned this week.)
 
 * Michelle --
-* Diana -- 
+* Diana -- http://www.dianacreates.com/wp-content/uploads/2013/10/movingballonspring1.mov
 * Kelly -- 
 * TK --
 * Clara -- http://cjsantamaria.wordpress.com/2013/10/01/peekaboo/ 
