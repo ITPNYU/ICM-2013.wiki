@@ -23,6 +23,8 @@ Contribute a question!
 
 2) I was trying to create a function that would accept arguments and move a shape with a float return, but when trying to multiply the speedfactor by -1 to reverse direction the function would still only return a positive value. (Jake) 
 
+3) I struggled with figuring out how to change colors for the buttons in my sketch. I couldn't quite figure out how to make the play button change one color, and the pause button change another color when pressed. Currently they both change colors at the same time. (Hellyn)
+
 
 ### Add Your Homework
 * Aankit: 
