@@ -19,7 +19,7 @@
 *"Amanda Gelb" <ag4288@nyu.edu>,
 "Hongeun Jung" <hj766@nyu.edu>,
 
-*"Isi Azu" <ioa213@nyu.edu>, "Isi Azu" <azuisioma@gmail.com>,
+*"Isi Azu" <ioa213@nyu.edu>,
 "Jinyi Fu" <jf2685@nyu.edu>,
 
 *"Jung Min Hong" <jmh810@nyu.edu>,
@@ -45,7 +45,7 @@
 * "Luna- Qingyuan Chen"<qc359@nyu.edu>,--[learning Numbers in Chinese](https://www.dropbox.com/s/cde17qlqst36ap9/ICM%20WEEK4%20Luna-Qingyuan%20Chen.zip)
 * "Jinyi Fu" <jf2685@nyu.edu>,-- [color wave](https://www.dropbox.com/s/uxt9d39n7552slu/homework4.pde)
 
-*"Chrisanthy Surya" <crs506@nyu.edu>, --[Mickey & Minnie](http://www.alilsegue.com/?p=253)
+* "Chrisanthy Surya" <crs506@nyu.edu>, --[Mickey & Minnie](http://www.alilsegue.com/?p=253)
 
 * Meg Studer<mcs694@nyu.edu>,--[very simple zoom-dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk4_partialzoom)
 
