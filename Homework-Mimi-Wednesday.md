@@ -21,6 +21,7 @@ Contribute a question!
 
 1) Aankit says: "For those of you wanting to post your sketches on your blog, if you haven't found it already. [Rejoice!](http://wordpress.org/plugins/processing-js-easy/). Sorry not a question, but maybe people will see & read this?
 
+
 ### Add Your Homework
 * Aankit: 
 * Allison: 
@@ -33,7 +34,7 @@ Contribute a question!
 * Nevena: 
 * Sisa: 
 * Zander: 
-* Zoe: 
+* Zoe:Managed to fix last weeks and somehow it evolved into this crazy hair-drawing game. [Dropbox Folder] (https://www.dropbox.com/home/ICM-2013/Week-4/Zoe)
 
 
 ---------------------------
