@@ -16,6 +16,9 @@
 
 *"Rosalie Yu" <hyy228@nyu.edu>, --[dropbox] (https://www.dropbox.com/s/2xybr8d0urhe2ee/mood_2), [Mood] (http://www.rosalieyu.com/?p=187)
 
+*"Rodrigo Narciso" <hyy228@nyu.edu>, --[dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Rodrigo)
+
+
 ## Week 3
 *"Mo Ran" <rm3599@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo)
 
