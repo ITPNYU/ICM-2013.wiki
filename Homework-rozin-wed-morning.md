@@ -39,7 +39,7 @@
 ---------------------------
 ## Week 4
 * "Edwin Reed-Sanchez" <elr210@nyu.edu>,--[Earth Comet v 2](http://itp.junglebrains.com/commets-continues/)
- 
+*  "Amanda Gelb" <gelbamanda@gmail.com>,-- [Carrots https://www.dropbox.com/s/clu91188f2tnswx/Coloring_Carrots__Functions.zip 
 ---------------------------
 
 ## Week 3 
