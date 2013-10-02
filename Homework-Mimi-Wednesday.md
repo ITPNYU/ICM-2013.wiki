@@ -33,7 +33,7 @@ Contribute a question!
 * Joelle: 
 * Nevena: 
 * Sisa: 
-* Zander: (http://www.zanderwhitehurst.com/ITP/?p=288) [MARBLES]
+* Zander: (http://www.zanderwhitehurst.com/ITP/?p=288) MARBLES
 * Zoe:Managed to fix last weeks and somehow it evolved into this crazy hair-drawing game. [Dropbox Folder] (https://www.dropbox.com/home/ICM-2013/Week-4/Zoe)
 
 
