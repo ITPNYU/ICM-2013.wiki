@@ -27,7 +27,7 @@ Homework: Modularize: organize your draw loop into functions.  Reuse: see if you
 * WoonYung Choi --
 * Yu Ji --
 * Tessa Ndiaye --
-* Saki Hayashi -- 
+* Saki Hayashi -- [controlling gravity](http://www.sakihayashi.net/?p=275)
 
 ---------------------------
 ## Week 3
