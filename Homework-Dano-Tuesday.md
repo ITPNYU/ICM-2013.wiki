@@ -22,8 +22,8 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Yiyang Liang -- Kate Sukpisan 
 * Kyle Greenberg --  Billy Dang 
 * Leslie Lin --  Claire Kearney-Volpe 
-* Clio Davis -- Corey Boling -- 
-* Jeff Ong -- Joy Li-- 
+* Clio Davis -- Corey Boling 
+* Jeff Ong -- Joy Li
 
 **Regular Homework**
 * Alon Chitayat 
