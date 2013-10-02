@@ -47,6 +47,8 @@
 
 *"Rodrigo Narciso" <rng245@nyu.edu>, --[dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Rodrigo)
 
+*"Dan Melancon" <dpm346@nyu.edu>, --[dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Dan%20Melancon)
+
 
 ## Week 3
 *"Mo Ran" <rm3599@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo)
