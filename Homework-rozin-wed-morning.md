@@ -41,7 +41,9 @@
 * "Edwin Reed-Sanchez" <elr210@nyu.edu>,--[Earth Comet v 2](http://itp.junglebrains.com/commets-continues/)
 * "Amanda Gelb" <gelbamanda@gmail.com>,-- [Carrots v2](https://www.dropbox.com/s/clu91188f2tnswx/Coloring_Carrots__Functions.zip)
 * "Yu HU" <yh1300@nyu.edu>,--[WeChat Data Visualization v 2](http://www.yuhu2015itper.com/?page_id=339)--[Dropbox](https://www.dropbox.com/sh/xd72m8gtcd0jr8c/PltECEjOL1)
----------------------------
+
+* "Jinyi Fu" <jf2685@nyu.edu>,-- [color wave](https://www.dropbox.com/s/uxt9d39n7552slu/homework4.pde)
+
 
 ## Week 3 
 
