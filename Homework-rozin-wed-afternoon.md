@@ -8,6 +8,35 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+
+
+## Week 5 couples for "class swapping"
+- E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
+
+
+
+*"Bing Huang" <bh865@nyu.edu>,
+"Chin-Hsuan Wu" <chw323@nyu.edu>,
+
+*"Danqing Wang" <dw1545@nyu.edu>,
+"Alina Balean" <ab4218@nyu.edu>, 
+
+*"Eunjin Kim" <ek1920@nyu.edu>,
+"Rosalie Yu" <hyy228@nyu.edu>,
+
+*"Ran Mo" <rm3599@nyu.edu>, 
+"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,
+
+*"Sabrina Osmany" <sho229@nyu.edu>,
+"Batu Sayici" <bs736@nyu.edu>,
+
+*"Sheri Manson" <sm5234@nyu.edu>,
+"Daniel Melancon" <dpm346@nyu.edu>,
+
+*"Susanne Forchheimer" <csf305@nyu.edu>
+"Kina Smith" <kbs323@nyu.edu>,
+
+
 ---------------------------
 ## Week 4
 *"Susanne Forchheimer" <csf305@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Susanne%20Forchheimer),  [Buttongame - functions] (http://www.forchheimer.se/susanne/ITP/?cat=3)
