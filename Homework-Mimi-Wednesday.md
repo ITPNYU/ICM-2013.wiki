@@ -28,7 +28,7 @@ Contribute a question!
 * Aankit: 
 * Allison: [View Sketch: mag field (sort of)](http://www.allisonye.com/icm/?p=39) | [Download Code: Dropbox](https://www.dropbox.com/s/q79f6jeyjj26vol/stripes.pde)
 * Rena:  
-* Devin: 
+* Devin: Took last week's homework and converted the code into functions. Attempted to add additional functionality by connecting the shapes when the mouseClick changes the XY coordinates, but was not completely successful... I'd love to learn more about how to use time-based stuff. [Dropbox] (https://www.dropbox.com/s/s005ehj6ifh00oc/Topographic_Art_v17.pde)
 * Hellyn: Fixed most of last week's homework & added functions. [Sketch: Noise Deck](http://hellyn.com/ICM/week4/web-export/index.html) | [Dropbox Folder] (https://www.dropbox.com/s/1q9mlnzr19go742/HT_HW4_Noise_Deck_Functions_100213.pde)
 * Jake: [Sketch: Bouncing bird](http://jakeontheinternet.com/ICM/Week4/Birdasfunction/) | [Dropbox]
 (https://www.dropbox.com/home/ICM-2013/Week-4/Jake/bird_as_a_function)
