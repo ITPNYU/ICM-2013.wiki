@@ -27,7 +27,7 @@ Contribute a question!
 * Allison: 
 * Rena:  
 * Devin: 
-* Hellyn:[Sketch: Noise Deck] Fixed most of last week's homework & added functions. (http://hellyn.com/ICM/week4/web-export/index.html) [Dropbox Folder] (https://www.dropbox.com/s/1q9mlnzr19go742/HT_HW4_Noise_Deck_Functions_100213.pde)
+* Hellyn: Fixed most of last week's homework & added functions. [Sketch: Noise Deck](http://hellyn.com/ICM/week4/web-export/index.html) [Dropbox Folder] (https://www.dropbox.com/s/1q9mlnzr19go742/HT_HW4_Noise_Deck_Functions_100213.pde)
 * Jake: 
 * Jerllin: 
 * Joelle: 
