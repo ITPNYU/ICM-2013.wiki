@@ -48,6 +48,7 @@
 
 * Meg Studer<mcs694@nyu.edu>,--[very simple zoom-dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk4_partialzoom)
 
+* "Tan Ma"<tm1947@nyu.edu>,--[Hitting Game](http://mamatantan.com/?p=176)
 
 ## Week 3 
 
