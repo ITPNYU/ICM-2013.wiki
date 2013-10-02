@@ -24,10 +24,11 @@ Contribute a question!
 2) I was trying to create a function that would accept arguments and move a shape with a float return, but when trying to multiply the speedfactor by -1 to reverse direction the function would still only return a positive value. (Jake) 
 
 3) I struggled with figuring out how to change colors for the buttons in my sketch. I couldn't quite figure out how to make the play button change one color, and the pause button change another color when pressed. Currently they both change colors at the same time. (Hellyn)
+4) Well, I figured out how to call a variable from a class. I still didn't figure out what is wrong with 'music' button variable; It works in one sketch, but in the next, when I've changed the code with if statement for X variable, I lost the 'music' . tomorrow
 
 
 ### Add Your Homework
-* Aankit: [dropbox](https://www.dropbox.com/s/sis1twlbfiqtf24/fibonacci.pde);
+* Aankit: 
 * Allison: [View Sketch: mag field (sort of)](http://www.allisonye.com/icm/?p=39) | [Download Code: Dropbox](https://www.dropbox.com/s/q79f6jeyjj26vol/stripes.pde)
 * Rena:  
 * Devin: Took last week's homework and converted the code into functions. Attempted to add additional functionality by connecting the shapes when the mouseClick changes the XY coordinates, but was not completely successful... I'd love to learn more about how to use time-based stuff. [Dropbox] (https://www.dropbox.com/s/s005ehj6ifh00oc/Topographic_Art_v17.pde)
