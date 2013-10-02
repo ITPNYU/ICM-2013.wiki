@@ -29,7 +29,7 @@
 
 *"Dan Melancon" <dpm346@nyu.edu>, --[Ellipse Variations] (http://www.danmelancon.com/icm/ellipse-variations/)
 * Danqing Wang<dw1545@nyu.edu>, -- [Pac-Man] (http://www.wangdanqing.com/?p=155)
-* Sheri Manson <sm5234@nyu.edu>, -- [PaintSonic2 - disappearing ellipses] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Sheri%20Manson)
+* S Manson, -- [PaintSonic2 - disappearing ellipses] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Sheri%20Manson)
 
 * Chin-hsuan Wu <chw323@nyu.edu>, -- [Whac-a-mole] (http://www.wuchinhsuan.com/blog/?p=55)
 
@@ -55,7 +55,7 @@
 -- [Our World](http://kinasmith.com/wk2-homework) [dropbox](http://www.dropbox.com/s/cgzu895vxy6eq97/sketch_animation_130914b.pde)
 
 *"Rodrigo Narciso Gouveia da Silva" <rng245@nyu.edu>,  - [Colors poetry] (http://www.rodrigonarciso.com.br/blog/action-mouse-and-sound/)
-"Sheri Manson" <sm5234@nyu.edu>,(CTU_CPU_Animation: http://bit.ly/1dpDGW9)
+"S Manson",(CTU_CPU_Animation: http://bit.ly/1dpDGW9)
 "Susanne Forchheimer" <csf305@nyu.edu> (dropbox PaintSonic : http://bit.ly/1a4IjDk)
 
 *"Sabrina Osmany" <sho229@nyu.edu> -- [ColourWheel](http://www.itpadventures.com/icm) | [Video] (https://vimeo.com/74789510)
@@ -72,7 +72,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Rosalie Yu -- [Midnight in Brooklyn](http://www.rosalieyu.com/wp-content/uploads/2013/09/Midnight-Brooklyn.png)
 * Dan Melancon -- [Monster wearing hat](http://www.danmelancon.com/icm/week-1-homework/)
 * Rodrigo Narciso -- [Nature](http://www.rodrigonarciso.com.br/blog/icm-1/)
-* Sheri Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
+* S Manson -- [CTU](http://www.createtheunthinkable.com/category/icm/)
 * Danqing Wang -- [pixel](http://www.wangdanqing.com/?p=4)
 * Batu Sayici -- [Giant Spider Crane of Death](http://batusayici.com/?p=32)
 * Chin-hsuan Wu -- [Kyle from SouthPark](http://www.wuchinhsuan.com/blog/?p=4)
