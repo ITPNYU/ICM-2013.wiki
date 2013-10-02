@@ -9,6 +9,11 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Week 4
+* "Edwin Reed-Sanchez" <elr210@nyu.edu>,--[Earth Comet v 2](http://itp.junglebrains.com/commets-continues/)
+ 
+---------------------------
+
 ## Week 3 
 
 * "Regina (JungMin) Hong" <jmh810@nyu.edu>,--[Ant Pesticide](http://reginahjm.wordpress.com/2013/09/25/icm-week-3_hw/)
