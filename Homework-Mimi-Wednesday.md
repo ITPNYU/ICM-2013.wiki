@@ -28,8 +28,8 @@ Contribute a question!
 * Rena:  
 * Devin: 
 * Hellyn: Fixed most of last week's homework & added functions. [Sketch: Noise Deck](http://hellyn.com/ICM/week4/web-export/index.html) | [Dropbox Folder] (https://www.dropbox.com/s/1q9mlnzr19go742/HT_HW4_Noise_Deck_Functions_100213.pde)
-* Jake: 
-* Jerllin: I don't know what this is. I basically made my bouncing ellipse a function, added a for loop and voila: [Dropbox] (https://www.dropbox.com/sh/vlztgo6erkx87nw/TbXmgx_gW5)
+* Jake: [Sketch: Bouncing bird](http://jakeontheinternet.com/ICM/Week4/Birdasfunction/) | [Dropbox]
+(https://www.dropbox.com/home/ICM-2013/Week-4/Jake/bird_as_a_function)* Jerllin: I don't know what this is. I basically made my bouncing ellipse a function, added a for loop and voila: [Dropbox] (https://www.dropbox.com/sh/vlztgo6erkx87nw/TbXmgx_gW5)
 * Joelle: 
 * Nevena: 
 * Sisa: 
