@@ -21,6 +21,8 @@ Contribute a question!
 
 1) Aankit says: "For those of you wanting to post your sketches on your blog, if you haven't found it already. [Rejoice!](http://wordpress.org/plugins/processing-js-easy/). Sorry not a question, but maybe people will see & read this?
 
+2) I was trying to create a function that would accept arguments and move a shape with a float return, but when trying to multiply the speedfactor by -1 to reverse direction the function would still only return a positive value. (Jake) 
+
 
 ### Add Your Homework
 * Aankit: 
