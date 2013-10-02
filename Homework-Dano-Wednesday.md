@@ -14,7 +14,7 @@
 ## Week 4
 Homework: Modularize: organize your draw loop into functions.  Reuse: see if you can get one function to do slightly different things depending on what parameters you send it.  Reflect on your existence as your cognitive load lessens while the pizzazz of your work stays the same or increases.
 
-* Amelia Winger-Bearskin --
+* Amelia Winger-Bearskin --[USB MIDI control in processing](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- 
 * Michelle Lin -- 
 * David Tracy -- 
