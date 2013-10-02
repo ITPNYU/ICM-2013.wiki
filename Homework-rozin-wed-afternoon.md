@@ -43,7 +43,7 @@
 
 *"Kina Smith" <kbs323@nyu.edu>, --[dropbox] (https://www.dropbox.com/sh/3yn915fa14sjcid/DnO_mxtYvV), [wk4 Homework] (http://kinasmith.com/icm-wk-4)
 
-*"Bing Huang" <bh865@nyu.edu>, --[dropbox] (*"Kina Smith" <kbs323@nyu.edu>, --[dropbox] (https://www.dropbox.com/sh/3yn915fa14sjcid/DnO_mxtYvV)), [wk4 Homework] (http://kinasmith.com/icm-wk-4)
+*"Bing Huang" <bh865@nyu.edu>,--[dropbox] (https://www.dropbox.com/sh/3yn915fa14sjcid/DnO_mxtYvV)), [Rain_Drop] 
 
 *"Rosalie Yu" <hyy228@nyu.edu>, --[dropbox] (https://www.dropbox.com/s/2xybr8d0urhe2ee/mood_2), [Mood] (http://www.rosalieyu.com/?p=187)
 
