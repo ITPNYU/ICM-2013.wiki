@@ -32,7 +32,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Ben --
 * Jiwon -- [snowflake](http://www.jiwonyoonworks.com/?p=157)
 * Julia --
-* Adrian --
+* Adrian -- http://www.sasitp.com/?p=143
 * Ziv --
 * Inpyo --
 * Uttam --
