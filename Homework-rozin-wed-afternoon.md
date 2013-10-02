@@ -51,6 +51,7 @@
 
 *"Dan Melancon" <dpm346@nyu.edu>, --[dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Dan%20Melancon)
 
+*"Chin-hsuan Wu" <chw323@nyu.edu>, --[dropbox] (https://www.dropbox.com/sh/w0gmtxa4puwf5d7/LERdAWuuBI)
 
 ## Week 3
 *"Mo Ran" <rm3599@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%203%20Homework/Ran%20Mo)
