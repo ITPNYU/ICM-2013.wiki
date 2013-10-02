@@ -17,7 +17,7 @@ Homework: Modularize: organize your draw loop into functions.  Reuse: see if you
 * Amelia Winger-Bearskin --[USB MIDI control in processing](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- 
 * Michelle Lin -- [Modularized Wheels](http://www.whatthebagel.com/2013/10/02/week-4-modularized-code/)
-* David Tracy -- 
+* David Tracy -- [fruitLoopsWithinLoops](http://www.davidptracy.com/?p=138) [Modularized Lonely Pong](...)
 * Alejandra Medina 
 * Roy Park  --
 * Seiya Kobayashi -- 
