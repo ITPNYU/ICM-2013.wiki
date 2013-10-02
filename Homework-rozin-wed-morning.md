@@ -44,7 +44,9 @@
 
 * "Jinyi Fu" <jf2685@nyu.edu>,-- [color wave](https://www.dropbox.com/s/uxt9d39n7552slu/homework4.pde)
 
-* "Chrisanthy Surya" <crs506@nyu.edu>, --[Mickey & Minnie](http://www.alilsegue.com/?p=253)
+*"Chrisanthy Surya" <crs506@nyu.edu>, --[Mickey & Minnie](http://www.alilsegue.com/?p=253)
+
+* Meg Studer<mcs694@nyu.edu>,--[very simple zoom-dropbox](https://www.dropbox.com/home/icm2013-rozin-morn/meg_studer/wk4_partialzoom)
 
 
 ## Week 3 
