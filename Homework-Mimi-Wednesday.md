@@ -7,6 +7,37 @@
 * A word about JavaScript mode and Processing.js | [Instructions](https://github.com/ITPNYU/ICM-2013/wiki/JavaScript-Mode-Instructions)
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
+## Week 5
+- READ
+    - Chapters 7-8 from Learning Processing.
+    - Chapters 8-9 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
+- WATCH (preview next week's content)
+    -  [Videos 9.0-9.4](http://icm.shiffman.net/9.0/)
+- DO
+    - Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
+        - Take something you've already done and turn something in your sketch into a class (e.g. a ball, a line, a bird, a car, a plane!)
+        - Or, start fresh!
+    - E-mail the code for a class to your partner.  You'll get one from them too.  Try incorporating the class sent to you into your sketch. Comment your code so your partner can understand what's going on!
+
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+*
+
+
+### Add Your Homework
+* Aankit: 
+* Allison:
+* Rena:  
+* Devin: 
+* Hellyn: 
+* Jake: 
+* Jerllin: 
+* Joelle: 
+* Nevena: 
+* Sisa: 
+* Zander: 
+* Zoe:
+
 ## Week 4
 * [EXAMPLE CODE](https://github.com/shiffman/LearningProcessing/tree/master/chp07_functions)
 * DO
