@@ -17,7 +17,7 @@
     - Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
         - Take something you've already done and turn something in your sketch into a class (e.g. a ball, a line, a bird, a car, a plane!)
         - Or, start fresh!
-    - E-mail the code for a class to your partner.  You'll get one from them too.  Try incorporating the class sent to you into your sketch. Take care with naming your variables and comment your code so your partner can understand what's going on!
+    - E-mail the code for a class to your partner.  You'll get one from them too.  Try incorporating the class sent to you into your sketch. Take care with naming your variables and comment your code so your partner can understand what's going on. And, communicate with each other when you get stuck!
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
