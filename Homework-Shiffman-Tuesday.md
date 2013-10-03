@@ -76,7 +76,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Sam](http://lav.io/2013/09/turning-a-camera-into-an-instrument-of-sorts), [Aaron](http://www.ambientisotopy.com/?cat=3)
 * [Adarsh, Jason](http://www.itp.jasonsigal.cc/icm-week-3-many-ripples/)
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
-* [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), Karen
+* [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), [Karen](http://itp.karenbeta.com/?p=60)
 * Eamon, [Federico] (http://www.discoverfed.com/?p=249)
 * [Michael](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/), Rucha
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=138), Xinyi
