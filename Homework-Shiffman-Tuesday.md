@@ -62,7 +62,7 @@ Continue your work from last week and build off of some of the new concepts from
 * Michael -- 
 * Rucha --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=270)
-* Karen --(http://itp.karenbeta.com/?p=60)
+* [Karen](http://itp.karenbeta.com/?p=60)
 * Xinyi --
 * Gladys --
 * Jason --
