@@ -11,6 +11,40 @@
 
 ---------------------------
 
+## Week 5
+Homework: Further modularize your code into objects. If you have already worked with objects find something that intrigues you about something you have already done and go further.  Arrays are the next technical challenge.  If you have already mastered objects, a prose blog post would be welcome.  Perhaps about what we talked about in class, the differences between computational media and traditional media.  Is computational media better depicting our subjective experience or are we conforming to the new capabilities of computational media?
+
+I am also asking you to try an object exchange.  I will email you pairs.  You should email your partner a class.  Try to see if you can get your partner's object to work in a sketch.
+
+**Pairs for Object Exchange**
+
+* Amelia Winger-Bearskin -- John Choi -- 
+* Michelle Lin -- Yu Ji --
+* David Tracy --  Saki Hayashi -- 
+* Roy Park  -- Tessa Ndiaye --
+* Seiya Kobayashi --  Alejandra Medina 
+* Kristina Budelis -- Sharon De La Cruz- 
+* WoonYung Choi -- Maximo Sica --
+
+
+**Regular Work**
+* Amelia Winger-Bearskin --
+* John Choi -- 
+* Michelle Lin -- 
+* David Tracy -- 
+* Alejandra Medina 
+* Roy Park  --
+* Seiya Kobayashi -- 
+* Kristina Budelis
+* Sharon De La Cruz- 
+* Maximo Sica --
+* WoonYung Choi --
+* Yu Ji --
+* Tessa Ndiaye --
+* Saki Hayashi --
+
+
+---------------------------
 ## Week 4
 Homework: Modularize: organize your draw loop into functions.  Reuse: see if you can get one function to do slightly different things depending on what parameters you send it.  Reflect on your existence as your cognitive load lessens while the pizzazz of your work stays the same or increases.
 
