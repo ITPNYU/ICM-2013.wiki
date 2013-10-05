@@ -47,7 +47,7 @@ Continue your work from last week and build off of some of the new concepts from
 5. What built-in Processing objects (String, PFont, PVector, PShape, PImage, etc.) can you use?
 
 * [Laura](http://www.jhclaura.com/icm_4_patchballsflies/)
-* Karam --
+* [Karam] (http://www.byunnnn.com/?p=310)
 * [Sharang](http://sharangbiswas.wordpress.com/2013/10/01/hw-week-4-more-classes-and-objects/)
 * Brian --
 * [Sam](http://lav.io/2013/10/ticker/)
