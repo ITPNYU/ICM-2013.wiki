@@ -32,7 +32,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Federico
 * Michael -- 
 * Rucha --
-* Salem
+* [Salem] (http://www.rbknrbkn.com/workandprogress/?p=335) 
 * Karen --
 * Xinyi --
 * Gladys --
