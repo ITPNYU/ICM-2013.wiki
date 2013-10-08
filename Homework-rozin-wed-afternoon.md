@@ -30,7 +30,7 @@
 *"Sabrina Osmany" <sho229@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>,
 
-*"Sheri Manson" <sm5234@nyu.edu>,
+*"S Manson" <sm5234@nyu.edu>,
 "Daniel Melancon" <dpm346@nyu.edu>,
 
 *"Susanne Forchheimer" <csf305@nyu.edu>
@@ -39,6 +39,9 @@
 
 ---------------------------
 ## Week 4
+
+* "S Manson" <sm5234@nyu.edu>,[dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Sheri%20Manson), [Video Sonic Paint]
+
 *"Susanne Forchheimer" <csf305@nyu.edu>, -- [dropbox] (https://www.dropbox.com/home/icm2013-rozin-after/Week%204%20Homework/Susanne%20Forchheimer),  [Buttongame - functions] (http://www.forchheimer.se/susanne/ITP/?cat=3)
 
 *"Kina Smith" <kbs323@nyu.edu>, --[dropbox] (https://www.dropbox.com/sh/3yn915fa14sjcid/DnO_mxtYvV), [wk4 Homework] (http://kinasmith.com/icm-wk-4)
