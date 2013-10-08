@@ -26,7 +26,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Jeff Ong -- Joy Li
 
 **Regular Homework**
-* Alon Chitayat 
+* Alon Chitayat  -[Skyline automaker] (http://itp.animishmish.com/itp/2013/10/08/icm-week-5-skyline-automaker/)
 * Dana Reginiano- 
 * Vicci Ho -- [blog: Who is in control?] (http://www.vicciho.com/who-is-in-control/)
 * Clio Davis --
