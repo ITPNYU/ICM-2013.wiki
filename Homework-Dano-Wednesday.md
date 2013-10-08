@@ -49,7 +49,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 Homework: Modularize: organize your draw loop into functions.  Reuse: see if you can get one function to do slightly different things depending on what parameters you send it.  Reflect on your existence as your cognitive load lessens while the pizzazz of your work stays the same or increases.
 
 * Amelia Winger-Bearskin --[USB MIDI control in processing](http://www.inventioninbrooklyn.com/?cat=3)
-* John Choi -- 
+* John Choi -- [3D wheel] (http://www.j-namuchoi.com/?p=205)
 * Michelle Lin -- [Modularized Wheels](http://www.whatthebagel.com/2013/10/02/week-4-modularized-code/)
 * David Tracy -- [fruitLoopsWithinLoops](http://www.davidptracy.com/?p=138) and [Modularized Lonely Pong](http://www.davidptracy.com/?p=141)
 * Alejandra Medina 
