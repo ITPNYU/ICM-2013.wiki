@@ -29,7 +29,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * [Kate](http://make.kategodwin.com/post/63448415009/more-code-rewrites-for-me-this-week-i-explored-2d)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=74)
 * Eamon --
-* Federico
+* [Federico1]--(http://www.discoverfed.com/?p=362) [Federico2]--(http://www.discoverfed.com/?p=354)
 * Michael -- 
 * Rucha --
 * [Salem] (http://www.rbknrbkn.com/workandprogress/?p=335) 
