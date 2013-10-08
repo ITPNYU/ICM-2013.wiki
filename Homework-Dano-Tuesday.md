@@ -37,7 +37,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Billy Dang -- 
 * Claire Kearney-Volpe --[Dinos](http://ckvitp.blogspot.com/)
 * Corey Boling -- 
-* Justin Restauri --
+* Justin Restauri -- [Monet/Frogger Mashup](http://justinr.me/?p=163)
 * Leslie Lin -- 
 * Monique Saunders --
 * Yiyang Liang -- 
