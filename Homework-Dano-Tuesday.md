@@ -31,7 +31,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Vicci Ho -- 
 * Clio Davis --
 * Kyle Greenberg -- 
-* Alejandro Puentes -- 
+* Alejandro Puentes -- [Jellyfish] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- 
 * Jeff Ong -- 
 * Billy Dang -- 
