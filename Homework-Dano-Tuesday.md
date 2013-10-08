@@ -33,7 +33,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Kyle Greenberg -- 
 * Alejandro Puentes -- [Jellyfish] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- 
-* Jeff Ong -- 
+* Jeff Ong --  [Computational v. Not] (http://www.jffng.com/ITP/computational-media-tradional-media/)
 * Billy Dang -- 
 * Claire Kearney-Volpe --
 * Corey Boling -- 
