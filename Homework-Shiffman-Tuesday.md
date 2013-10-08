@@ -22,7 +22,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Sharang
 * Brian --
 * Sam
-* John
+* [John] (http://www.jefarrell.com/itp/?p=91)
 * Aaron
 * Adarsh -- 
 * [Jason] (http://www.itp.jasonsigal.cc/pond-3d-processing-maxmsp/)
