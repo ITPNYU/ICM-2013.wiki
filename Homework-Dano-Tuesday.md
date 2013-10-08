@@ -35,7 +35,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Kate Sukpisan -- 
 * Jeff Ong --  [Computational v. Not] (http://www.jffng.com/ITP/computational-media-tradional-media/)
 * Billy Dang -- 
-* Claire Kearney-Volpe --
+* Claire Kearney-Volpe --[Dinos](http://ckvitp.blogspot.com/)
 * Corey Boling -- 
 * Justin Restauri --
 * Leslie Lin -- 
