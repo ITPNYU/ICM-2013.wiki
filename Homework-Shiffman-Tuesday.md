@@ -25,7 +25,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * John
 * Aaron
 * Adarsh -- 
-* Jason
+* [Jason] (http://www.itp.jasonsigal.cc/pond-3d-processing-maxmsp/)
 * [Kate](http://make.kategodwin.com/post/63448415009/more-code-rewrites-for-me-this-week-i-explored-2d)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=74)
 * Eamon --
