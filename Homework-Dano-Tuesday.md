@@ -28,7 +28,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 **Regular Homework**
 * Alon Chitayat 
 * Dana Reginiano- 
-* Vicci Ho -- 
+* Vicci Ho -- [blog: Who is in control?] (http://www.vicciho.com/who-is-in-control/)
 * Clio Davis --
 * Kyle Greenberg -- 
 * Alejandro Puentes -- [Jellyfish] (http://itping.wordpress.com/icm/)
