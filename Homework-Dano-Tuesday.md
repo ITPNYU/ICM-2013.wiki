@@ -41,7 +41,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Leslie Lin -- 
 * Monique Saunders --
 * Yiyang Liang -- 
-* Joy Li-- 
+* Joy Li-- [Surviving Man & Catching Game] (http://www.joyliatitp.com/?p=135)
 
 ---------------------------
 
