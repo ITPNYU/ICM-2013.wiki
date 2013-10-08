@@ -27,7 +27,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Adarsh -- 
 * Jason
 * [Kate](http://make.kategodwin.com/post/63448415009/more-code-rewrites-for-me-this-week-i-explored-2d)
-* Caitlin
+* [Caitlin](http://www.phasesofsputnik.com/blog/?p=74)
 * Eamon --
 * Federico
 * Michael -- 
