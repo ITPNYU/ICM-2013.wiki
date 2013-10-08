@@ -37,7 +37,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Seiya Kobayashi -- 
 * Kristina Budelis
 * Sharon De La Cruz- 
-* Maximo Sica --
+* Maximo Sica -- [Some beta thoughts around Computational media] (http://babelbubble.com/?p=82)
 * WoonYung Choi --
 * Yu Ji --
 * Tessa Ndiaye --
