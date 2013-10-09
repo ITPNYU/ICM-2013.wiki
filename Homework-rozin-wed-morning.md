@@ -20,7 +20,8 @@
 "Hongeun Jung" <hj766@nyu.edu>,
 
 *"Isi Azu" <ioa213@nyu.edu>,
-"Jinyi Fu" <jf2685@nyu.edu>,
+"Jinyi Fu" <jf2685@nyu.edu>--[Roughly version of scramble square]
+(https://www.dropbox.com/s/8iohays6p7zgumi/ScrambledSquares.pde)
 
 *"Jung Min Hong" <jmh810@nyu.edu>,
 "Neil Solomon" <nss274@nyu.edu>,
