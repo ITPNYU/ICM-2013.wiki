@@ -31,7 +31,7 @@ Contribute a question!
 * Devin: [Jerllin's Original Sketch] (https://www.dropbox.com/sh/qbkraemt8ujlkn6/_nGc7wJk9K) -- [My Sketch Using Jerllin's Class] (https://www.dropbox.com/sh/8oti1ni44mkd7g4/Aay1dNqBFR) -- [BONUS: Shark Attack!] (https://www.dropbox.com/sh/fbhhixad8rendvy/kllNeRuire)
 * Hellyn: 
 * Jake: 
-* Jerllin: 
+* Jerllin: [Didn't do Devin's sketch justice. I...I'm very unimaginative sometimes] (https://www.dropbox.com/home/ICM-2013/Week-5/shark_v3)
 * Joelle: 
 * Nevena: 
 * Sisa: 
