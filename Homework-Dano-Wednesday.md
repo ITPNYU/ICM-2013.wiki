@@ -34,7 +34,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * David Tracy -- [balls everywhere] (http://www.davidptracy.com/?p=161)
 * Alejandra Medina 
 * Roy Park  --
-* Seiya Kobayashi -- 
+* Seiya Kobayashi -- [Cube LED] (http://s5884.com/itp/2013/10/08/cube-led/)
 * Kristina Budelis
 * Sharon De La Cruz- 
 * Maximo Sica -- [Some beta thoughts around Computational media] (http://babelbubble.com/?p=82)
