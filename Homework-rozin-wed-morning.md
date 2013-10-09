@@ -30,7 +30,7 @@
 "Chrisanthy Surya" <crs506@nyu.edu>,
 
 *"Tan Ma" <tm1947@nyu.edu>,
-"Megan Studer" <mcs694@nyu.edu>,
+"Megan Studer" <mcs694@nyu.edu>,--[Snowflakes-working count] [Dropbox] (https://www.dropbox.com/s/d8eby4mslc88y1x/studer_spirosnowwind-works.zip) [Blog-various version and original class links] (http://www.specious-space.org/catching-snowflakes/)
 
 *"Eojin Chae" <ec1958@nyu.edu>,
 "Yu Hu" <yh1300@nyu.edu>  [Week 5]--(http://www.yuhu2015itper.com/?page_id=434).  ++[Dropbox](https://www.dropbox.com/sh/oqb6dpc2sxtvzst/tqSCc5JJBt)--[unfinished]++[Dropbox](https://www.dropbox.com/sh/5udawzakkbtv9ci/Qp2ZD91l3f)
