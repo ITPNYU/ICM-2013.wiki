@@ -18,6 +18,8 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 
 Note that only the names in bold (1/3 of the class) below will present. Everyone else will either present the "video" or data" assignments in the following weeks. You should all complete all assignments, however, and of course you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
+Don't forget to link your name to your blog post.
+
 * Presenters: **Laura, Karam, Sharang, Brian, Sam, John**
 * Everyone else: Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon, Federico,Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
