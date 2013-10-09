@@ -23,6 +23,10 @@ Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * I couldn't quite figure out why the color of the line drawing and the circle that go up the sketch are the same colors even though they are different classes. It seems I may have put one the objects in the wrong order, but can't quite seem to correct it. The lines are supposed to be white and the circles this pinkish gray color. (Hellyn)
 
+* I can't get my shark's laser beam to start at the X-coordinate that I want it to. Please help me. (Devin)
+
+* With OOP, how do you make an object display in front of/behind another object? (Devin)
+
 
 ### Add Your Homework
 * Aankit: 
@@ -59,10 +63,6 @@ Contribute a question!
 4) Well, I figured out how to call a variable from a class. I still didn't figure out what is wrong with 'music' button variable; It works in one sketch, but in the next, when I've changed the code with if statement for X variable, I lost the 'music' . tomorrow
 
 5) and why adding decimal value doesn't work here: [View Sketch:] (https://www.dropbox.com/home/ICM-2013/Week-4/Neva/rect_around)  (neva)
-
-6) I can't get my shark's laser beam to start at the X-coordinate that I want it to. Please help me. (Devin)
-
-7) With OOP, how do you make an object display in front of/behind another object? (Devin)
 
 ### Add Your Homework
 * Aankit: 
