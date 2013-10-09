@@ -28,7 +28,7 @@ Contribute a question!
 * Aankit: 
 * Allison:
 * Rena:  
-* Devin: 
+* Devin: [Jerllin's Original Sketch] (https://www.dropbox.com/sh/qbkraemt8ujlkn6/_nGc7wJk9K) [My Sketch Using Jerllin's Class] (https://www.dropbox.com/sh/8oti1ni44mkd7g4/Aay1dNqBFR) [BONUS: Shark Attack!] (https://www.dropbox.com/sh/fbhhixad8rendvy/kllNeRuire)
 * Hellyn: 
 * Jake: 
 * Jerllin: 
@@ -59,6 +59,8 @@ Contribute a question!
 4) Well, I figured out how to call a variable from a class. I still didn't figure out what is wrong with 'music' button variable; It works in one sketch, but in the next, when I've changed the code with if statement for X variable, I lost the 'music' . tomorrow
 
 5) and why adding decimal value doesn't work here: [View Sketch:] (https://www.dropbox.com/home/ICM-2013/Week-4/Neva/rect_around)  (neva)
+
+6) I can't get my shark's laser beam to start at the X-coordinate that I want it to. Please help me. (Devin)
 
 ### Add Your Homework
 * Aankit: 
