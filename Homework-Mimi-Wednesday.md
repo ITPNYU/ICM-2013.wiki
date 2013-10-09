@@ -21,7 +21,7 @@
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* I couldn't quite figure out why the color of the line drawing and the circle that go up the sketch are the same colors even though they are different classes. It seems I may have put one the objects in the wrong order, but can't quite seem to correct it. (Hellyn)
+* I couldn't quite figure out why the color of the line drawing and the circle that go up the sketch are the same colors even though they are different classes. It seems I may have put one the objects in the wrong order, but can't quite seem to correct it. The lines are supposed to be white and the circles this pinkish gray color. (Hellyn)
 
 
 ### Add Your Homework
