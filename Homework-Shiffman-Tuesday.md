@@ -8,6 +8,22 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+## Week 8: Data
+
+Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
+Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
+
+## Week 7: Pixels
+
+Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
+Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
+
+## Week 6: Simulation
+
+Presenters: **Laura, Karam, Sharang, Brian, Sam, John**
+Everyone else: Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon, Federico,Mike, Rucha, Salem, Xinyi, Gladys, Karen
+
+
 ## Week 5
 Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
 
@@ -29,6 +45,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * [Kate](http://make.kategodwin.com/post/63448415009/more-code-rewrites-for-me-this-week-i-explored-2d)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=74)
 * Eamon --
+* Pam --
 * [Federico1](http://www.discoverfed.com/?p=362)-- [Federico2](http://www.discoverfed.com/?p=354)
 * Michael -- 
 * Rucha --
@@ -58,6 +75,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Kate](http://make.kategodwin.com/post/62779081805/patterns-made-in-processing-shapes-are-translated)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=68)
 * Eamon --
+* Pam --
 * [Federico](http://www.discoverfed.com/?p=278)
 * Michael -- 
 * Rucha --
