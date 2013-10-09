@@ -28,7 +28,7 @@ Contribute a question!
 * Aankit: 
 * Allison:
 * Rena:  
-* Devin: [Jerllin's Original Sketch] (https://www.dropbox.com/sh/qbkraemt8ujlkn6/_nGc7wJk9K) [My Sketch Using Jerllin's Class] -- (https://www.dropbox.com/sh/8oti1ni44mkd7g4/Aay1dNqBFR) -- [BONUS: Shark Attack!] (https://www.dropbox.com/sh/fbhhixad8rendvy/kllNeRuire)
+* Devin: [Jerllin's Original Sketch] (https://www.dropbox.com/sh/qbkraemt8ujlkn6/_nGc7wJk9K) -- [My Sketch Using Jerllin's Class] (https://www.dropbox.com/sh/8oti1ni44mkd7g4/Aay1dNqBFR) -- [BONUS: Shark Attack!] (https://www.dropbox.com/sh/fbhhixad8rendvy/kllNeRuire)
 * Hellyn: 
 * Jake: 
 * Jerllin: 
