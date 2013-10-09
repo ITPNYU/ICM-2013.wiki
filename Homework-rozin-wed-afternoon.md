@@ -19,7 +19,7 @@
 "Chin-Hsuan Wu" <chw323@nyu.edu>,
 
 *"Danqing Wang" <dw1545@nyu.edu>,
-"Alina Balean" <ab4218@nyu.edu>, 
+"Alina Balean" <ab4218@nyu.edu>, [dropbox] (https://www.dropbox.com/sh/o5pwjbdu6sgimt4/gSNA_Ook5K)
 
 *"Eunjin Kim" <ek1920@nyu.edu>,
 "Rosalie Yu" <hyy228@nyu.edu>,
