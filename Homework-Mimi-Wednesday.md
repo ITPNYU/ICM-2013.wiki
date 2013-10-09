@@ -62,6 +62,8 @@ Contribute a question!
 
 6) I can't get my shark's laser beam to start at the X-coordinate that I want it to. Please help me. (Devin)
 
+7) With OOP, how do you make an object display in front of/behind another object? (Devin)
+
 ### Add Your Homework
 * Aankit: 
 * Allison: [View Sketch: mag field (sort of)](http://www.allisonye.com/icm/?p=39) | [Download Code: Dropbox](https://www.dropbox.com/s/q79f6jeyjj26vol/stripes.pde)
