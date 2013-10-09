@@ -41,7 +41,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * WoonYung Choi --
 * Yu Ji --
 * Tessa Ndiaye --
-* Saki Hayashi --
+* Saki Hayashi --[difficult ArrayList...](http://www.sakihayashi.net/?p=308)
 
 
 ---------------------------
