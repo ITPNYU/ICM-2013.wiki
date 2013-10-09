@@ -15,7 +15,7 @@
 2. E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
 
 * Michelle -- [circles](http://www.michellechandra.com/processing/object-oriented-processing/), Julia --
-* Diana -- , Kelly --
+* Diana -- , Kelly --[ooh, gumballs!] (http://www.dianacreates.com/)
 * Ben --, Ziv --
 * Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- 
 * Adrian --, Fletcher --
@@ -32,7 +32,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Ben --
 * Jiwon -- [snowflake](http://www.jiwonyoonworks.com/?p=157)
 * Julia --
-* Adrian -- http://www.sasitp.com/?p=143
+* Adrian -- [http://www.sasitp.com/?p=143]
 * Ziv --
 * Inpyo --
 * Uttam --
