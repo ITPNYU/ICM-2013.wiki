@@ -36,7 +36,7 @@ Contribute a question!
 * Nevena: 
 * Sisa: https://www.dropbox.com/sh/9rwkjcnzl1vuc6t/Wgq7as90kp
 * Zander: [FIZZY DRINKS](http://www.zanderwhitehurst.com/ITP/?p=291)
-* Zoe:
+* Zoe: [dropbox sketch] (https://www.dropbox.com/home/ICM-2013/Week-5/Zoe/record_ZKL_CLASS)
 
 ## Week 4
 * [EXAMPLE CODE](https://github.com/shiffman/LearningProcessing/tree/master/chp07_functions)
