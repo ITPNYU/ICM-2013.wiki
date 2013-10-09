@@ -19,7 +19,7 @@
 *"Amanda Gelb" <ag4288@nyu.edu>,
 "Hongeun Jung" <hj766@nyu.edu>,
 
-*"Isi Azu" <ioa213@nyu.edu>,
+*"Isi Azu" <ioa213@nyu.edu>--[Draw Orbit Circle] (https://www.dropbox.com/s/xh98zv07peu92tx/orbitRotateClass_painter.zip),
 "Jinyi Fu" <jf2685@nyu.edu>--[Roughly version of scramble square]
 (https://www.dropbox.com/s/8iohays6p7zgumi/ScrambledSquares.pde)
 
