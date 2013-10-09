@@ -31,7 +31,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 * Amelia Winger-Bearskin --
 * John Choi -- [catching bubbles] (http://www.j-namuchoi.com/?p=225)
 * Michelle Lin -- 
-* David Tracy -- 
+* David Tracy -- [balls everywhere] (http://www.davidptracy.com/?p=161)
 * Alejandra Medina 
 * Roy Park  --
 * Seiya Kobayashi -- 
