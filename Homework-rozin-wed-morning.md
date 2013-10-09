@@ -29,7 +29,7 @@
 *"Qingyuan Chen" <qc359@nyu.edu>--[Giraffe Class for Chrisanthy](https://www.dropbox.com/s/hqphktq3391iy6o/week5%20%5BGiraffe%20Class%20for%20Chrisanthy%5D%20by%20Luna%20-Qingyuan%20Chen.zip),
 "Chrisanthy Surya" <crs506@nyu.edu>,
 
-*"Tan Ma" <tm1947@nyu.edu>,[Duck Hunt] (http://mamatantan.com/?p=204)
+*"Tan Ma" <tm1947@nyu.edu>,---[Duck Hunt] (http://mamatantan.com/?p=204)
 "Megan Studer" <mcs694@nyu.edu>,--[Snowflakes-working count] [Dropbox] (https://www.dropbox.com/s/d8eby4mslc88y1x/studer_spirosnowwind-works.zip) [Blog-various version and original class links] (http://www.specious-space.org/catching-snowflakes/)
 
 *"Eojin Chae" <ec1958@nyu.edu>,
