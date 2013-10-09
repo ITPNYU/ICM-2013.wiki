@@ -32,7 +32,7 @@
 "Megan Studer" <mcs694@nyu.edu>,
 
 *"Eojin Chae" <ec1958@nyu.edu>,
-"Yu Hu" <yh1300@nyu.edu>  [Week 5](http://www.yuhu2015itper.com/?page_id=434).  ++[Dropbox](https://www.dropbox.com/sh/oqb6dpc2sxtvzst/tqSCc5JJBt)--[unfinished]++[Dropbox](https://www.dropbox.com/sh/5udawzakkbtv9ci/Qp2ZD91l3f)
+"Yu Hu" <yh1300@nyu.edu>  [Week 5]--(http://www.yuhu2015itper.com/?page_id=434).  ++[Dropbox](https://www.dropbox.com/sh/oqb6dpc2sxtvzst/tqSCc5JJBt)--[unfinished]++[Dropbox](https://www.dropbox.com/sh/5udawzakkbtv9ci/Qp2ZD91l3f)
 
 
 
