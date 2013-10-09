@@ -30,7 +30,7 @@
 *"Sabrina Osmany" <sho229@nyu.edu>,
 "Batu Sayici" <bs736@nyu.edu>,
 
-*"S Manson" <sm5234@nyu.edu>,
+*"S Manson" <sm5234@nyu.edu>, [dropbox] http://bit.ly/17f3G21
 "Daniel Melancon" <dpm346@nyu.edu>,
 
 *"Susanne Forchheimer" <csf305@nyu.edu>
