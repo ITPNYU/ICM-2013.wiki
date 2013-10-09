@@ -14,7 +14,7 @@
 1. Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.  If you are looking for an idea, consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
 2. E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
 
-* Michelle -- , Julia --
+* Michelle -- [circles](http://www.michellechandra.com/processing/object-oriented-processing/), Julia --
 * Diana -- , Kelly --
 * Ben --, Ziv --
 * Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- 
