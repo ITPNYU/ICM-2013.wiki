@@ -16,7 +16,7 @@
 
 
 *"Bing Huang" <bh865@nyu.edu>,
-"Chin-Hsuan Wu" <chw323@nyu.edu>,
+"Chin-Hsuan Wu" <chw323@nyu.edu>, [dropbox](https://www.dropbox.com/sh/30plt6v4mvggx4o/FoQm93MjIP)
 
 *"Danqing Wang" <dw1545@nyu.edu>,
 "Alina Balean" <ab4218@nyu.edu>, [dropbox] (https://www.dropbox.com/sh/o5pwjbdu6sgimt4/gSNA_Ook5K)
