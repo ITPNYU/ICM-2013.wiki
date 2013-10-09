@@ -8,20 +8,29 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+## Week 6: Simulation
+Develop a project that uses the concepts outlined in class.  Here are some ideas.
+
+1. Take a Processing sketch you made earlier this semester that involves motion and re-write the sketch using PVector.
+2. Create a design for a creature.  Can you build a skeleton?  A body?  Appendages?  Antannae?  [Here is an example from an ITP thesis project](https://vimeo.com/11587690).  Taking inspiration from [Nokia Friends](https://vimeo.com/1472427), can you make a squishy skeleton using toxiclibs?
+3. Can you invent rules for how objects move about the screen?  Keep them incredibly simple.  What if the objects interact with other objects or with each other?  What types of group behaviors or pattens emerge?  Take a look at [Casey Reas' Process Compendium](https://vimeo.com/22955812) for inspiration.
+4. If you read through the exercises in [Nature of Code](http://natureofcode.com/book/) there are many more ideas.  I would suggest Chapter 2.
+
+Note that only the names in bold (1/3 of the class) below will present. Everyone else will either present the "video" or data" assignments in the following weeks. You should all complete all assignments, however, and of course you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+
+* Presenters: **Laura, Karam, Sharang, Brian, Sam, John**
+* Everyone else: Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon, Federico,Mike, Rucha, Salem, Xinyi, Gladys, Karen
+
 ## Week 8: Data
 
-Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
-Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
+* Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
+* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
 
 ## Week 7: Pixels
 
-Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
-Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
+* Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
+* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
-## Week 6: Simulation
-
-Presenters: **Laura, Karam, Sharang, Brian, Sam, John**
-Everyone else: Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon, Federico,Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 
 ## Week 5
