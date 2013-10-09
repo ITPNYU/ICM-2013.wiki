@@ -35,7 +35,7 @@ Contribute a question!
 * Joelle: 
 * Nevena: 
 * Sisa: https://www.dropbox.com/sh/9rwkjcnzl1vuc6t/Wgq7as90kp
-* Zander: http://www.zanderwhitehurst.com/ITP/?p=291  - FIZZY DRINKS
+* Zander: [FIZZY DRINKS](http://www.zanderwhitehurst.com/ITP/?p=291)
 * Zoe:
 
 ## Week 4
