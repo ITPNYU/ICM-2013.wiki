@@ -13,7 +13,7 @@
 - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
 
 
-*"Arielle Hein" <aeh437@nyu.edu> -- Sorting Game, [Dropbox](https://www.dropbox.com/s/qtwpn4soyv454au/AHein_GameWithClasses.zip),
+*"Arielle Hein" <aeh437@nyu.edu> -- [Sorting Game](http://www.coloringchaos.cc/sorting-game-sharing-classes/), [Dropbox](https://www.dropbox.com/s/qtwpn4soyv454au/AHein_GameWithClasses.zip),
 "Edwin Reed-Sanchez" <elr210@nyu.edu>,
 
 *"Amanda Gelb" <ag4288@nyu.edu>,
