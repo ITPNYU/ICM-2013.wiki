@@ -7,6 +7,43 @@
 * A word about JavaScript mode and Processing.js | [Instructions](https://github.com/ITPNYU/ICM-2013/wiki/JavaScript-Mode-Instructions)
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
+## Week 6
+- READ
+   - What is an ArrayList?
+   - [ArrayList Reference](http://processing.org/reference/ArrayList.html), [JavaDoc](http://docs.oracle.com/javase/6/docs/api/java/util/ArrayList.html)
+   - [ArrayList example 1](https://github.com/shiffman/LearningProcessing/tree/master/chp23_java/example_23_2_ArrayList), [ArrayList Example 2](https://github.com/shiffman/LearningProcessing/tree/master/chp23_java/example_23_4_ArrayList_Rectangle)
+   - [ArrayList video](http://video.natureofcode.com/4.2/)
+
+   - Chapters 6 and 9, from Learning Processing, Chapter 23 for ArrayLists.
+   - Chapter 10 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
+
+- DO
+    - Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
+        - Experiment with the resizable nature of ArrayLists.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from on ArrayList trigger the birth of other objects?
+        - Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an ArrayList or a shape that moves around the screen autonomously and draws its own trail.  Can you have an ArrayList of these objects (each of which tracks its own ArrayList?).
+        - A String is like an array of characters.  Can you create a sketch that plays with text by looping through the "array" inside a String.  See: [charAt()](http://processing.org/reference/String_charAt_.html)
+        - A PImage contains an array of pixels.  Experiment with image processing by looping through all the pixel colors of an image.  This [tutorial](http://processing.org/tutorials/pixels/) will help you get started.
+        - Create a system that involves a two dimensional grid.  Use a 2D array to store the data of this system.  This [tutorial](http://processing.org/tutorials/2darray/) will help you get started.
+
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+*
+
+### Add Your Homework
+* Aankit: 
+* Allison:
+* Rena:  
+* Devin: 
+* Hellyn: 
+* Jake: 
+* Jerllin: 
+* Joelle: 
+* Neva: 
+* Sisa: 
+* Zander: 
+* Zoe: 
+
+
 ## Week 5
 - READ
     - Chapters 7-8 from Learning Processing.
