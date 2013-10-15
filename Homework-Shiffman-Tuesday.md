@@ -59,7 +59,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Pam --
 * [Federico1](http://www.discoverfed.com/?p=362)-- [Federico2](http://www.discoverfed.com/?p=354)
 * Michael -- 
-* Rucha --(http://simplytwistedblog.wordpress.com/)
+* [Rucha](http://simplytwistedblog.wordpress.com/)
 * [Salem] (http://www.rbknrbkn.com/workandprogress/?p=335) 
 * Karen --
 * Xinyi --
