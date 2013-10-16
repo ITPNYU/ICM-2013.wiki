@@ -14,7 +14,7 @@
 
 *"Chrisanthy Surya" <crs506@nyu.edu> -- [Fire and Ice] (http://www.alilsegue.com/?p=324)
 
-"Yu HU" <yh1300@nyu.edu>,--[Use arrayList and data] [Dropbox] (https://www.dropbox.com/sh/wn8231gbi9la3yg/KSO8CTuJu2) 
+*"Yu HU" <yh1300@nyu.edu>,--[Use arrayList and data] [Dropbox] (https://www.dropbox.com/sh/wn8231gbi9la3yg/KSO8CTuJu2) 
 
 ---------------------------
 ## Week 5 couples for "class swapping"
