@@ -21,7 +21,7 @@ Homework: Go further with your project.  Use Arrays.
 * Alejandra Medina 
 * Roy Park  --
 * Seiya Kobayashi -- 
-* Kristina Budelis
+* Kristina Budelis--[poetry attempt] (http://www.kristinabudelis.com/icm-week-6-attempting-to-playfully-program-poetry/)
 * Sharon De La Cruz- 
 * Maximo Sica --
 * WoonYung Choi --
