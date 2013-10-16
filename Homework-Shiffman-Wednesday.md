@@ -9,6 +9,34 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Week 7 Pixels Project
+
+Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  Note that examples that use Capture of Movie will not work in JavaScript mode.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+
+- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+- Create a video player.  Consider combining your pcomp media controller assignment and build a Processing sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
+- Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
+
+Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+
+Presenters:
+* **Uttam** --
+* **Julia** --
+* **Kelly** --
+* **Ziv** --
+* **Jiwon** --
+* **Inpyo** --
+Non-presenters:
+* Michelle --
+* Diana --
+* Ben --
+* Clara -- 
+* Adrian --
+* Fletcher --
+* TK --
+
+
+
 
 ## Week 6
 Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
