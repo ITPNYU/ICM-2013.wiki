@@ -12,6 +12,8 @@
 
 *"Megan Studer" <mcs694@nyu.edu>,--[Boilers-Rose_Array] [Dropbox] (https://www.dropbox.com/home/icm2013-rozin-morn/Week%206/studer_boilersagain) [Blog-Version] (http://www.specious-space.org/from-frys-table-class-to-the-native-java/)
 
+*"Chrisanthy Surya" <crs506@nyu.edu> -- [Fire and Ice] (http://www.alilsegue.com/?p=324)
+
 ---------------------------
 ## Week 5 couples for "class swapping"
 - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
