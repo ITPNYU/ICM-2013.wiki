@@ -10,6 +10,30 @@
 
 
 ---------------------------
+## Week 6
+Go further with your ideas.  Use Arrays.
+
+**Regular Homework**
+* Alon Chitayat  -
+* Dana Reginiano- 
+* Vicci Ho --
+* Clio Davis --
+* Kyle Greenberg -- 
+* Alejandro Puentes --
+* Kate Sukpisan -- 
+* Jeff Ong -- 
+* Billy Dang -- 
+* Claire Kearney-Volpe --
+* Corey Boling -- 
+* Justin Restauri -- 
+* Leslie Lin -- 
+* Monique Saunders --
+* Yiyang Liang -- 
+* Joy Li-- 
+
+---------------------------
+
+
 ## Week 5
 Homework: Further modularize your code into objects. If you have already worked with objects find something that intrigues you about something you have already done and go further.  Arrays are the next technical challenge.  If you have already mastered objects, a prose blog post would be welcome.  Perhaps about what we talked about in class, the differences between computational media and traditional media.  Is computational media better depicting our subjective experience or are we conforming to the new capabilities of computational media?
 
