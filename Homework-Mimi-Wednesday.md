@@ -32,6 +32,8 @@ Contribute a question!
 
 * How do you enable all items within a particle system to be displayed at once rather than the waterfall examples from the Processing IDE and Nature of Code? (Joelle)
 
+* How can I change the hue of objects "mid-flight" without resetting their locations? (Devin)
+
 ### Add Your Homework
 * Aankit: 
 * Allison:
