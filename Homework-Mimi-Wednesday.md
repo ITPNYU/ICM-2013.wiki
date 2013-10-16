@@ -27,7 +27,10 @@
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-*
+
+* How do you randomize location in a particle system? (Joelle)
+
+* How do you enable all items within a particle system to be displayed at once rather than the waterfall examples from the Processing IDE and Nature of Code? (Joelle)
 
 ### Add Your Homework
 * Aankit: 
@@ -63,6 +66,7 @@ Contribute a question!
 * I can't get my shark's laser beam to start at the X-coordinate that I want it to. Please help me. (Devin)
 
 * With OOP, how do you make an object display in front of/behind another object? (Devin)
+
 
 
 ### Add Your Homework
