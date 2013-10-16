@@ -27,7 +27,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Ziv --
 * Jiwon --
 * Clara -- 
-* Adrian --
+* Adrian -- [Arrays Overlaid](http://www.sasitp.com/?p=180)
 * Fletcher --
 * TK --
 * Inpyo --
