@@ -14,7 +14,7 @@ Homework: Go further with your project.  Use Arrays.
 
 
 **Regular Work**
-* Amelia Winger-Bearskin --
+* Amelia Winger-Bearskin --[John Choi's object and 2nd sound study] (http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- 
 * Michelle Lin -- 
 * David Tracy -- 
@@ -49,7 +49,7 @@ I am also asking you to try an object exchange.  I will email you pairs.  You sh
 
 
 **Regular Work**
-* Amelia Winger-Bearskin --
+* Amelia Winger-Bearskin --[John Choi's object to sound] (http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- [catching bubbles] (http://www.j-namuchoi.com/?p=225)
 * Michelle Lin -- [dusty particles] (http://www.whatthebagel.com/2013/10/09/week-5-particles/)
 * David Tracy -- [balls everywhere] (http://www.davidptracy.com/?p=161)
