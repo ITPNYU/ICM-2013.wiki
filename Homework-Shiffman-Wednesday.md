@@ -30,7 +30,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Ben --
 * Clara -- 
 * Adrian --
-* Fletcher --
+* Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK --
 
 
@@ -54,7 +54,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [HSB central park](http://www.jiwonyoonworks.com/?p=218)
 * Clara -- 
 * Adrian -- [Arrays Overlaid](http://www.sasitp.com/?p=180)
-* Fletcher --
+* Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK --
 * Inpyo -- [SoundWaves with Earthworms](http://ip-chang.com/blog/2013/10/icm_week6_soundwaves-with-earthworms/)
 * Uttam --
@@ -85,7 +85,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Ziv --
 * Inpyo --
 * Uttam --
-* Fletcher --
+* Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 
 ## Week 3
 Assignment: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs according to the wiki.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
