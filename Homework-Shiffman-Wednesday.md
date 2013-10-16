@@ -25,7 +25,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Kelly --
 * Ben --
 * Ziv --
-* Jiwon --
+* Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [HSB central park](http://www.jiwonyoonworks.com/?p=218)
 * Clara -- 
 * Adrian -- [Arrays Overlaid](http://www.sasitp.com/?p=180)
 * Fletcher --
@@ -40,7 +40,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Michelle -- [circles](http://www.michellechandra.com/processing/object-oriented-processing/), Julia -- [Weird Cell Things](http://www.juliasbetablog.com/?p=188)
 * Diana -- , Kelly --[ooh, gumballs!] (http://www.dianacreates.com/)
 * Ben --, Ziv --
-* Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- 
+* Jiwon -- [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- 
 * Adrian --, Fletcher -- [Starry Night](http://www.sasitp.com/?p=175)
 * TK --, Inpyo --, Uttam --, 
 
