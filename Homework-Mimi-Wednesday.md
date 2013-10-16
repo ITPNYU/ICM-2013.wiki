@@ -44,7 +44,7 @@ Contribute a question!
 * Neva: 
 * Sisa: 
 * Zander: [Croud] (http://www.zanderwhitehurst.com/ITP/?p=344)
-* Zoe: 
+* Zoe: [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-6/Zoe/fish_fail_array)
 
 
 ## Week 5
