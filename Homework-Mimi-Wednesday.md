@@ -39,7 +39,7 @@ Contribute a question!
 * Devin: [Squares Are Forever] (https://www.dropbox.com/sh/vtypy8si6jr6u1q/pRidwFoGba)
 * Hellyn: [Ohne] (http://hellyn.com/ICM/week6/web-export/index.html)
 * Jake: [Space Invaders: nearly working] (http://jakeontheinternet.com/ICM/Week6/SpaceInvader_ArrayLists/) || [Code] (https://www.dropbox.com/home/ICM-2013/Week-6/Jake/space_invader_wArrayList)
-* Jerllin: 
+* Jerllin: [Click to destroy] (https://www.dropbox.com/sh/4xdyc68xup0oeun/3UVs856POQ)
 * Joelle: 
 * Neva: 
 * Sisa: 
