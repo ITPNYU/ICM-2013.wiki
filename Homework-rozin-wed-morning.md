@@ -14,6 +14,8 @@
 
 *"Chrisanthy Surya" <crs506@nyu.edu> -- [Fire and Ice] (http://www.alilsegue.com/?p=324)
 
+"Yu HU" <yh1300@nyu.edu>,--[Use arrayList and data] [Dropbox] (https://www.dropbox.com/sh/wn8231gbi9la3yg/KSO8CTuJu2) 
+
 ---------------------------
 ## Week 5 couples for "class swapping"
 - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
