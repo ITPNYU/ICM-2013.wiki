@@ -11,7 +11,7 @@
 ---------------------------
 ## Week 7 Pixels Project
 
-Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  Note that examples that use Capture of Movie will not work in JavaScript mode.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+Develop a project that uses images and pixels.  Document your work in a blog post and link below in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
 
 - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
 - Create a video player.  Consider combining your pcomp media controller assignment and build a Processing sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
