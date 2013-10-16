@@ -41,7 +41,7 @@ Contribute a question!
 * Jake: [Space Invaders: nearly working] (http://jakeontheinternet.com/ICM/Week6/SpaceInvader_ArrayLists/) || [Code] (https://www.dropbox.com/home/ICM-2013/Week-6/Jake/space_invader_wArrayList)
 * Jerllin: [Click to destroy] (https://www.dropbox.com/sh/4xdyc68xup0oeun/3UVs856POQ)
 * Joelle: 
-* Neva: 
+* Neva: [Im still on it](https://www.dropbox.com/home/ICM-2013/Week-6/Neva)
 * Sisa: 
 * Zander: [Croud] (http://www.zanderwhitehurst.com/ITP/?p=344)
 * Zoe: [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-6/Zoe/fish_fail_array)
