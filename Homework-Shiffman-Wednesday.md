@@ -30,7 +30,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Adrian -- [Arrays Overlaid](http://www.sasitp.com/?p=180)
 * Fletcher --
 * TK --
-* Inpyo --
+* Inpyo -- [SoundWaves with Earthworms](http://ip-chang.com/blog/2013/10/icm_week6_soundwaves-with-earthworms/)
 * Uttam --
 
 ## Week 5
