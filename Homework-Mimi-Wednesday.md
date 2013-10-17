@@ -7,6 +7,36 @@
 * A word about JavaScript mode and Processing.js | [Instructions](https://github.com/ITPNYU/ICM-2013/wiki/JavaScript-Mode-Instructions)
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
+## Week 7
+- LOOK AT EXAMPLES
+    - [Images](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels)
+    - [Video](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video)
+- Computer vision:
+    - [Screen Pixels](https://github.com/ITPNYU/Comperas/tree/master/Pixels)
+    - [Simple color tracking](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
+    - Face detection with [OpenCV for Processing](https://github.com/atduskgreg/opencv-processing/releases)
+        - [Examples](https://github.com/shiffman/Face-It/tree/master/OpenCV)   
+    - [Network Camera](https://github.com/ITPNYU/Comperas/tree/master/NetworkCameraCaptureObject)
+    - Kinect
+        - [Install SimpleOpenNI Library](https://code.google.com/p/simple-openni/wiki/Installation#OSX)
+        - [Kinect Track Closest](https://github.com/ITPNYU/Comperas/tree/master/KinectTrackClosest)
+        - [Kinect Track Hand](https://github.com/ITPNYU/Comperas/tree/master/KinectSimpleOneHandTracking)
+        - [Kinect Separate User and Background](https://github.com/ITPNYU/Comperas/tree/master/KinectBackgroundRemoval)
+        - [Kinect Track Body Parts](https://github.com/ITPNYU/Comperas/tree/master/KinectBodyPartLocations)
+    - [Assorted Camera Tracking Stuff](https://github.com/ITPNYU/Comperas)
+    - Other libraries of note
+        - [BlobDetection](http://www.v3ga.net/processing/BlobDetection/)
+        - [OpenTSPS](http://opentsps.com/)
+        - [Community Core Vision](http://ccv.nuigroup.com/)
+- READ
+    - Learning Processing, Chapters 15-16
+- HOMEWORK
+    - Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  Note that examples that use Capture of Movie will not work in JavaScript mode.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+        - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+        - Create a video player.  Consider combining your pcomp media controller assignment and build a Processing sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
+        - Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
+    - Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+
 ## Week 6
 - READ & WATCH
    - What is an ArrayList?
