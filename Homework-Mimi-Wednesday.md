@@ -11,23 +11,23 @@
 - LOOK AT EXAMPLES
     - [Images](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels)
     - [Video](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video)
-- Computer vision:
-    - [Screen Pixels](https://github.com/ITPNYU/Comperas/tree/master/Pixels)
-    - [Simple color tracking](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
-    - Face detection with [OpenCV for Processing](https://github.com/atduskgreg/opencv-processing/releases)
-        - [Examples](https://github.com/shiffman/Face-It/tree/master/OpenCV)   
-    - [Network Camera](https://github.com/ITPNYU/Comperas/tree/master/NetworkCameraCaptureObject)
-    - Kinect
-        - [Install SimpleOpenNI Library](https://code.google.com/p/simple-openni/wiki/Installation#OSX)
-        - [Kinect Track Closest](https://github.com/ITPNYU/Comperas/tree/master/KinectTrackClosest)
-        - [Kinect Track Hand](https://github.com/ITPNYU/Comperas/tree/master/KinectSimpleOneHandTracking)
-        - [Kinect Separate User and Background](https://github.com/ITPNYU/Comperas/tree/master/KinectBackgroundRemoval)
-        - [Kinect Track Body Parts](https://github.com/ITPNYU/Comperas/tree/master/KinectBodyPartLocations)
-    - [Assorted Camera Tracking Stuff](https://github.com/ITPNYU/Comperas)
-    - Other libraries of note
-        - [BlobDetection](http://www.v3ga.net/processing/BlobDetection/)
-        - [OpenTSPS](http://opentsps.com/)
-        - [Community Core Vision](http://ccv.nuigroup.com/)
+    - Computer vision:
+       - [Screen Pixels](https://github.com/ITPNYU/Comperas/tree/master/Pixels)
+       - [Simple color tracking](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
+       - Face detection with [OpenCV for Processing](https://github.com/atduskgreg/opencv-processing/releases)
+           - [Examples](https://github.com/shiffman/Face-It/tree/master/OpenCV)   
+       - [Network Camera](https://github.com/ITPNYU/Comperas/tree/master/NetworkCameraCaptureObject)
+       - Kinect
+           - [Install SimpleOpenNI Library](https://code.google.com/p/simple-openni/wiki/Installation#OSX)
+           - [Kinect Track Closest](https://github.com/ITPNYU/Comperas/tree/master/KinectTrackClosest)
+           - [Kinect Track Hand](https://github.com/ITPNYU/Comperas/tree/master/KinectSimpleOneHandTracking)
+           - [Kinect Separate User and Background](https://github.com/ITPNYU/Comperas/tree/master/KinectBackgroundRemoval)
+           - [Kinect Track Body Parts](https://github.com/ITPNYU/Comperas/tree/master/KinectBodyPartLocations)
+       - [Assorted Camera Tracking Stuff](https://github.com/ITPNYU/Comperas)
+       - Other libraries of note
+           - [BlobDetection](http://www.v3ga.net/processing/BlobDetection/)
+           - [OpenTSPS](http://opentsps.com/)
+           - [Community Core Vision](http://ccv.nuigroup.com/)
 - READ
     - Learning Processing, Chapters 15-16
 - HOMEWORK
