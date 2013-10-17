@@ -37,6 +37,23 @@
         - Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
     - Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+
+### Add Your Homework
+* Aankit: 
+* Allison:
+* Rena:  
+* Devin: 
+* Hellyn: 
+* Jake: 
+* Jerllin: 
+* Joelle: 
+* Neva: 
+* Sisa: 
+* Zander:
+* Zoe: 
+
 ## Week 6
 - READ & WATCH
    - What is an ArrayList?
