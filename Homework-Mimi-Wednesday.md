@@ -40,7 +40,7 @@
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 
-* This is more for a previous week, but, in this[example] (http://www.learningprocessing.com/examples/chapter-23/example-23-4/), we do need to write a class for rectangle right? so those to can interact? There's no way we can use proccesing rect (); function? (neva)
+* This is more for a previous week, but, in this [example] (http://www.learningprocessing.com/examples/chapter-23/example-23-4/), we do need to write a class for rectangle right? so those to can interact? There's no way we can use proccesing rect (); function? (neva)
 
 ### Add Your Homework
 * Aankit: Pixels
