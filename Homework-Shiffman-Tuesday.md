@@ -20,7 +20,7 @@ Note that only the names in bold (1/3 of the class) below will present. Everyone
 
 Don't forget to link your name to your blog post.
 
-* Presenters: **Laura, Karam, Sharang, Brian, Sam, John**
+* Presenters: **Laura, [Karam](http://www.byunnnn.com/?p=392), Sharang, Brian, Sam, John**
 * Everyone else: Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon, Federico,Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 ## Week 8: Data
