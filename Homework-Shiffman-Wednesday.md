@@ -68,7 +68,8 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Ben --, Ziv --
 * Jiwon -- [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- 
 * Adrian --, Fletcher -- [Starry Night](http://www.sasitp.com/?p=175)
-* TK --, Inpyo --, Uttam --, 
+* TK -- [Text String Spiral](http://yourfriendtk.wordpress.com/2013/10/09/icm-week-5-sketch/) 
+* Inpyo --, Uttam --, 
 
 ## Week 4
 Re-organize the code of a previous assignment or example using functions.  If you are inspired by the power of modularity, feel free to elaborate on the assignment.  Work individually or in pairs (no pairs will be assigned this week.)
