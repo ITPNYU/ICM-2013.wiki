@@ -46,7 +46,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 5. Create a system that involves a two dimensional grid.  Use a 2D array to store the data of this system.  This [tutorial](http://processing.org/tutorials/2darray/) will help you get started.
 
 * Michelle -- [image manipulation](http://www.michellechandra.com/physical-computing/processing-image-manipulation/)
-* Julia --
+* Julia -- [Bouncing Moon](http://www.juliasbetablog.com/?p=191)
 * Diana --
 * Kelly --
 * Ben --
