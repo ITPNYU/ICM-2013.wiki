@@ -46,11 +46,11 @@ Contribute a question!
 * Aankit: Pixels
 * Allison: Pixels
 * Rena: Pixels
-* Devin: Pixels
+* Devin: Data
 * Hellyn: Pixels
 * Jake: Pixels
 * Jerllin: Data
-* Joelle: Data
+* Joelle: Pixels
 * Neva: Data
 * Sisa: Data
 * Zander: Data
