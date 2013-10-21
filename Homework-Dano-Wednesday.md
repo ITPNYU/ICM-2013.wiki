@@ -24,7 +24,7 @@ Homework: Go further with your project.  Use Arrays.
 * Kristina Budelis--[poetry attempt] (http://www.kristinabudelis.com/icm-week-6-attempting-to-playfully-program-poetry/)
 * Sharon De La Cruz- 
 * Maximo Sica --
-* WoonYung Choi --
+* WoonYung Choi -- [pixel drawing tool] (http://www.woonyungchoi.com/itpblog/?p=328)
 * Yu Ji --
 * Tessa Ndiaye --
 * Saki Hayashi --[difficult ArrayList...](http://www.sakihayashi.net/?p=308)
