@@ -19,7 +19,7 @@ Go further with your ideas.  Use Arrays.
 * Vicci Ho --
 * Clio Davis --
 * Kyle Greenberg -- 
-* Alejandro Puentes --
+* Alejandro Puentes -- [Mandala] (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- 
 * Jeff Ong -- 
 * Billy Dang -- 
