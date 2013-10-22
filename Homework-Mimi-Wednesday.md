@@ -44,7 +44,7 @@ Contribute a question!
 
 ### Add Your Homework
 * Aankit: Pixels
-* Allison: Pixels
+* Allison: Data
 * Rena: Pixels
 * Devin: Data
 * Hellyn: Pixels
