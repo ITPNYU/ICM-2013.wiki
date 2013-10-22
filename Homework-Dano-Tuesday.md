@@ -29,7 +29,7 @@ Go further with your ideas.  Use Arrays.
 * Leslie Lin -- 
 * Monique Saunders --
 * Yiyang Liang -- 
-* Joy Li-- 
+* Joy Li-- [Is It Raining] (http://www.joyliatitp.com/?p=145)
 
 ---------------------------
 
