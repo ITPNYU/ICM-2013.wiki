@@ -46,7 +46,7 @@ Contribute a question!
 * Aankit: Pixels
 * Allison: Data
 * Rena: Pixels
-* Devin: Data
+* Devin: Pixels
 * Hellyn: Pixels
 * Jake: Pixels
 * Jerllin: Data
