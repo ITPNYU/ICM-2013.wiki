@@ -28,7 +28,7 @@ Go further with your ideas.  Use Arrays.
 * Justin Restauri -- 
 * Leslie Lin -- 
 * Monique Saunders --
-* Yiyang Liang -- 
+* Yiyang Liang -- [in progress] (http://www.yiyang-liang.com/?p=156)
 * Joy Li-- [Is It Raining] (http://www.joyliatitp.com/?p=145)
 
 ---------------------------
