@@ -77,7 +77,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Michelle -- [moving square, part deux](http://www.michellechandra.com/processing/processing-modularity-reusability/)
 * Diana -- [rolling spring](http://www.dianacreates.com)
 * Kelly -- 
-* TK --
+* TK -- [Classes](http://yourfriendtk.wordpress.com/2013/10/02/icm-week-4-sketch/)
 * Clara -- http://cjsantamaria.wordpress.com/2013/10/01/peekaboo/ 
 * Ben --
 * Jiwon -- [snowflake](http://www.jiwonyoonworks.com/?p=157)
