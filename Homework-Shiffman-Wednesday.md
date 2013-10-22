@@ -55,7 +55,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Clara -- 
 * Adrian -- [Arrays Overlaid](http://www.sasitp.com/?p=180)
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
-* TK --
+* TK -- [Loading CSV file into an Array](http://yourfriendtk.wordpress.com/2013/10/16/icm-week-6-sketch/)
 * Inpyo -- [SoundWaves with Earthworms](http://ip-chang.com/blog/2013/10/icm_week6_soundwaves-with-earthworms/)
 * Uttam --
 
