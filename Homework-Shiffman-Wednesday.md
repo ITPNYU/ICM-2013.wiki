@@ -14,7 +14,7 @@
 Develop a project that uses images and pixels.  Document your work in a blog post and link below in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
 
 - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
-- Create a video player.  Consider combining your pcomp media controller assignment and build a Processing sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
+- Create a video player.  Can you switch between videos, process pixels of a video, scrub a video, etc.
 - Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
 
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
