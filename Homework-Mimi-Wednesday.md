@@ -54,7 +54,7 @@ Contribute a question!
 * Neva: Data
 * Sisa: Data
 * Zander: Data
-* Zoe: Data 
+* Zoe: Data [blog post] (http://zklogan.net/blog/icm-2/who-you-calling-scruffy/) | [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-7/Zoe)
 
 ## Week 6
 - READ & WATCH
