@@ -12,7 +12,7 @@
 
 *
 
-*
+* Arielle Hein [Springy Mirror](http://www.coloringchaos.cc/springy-mirror/)
 
 *"Megan Studer" <mcs694@nyu.edu>,--[Simple Spy Encoder] [Dropbox] (https://www.dropbox.com/s/zgofn7sdjovosfi/SpyEncoder.zip) --[download-Version] (http://www.specious-space.org/processing/SpyEncoder.zip)
 
