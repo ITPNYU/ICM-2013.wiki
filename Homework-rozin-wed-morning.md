@@ -8,9 +8,19 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
+## Week 7 pixels
+
+*
+
+*
+
+*"Megan Studer" <mcs694@nyu.edu>,--[Simple Spy Encoder] [Dropbox] (https://www.dropbox.com/s/zgofn7sdjovosfi/SpyEncoder.zip) --[download-Version] (http://www.specious-space.org/processing/SpyEncoder.zip)
+
+
+---------------------------
 ## Week 6 "arrays"
 
-*"Megan Studer" <mcs694@nyu.edu>,--[Boilers-Rose_Array] [Dropbox] (https://www.dropbox.com/home/icm2013-rozin-morn/Week%206/studer_boilersagain) [Blog-Version] (http://www.specious-space.org/from-frys-table-class-to-the-native-java/)
+*"Megan Studer" <mcs694@nyu.edu>,--[Boilers-Rose_Array] [Dropbox] (https://www.dropbox.com/home/icm2013-rozin-morn/Week%206/studer_boilersagain) --[Blog-Version] (http://www.specious-space.org/from-frys-table-class-to-the-native-java/)
 
 *"Chrisanthy Surya" <crs506@nyu.edu> -- [Fire and Ice] (http://www.alilsegue.com/?p=324)
 
