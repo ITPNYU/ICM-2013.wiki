@@ -24,7 +24,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Kelly** --
 * **Ziv** --
 * **Jiwon** -- [Delay Camera] (http://www.jiwonyoonworks.com/?p=230)
-* **Inpyo** --
+* **Inpyo** -- [Pixel Portrait] (http://ip-chang.com/blog/itp/icm/)
 * Michelle --
 * Diana --
 * Ben --
