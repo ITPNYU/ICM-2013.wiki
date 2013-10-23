@@ -16,6 +16,7 @@
 
 *"Megan Studer" <mcs694@nyu.edu>,--[Simple Spy Encoder] [Dropbox] (https://www.dropbox.com/s/zgofn7sdjovosfi/SpyEncoder.zip) --[download-Version] (http://www.specious-space.org/processing/SpyEncoder.zip)
 
+* Neil + Regina [Arduino Gun] (https://www.dropbox.com/s/hd540q4sabj2qx4/Neil_Regina-Bullet_Arduino.zip)
 
 ---------------------------
 ## Week 6 "arrays"
