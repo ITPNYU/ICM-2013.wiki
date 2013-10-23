@@ -25,7 +25,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Jiwon** -- [Delay Camera] (http://www.jiwonyoonworks.com/?p=230)
 * **Inpyo** -- [Pixel Portrait] (http://ip-chang.com/blog/itp/icm/)
 * Kelly --
-* Michelle --
+* Michelle -- [Collage Magic] (http://www.michellechandra.com/processing/processing-collage/) and [Collage Mirror] (http://www.michellechandra.com/processing/processing-collage-mirror/)
 * Diana --
 * Ben --
 * Clara -- 
