@@ -9,6 +9,24 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
 
+## Week 7
+* Amelia Winger-Bearskin --
+* John Choi -- 
+* Michelle Lin -- 
+* David Tracy -- [MirrorBalls] (http://www.davidptracy.com/?p=168)
+* Alejandra Medina 
+* Roy Park  --
+* Seiya Kobayashi -- 
+* Kristina Budelis--
+* Sharon De La Cruz- 
+* Maximo Sica --
+* WoonYung Choi -- 
+* Yu Ji --
+* Tessa Ndiaye --
+* Saki Hayashi --
+
+
+
 ## Week 6
 Homework: Go further with your project.  Use Arrays.
 
