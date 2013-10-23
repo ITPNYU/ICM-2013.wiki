@@ -23,7 +23,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * **Julia** --
 * **Kelly** --
 * **Ziv** --
-* **Jiwon** --
+* **Jiwon** -- [Delay Camera] (http://www.jiwonyoonworks.com/?p=230)
 * **Inpyo** --
 * Michelle --
 * Diana --
