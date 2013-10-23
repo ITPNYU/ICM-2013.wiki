@@ -11,7 +11,7 @@
 
 ## Week 7
 * Amelia Winger-Bearskin --
-* John Choi -- 
+* John Choi -- [Bubble game] (http://www.j-namuchoi.com/?p=244)
 * Michelle Lin -- 
 * David Tracy -- [MirrorBalls] (http://www.davidptracy.com/?p=168)
 * Alejandra Medina 
