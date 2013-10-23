@@ -53,7 +53,7 @@ Contribute a question!
 * Jake: Pixels
 * Jerllin: Data [First key press then mouse click - Dropbox] (https://www.dropbox.com/sh/uc2tb4v4plv6ezj/S9D6-xcOmQ)
 * Joelle: Pixels
-* Neva: Data
+* Neva: Data [ dropbox] (https://www.dropbox.com/home/ICM-2013/Week-7/Neva) and [preview] (http://nevaneva.net/?p=384&preview=true)
 * Sisa: Data [mouse press on camera] (https://www.dropbox.com/sh/k4y17t35n8m0fnx/VU8Fmvktlr)
 * Zander: Data [ SHOUT ] (http://www.zanderwhitehurst.com/ITP/?p=364)
 * Zoe: Data [blog post] (http://zklogan.net/blog/icm-2/who-you-calling-scruffy/) | [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-7/Zoe)
