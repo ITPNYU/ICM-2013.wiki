@@ -55,7 +55,7 @@ Contribute a question!
 * Joelle: Pixels
 * Neva: Data
 * Sisa: Data
-* Zander: Data
+* Zander: Data [ SHOUT ] (http://www.zanderwhitehurst.com/ITP/?p=364)
 * Zoe: Data [blog post] (http://zklogan.net/blog/icm-2/who-you-calling-scruffy/) | [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-7/Zoe)
 
 ## Week 6
