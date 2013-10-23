@@ -16,7 +16,7 @@
 * David Tracy -- [MirrorBalls] (http://www.davidptracy.com/?p=168)
 * Alejandra Medina 
 * Roy Park  --
-* Seiya Kobayashi -- 
+* Seiya Kobayashi -- [MarioBrosOnMe] (http://s5884.com/itp/2013/10/23/mariobrosonme/)
 * Kristina Budelis--
 * Sharon De La Cruz- 
 * Maximo Sica --
