@@ -8,34 +8,31 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
 ## WEEK 8
+- READ
+   - You can read Chapters 17-18 from Learning Processing but chapter 18 is especially out of date.
 - LOOK AT EXAMPLES
-    - Tutorial: http://processing.org/learning/text/
-    - [Updated Learning Processing example](https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings)
-    - [Java String documentation](http://docs.oracle.com/javase/1.5.0/docs/api/java/lang/String.html)
-    - [Chris Kairalla String Basics Demo](http://itp.nyu.edu/~ck987/icm2012/week8/strings/)
-    - [loadStrings()](http://processing.org/reference/loadStrings_.html)
-- Word Counting
-    - [IntDict reference](http://processing.org/reference/IntDict.html)
-    - **IN CLASS** [Word counting animation](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/CountingStrings/CountingStrings.pde)
-    - [Manual parsing and counting](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/example_18_6_analyzekinglear_manual/example_18_6_analyzekinglear_manual.pde)
-    - [Using a "Dictionary"](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/example_18_6_analyzekinglear_IntDict/example_18_6_analyzekinglear_IntDict.pde)
-    - [Super advanced counting using HashMap](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/HashMapClass)
-- Data formats
-    - [Table reference](http://processing.org/reference/loadTable_.html), [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable)
-    - [XML Reference](http://processing.org/reference/XML.html), [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
-    - [JSONObject reference](http://processing.org/reference/loadJSONObject_.html), [JSONArray reference](http://processing.org/reference/loadJSONArray_.html), [LoadSaveJSON](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveJSON)   
-- Threads
-    - http://wiki.processing.org/w/Threading
-    - [thread() example](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/Threads/Threads.pde)
-- Discussion of APIs and Databases
-    - [Yahoo Weather library](http://www.onformative.com/lab/google-weather-library-for-processing/)
-    - [NYTimes API using JSON](https://github.com/ITPNYU/ICM-2013/blob/master/sections/Mimi-Wed-2013-Examples/Week%208/nyt/nyt.pde)
-    - [Google image search JSON](https://github.com/ITPNYU/ICM-2013/blob/master/examples/JSON_Google_Image.pde)
-    - Connecting to commlab web: [Processing Client](https://github.com/ITPNYU/ICM-2013/blob/master/examples/commlabweb/LoadSaveJSONtoServerPHP/LoadSaveJSONtoServerPHP.pde)[PHP Source](http://itp.nyu.edu/~sve204/commlabweb_fall2013/week6.html)
-- You can read Chapters 17-18 from Learning Processing but chapter 18 is especially out of date.
-- Data / Text projects and resources
-    - Eyeo Festival Talks: [1](http://vimeo.com/48625144, http://vimeo.com/45838408) | [2] (http://vimeo.com/45537437) | [3](http://vimeo.com/45091945)
-    - [What is Electronic Writing](http://www.arras.net/brown_ewriting/?page_id=54) | [Jer Thorp](http://blog.blprnt.com/) | [Zoe Fraade-Blanar](http://www.binaryspark.com/current/) | [Flowing Data](http://flowingdata.com/) | [Visual Complexity](http://www.visualcomplexity.com/vc/) | [Adam Parrish](http://www.decontextualize.com/) | [William Burroughs Cut-ups](http://www.youtube.com/watch?v=6NU3dIdqIBw&feature=related) | [Brion Gysin's permutation poetry](http://www.youtube.com/watch?v=26e4cnTUym8) | [10 projects using real-time data](http://turbulence.org/blog/2011/10/24/networked-art-10-projects-using-real-time-data/) | [Visual thesaurus](http://www.visualthesaurus.com/) | [Cabspotting](http://cabspotting.org/) | [World mapper](http://www.worldmapper.org/) | [Wind Map](http://hint.fm/wind/)
+   - Basics: 
+      - [Tutorial](http://processing.org/learning/text/) | [Complete Java String documentation](http://docs.oracle.com/javase/1.5.0/docs/api/java/lang/String.html)
+      - [Learning Processing Chapter 17 Examples](https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings)
+      - **IN CLASS** [loadStrings()](http://processing.org/reference/loadStrings_.html)
+   - Word Counting
+      - [IntDict reference](http://processing.org/reference/IntDict.html)
+      - **IN CLASS** [Word counting animation](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/CountingStrings/CountingStrings.pde)
+      - [More data examples] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
+   - Data formats
+      - [Table reference](http://processing.org/reference/loadTable_.html), [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable) | [XML Reference](http://processing.org/reference/XML.html), [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
+      - [JSONObject reference](http://processing.org/reference/loadJSONObject_.html) | [JSONArray reference](http://processing.org/reference/loadJSONArray_.html) | **IN CLASS** [LoadSaveJSON](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveJSON)   
+   - Threads
+      - http://wiki.processing.org/w/Threading
+      - [thread() example](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/Threads/Threads.pde)
+   - Discussion of APIs and Databases
+      - [Yahoo Weather library](http://www.onformative.com/lab/google-weather-library-for-processing/)
+      - **IN CLASS** [NYTimes API using JSON](https://github.com/ITPNYU/ICM-2013/blob/master/sections/Mimi-Wed-2013-Examples/Week%208/nyt/nyt.pde)
+      - [Google image search JSON](https://github.com/ITPNYU/ICM-2013/blob/master/examples/JSON_Google_Image.pde)
+      - Connecting to commlab web: [Processing Client](https://github.com/ITPNYU/ICM-2013/blob/master/examples/commlabweb/LoadSaveJSONtoServerPHP/LoadSaveJSONtoServerPHP.pde)[PHP Source](http://itp.nyu.edu/~sve204/commlabweb_fall2013/week6.html)
+   - Data / Text projects and resources
+      - Eyeo Festival Talks: [1](http://vimeo.com/48625144, http://vimeo.com/45838408) | [2] (http://vimeo.com/45537437) | [3](http://vimeo.com/45091945)
+      - [What is Electronic Writing](http://www.arras.net/brown_ewriting/?page_id=54) | [Jer Thorp](http://blog.blprnt.com/) | [Zoe Fraade-Blanar](http://www.binaryspark.com/current/) | [Flowing Data](http://flowingdata.com/) | [Visual Complexity](http://www.visualcomplexity.com/vc/) | [Adam Parrish](http://www.decontextualize.com/) | [William Burroughs Cut-ups](http://www.youtube.com/watch?v=6NU3dIdqIBw&feature=related) | [Brion Gysin's permutation poetry](http://www.youtube.com/watch?v=26e4cnTUym8) | [10 projects using real-time data](http://turbulence.org/blog/2011/10/24/networked-art-10-projects-using-real-time-data/) | [Visual thesaurus](http://www.visualthesaurus.com/) | [Cabspotting](http://cabspotting.org/) | [World mapper](http://www.worldmapper.org/) | [Wind Map](http://hint.fm/wind/)
 - HOMEWORK: Data Project
     - Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch.  Note that certain methods for grabbing data will not work in JavaScript mode.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
         - Create a game that saves a high score list to a text file.
