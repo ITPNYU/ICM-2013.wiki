@@ -16,6 +16,8 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 2. Create a video player, i.e. a sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
 3. Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
 
+Don't forget to link your name to your blog post.
+
 * Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
 * Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
