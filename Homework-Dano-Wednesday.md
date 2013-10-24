@@ -20,7 +20,7 @@
 * Kristina Budelis--
 * Sharon De La Cruz- 
 * Maximo Sica --
-* WoonYung Choi -- 
+* WoonYung Choi -- [Ellipse software mirror] (http://www.woonyungchoi.com/itpblog/?p=346)
 * Yu Ji --
 * Tessa Ndiaye --
 * Saki Hayashi --
