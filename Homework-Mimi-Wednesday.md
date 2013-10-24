@@ -14,20 +14,21 @@
    - Basics: 
       - [Tutorial](http://processing.org/learning/text/) | [Complete Java String documentation](http://docs.oracle.com/javase/1.5.0/docs/api/java/lang/String.html)
       - [Learning Processing Chapter 17 Examples](https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings)
-      - **IN CLASS** [loadStrings()](http://processing.org/reference/loadStrings_.html)
+      - **IN CLASS EX** [Displaying, splitting and joining text](https://github.com/ITPNYU/ICM-2013/tree/master/sections/Mimi-Wed-2013-Examples/Week%208/text)
+      - **IN CLASS EX** [loadStrings()](http://processing.org/reference/loadStrings_.html)
    - Word Counting
       - [IntDict reference](http://processing.org/reference/IntDict.html)
-      - **IN CLASS** [Word counting animation](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/CountingStrings/CountingStrings.pde)
-      - [More data examples] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
+      - **IN CLASS EX** [Scrolling word counting animation](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/CountingStrings/CountingStrings.pde)
+      - [More data examples, including HashMap] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
    - Data formats
       - [Table reference](http://processing.org/reference/loadTable_.html), [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable) | [XML Reference](http://processing.org/reference/XML.html), [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
-      - [JSONObject reference](http://processing.org/reference/loadJSONObject_.html) | [JSONArray reference](http://processing.org/reference/loadJSONArray_.html) | **IN CLASS** [LoadSaveJSON](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveJSON)   
+      - [JSONObject reference](http://processing.org/reference/loadJSONObject_.html) | [JSONArray reference](http://processing.org/reference/loadJSONArray_.html) | **IN CLASS EX** [LoadSaveJSON](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveJSON)   
    - Threads
       - http://wiki.processing.org/w/Threading
       - [thread() example](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/Threads/Threads.pde)
    - Discussion of APIs and Databases
       - [Yahoo Weather library](http://www.onformative.com/lab/google-weather-library-for-processing/)
-      - **IN CLASS** [NYTimes API using JSON](https://github.com/ITPNYU/ICM-2013/blob/master/sections/Mimi-Wed-2013-Examples/Week%208/nyt/nyt.pde)
+      - **IN CLASS EX** [NYTimes API using JSON](https://github.com/ITPNYU/ICM-2013/blob/master/sections/Mimi-Wed-2013-Examples/Week%208/nyt/nyt.pde)
       - [Google image search JSON](https://github.com/ITPNYU/ICM-2013/blob/master/examples/JSON_Google_Image.pde)
       - Connecting to commlab web: [Processing Client](https://github.com/ITPNYU/ICM-2013/blob/master/examples/commlabweb/LoadSaveJSONtoServerPHP/LoadSaveJSONtoServerPHP.pde)[PHP Source](http://itp.nyu.edu/~sve204/commlabweb_fall2013/week6.html)
    - Data / Text projects and resources
