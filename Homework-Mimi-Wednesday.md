@@ -21,7 +21,8 @@
       - **IN CLASS EX** [Scrolling word counting animation](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/CountingStrings/CountingStrings.pde)
       - [More data examples, including HashMap] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
    - Data formats
-      - [Table reference](http://processing.org/reference/loadTable_.html), [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable) | [XML Reference](http://processing.org/reference/XML.html), [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
+      - [Table reference](http://processing.org/reference/loadTable_.html) | [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable)
+      - [XML Reference](http://processing.org/reference/XML.html) | [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
       - [JSONObject reference](http://processing.org/reference/loadJSONObject_.html) | [JSONArray reference](http://processing.org/reference/loadJSONArray_.html) | **IN CLASS EX** [LoadSaveJSON](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveJSON)   
    - Threads
       - http://wiki.processing.org/w/Threading
