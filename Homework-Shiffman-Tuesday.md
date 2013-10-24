@@ -8,6 +8,18 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+
+## Week 7: Pixels
+Develop a project that uses the concepts outlined in class.  Here are some ideas.
+
+- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+- Create a video player, i.e. a sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
+- Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
+
+* Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
+* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
+
+
 ## Week 6: Simulation
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
 
@@ -27,12 +39,6 @@ Don't forget to link your name to your blog post.
 
 * Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
 * Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
-
-## Week 7: Pixels
-
-* Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
-* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
-
 
 
 ## Week 5
