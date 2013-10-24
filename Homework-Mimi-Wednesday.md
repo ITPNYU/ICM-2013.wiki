@@ -34,21 +34,8 @@
     - Connecting to commlab web: [Processing Client](https://github.com/ITPNYU/ICM-2013/blob/master/examples/commlabweb/LoadSaveJSONtoServerPHP/LoadSaveJSONtoServerPHP.pde)[PHP Source](http://itp.nyu.edu/~sve204/commlabweb_fall2013/week6.html)
 - You can read Chapters 17-18 from Learning Processing but chapter 18 is especially out of date.
 - Data / Text projects and resources
-    - Eyeo Festival Talks:
-        - http://vimeo.com/48625144, http://vimeo.com/45838408, http://vimeo.com/45537437, http://vimeo.com/45091945
-    - [What is Electronic Writing](http://www.arras.net/brown_ewriting/?page_id=54)
-    - [Jer Thorp](http://blog.blprnt.com/)
-    - [Zoe Fraade-Blanar](http://www.binaryspark.com/current/)
-    - [Flowing Data](http://flowingdata.com/)
-    - [Visual Complexity](http://www.visualcomplexity.com/vc/)
-    - [Adam Parrish](http://www.decontextualize.com/)
-    - [William Burroughs Cut-ups](http://www.youtube.com/watch?v=6NU3dIdqIBw&feature=related)
-    - [Brion Gysin's permutation poetry](http://www.youtube.com/watch?v=26e4cnTUym8)
-    - [10 projects using real-time data](http://turbulence.org/blog/2011/10/24/networked-art-10-projects-using-real-time-data/)
-    - [Visual thesaurus](http://www.visualthesaurus.com/)
-    - [Cabspotting](http://cabspotting.org/)
-    - [World mapper](http://www.worldmapper.org/)
-    - [Wind Map](http://hint.fm/wind/)
+    - Eyeo Festival Talks: [1](http://vimeo.com/48625144, http://vimeo.com/45838408) | [2] (http://vimeo.com/45537437) | [3](http://vimeo.com/45091945)
+    - [What is Electronic Writing](http://www.arras.net/brown_ewriting/?page_id=54) | [Jer Thorp](http://blog.blprnt.com/) | [Zoe Fraade-Blanar](http://www.binaryspark.com/current/) | [Flowing Data](http://flowingdata.com/) | [Visual Complexity](http://www.visualcomplexity.com/vc/) | [Adam Parrish](http://www.decontextualize.com/) | [William Burroughs Cut-ups](http://www.youtube.com/watch?v=6NU3dIdqIBw&feature=related) | [Brion Gysin's permutation poetry](http://www.youtube.com/watch?v=26e4cnTUym8) | [10 projects using real-time data](http://turbulence.org/blog/2011/10/24/networked-art-10-projects-using-real-time-data/) | [Visual thesaurus](http://www.visualthesaurus.com/) | [Cabspotting](http://cabspotting.org/) | [World mapper](http://www.worldmapper.org/) | [Wind Map](http://hint.fm/wind/)
 - HOMEWORK: Data Project
     - Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch.  Note that certain methods for grabbing data will not work in JavaScript mode.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
         - Create a game that saves a high score list to a text file.
