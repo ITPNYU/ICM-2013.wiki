@@ -19,7 +19,7 @@
    - Word Counting
       - [IntDict reference](http://processing.org/reference/IntDict.html)
       - **IN CLASS EX** [Scrolling word counting animation](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/CountingStrings/CountingStrings.pde)
-      - [More data examples] including [HashMap](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/HashMapClass) (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
+      - [More data examples](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data) including [HashMap](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/HashMapClass) 
    - Data formats
       - [Table reference](http://processing.org/reference/loadTable_.html) | **IN CLASS EX** [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable)
       - [XML Reference](http://processing.org/reference/XML.html) | [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
