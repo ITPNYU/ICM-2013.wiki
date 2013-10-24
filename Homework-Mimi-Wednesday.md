@@ -24,7 +24,7 @@
       - [Table reference](http://processing.org/reference/loadTable_.html) | [LoadSaveTable](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveTable)
       - [XML Reference](http://processing.org/reference/XML.html) | [LoadSaveXML](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveXML)
       - [JSONObject reference](http://processing.org/reference/loadJSONObject_.html) | [JSONArray reference](http://processing.org/reference/loadJSONArray_.html) | **IN CLASS EX** [LoadSaveJSON](https://github.com/shiffman/LearningProcessing/tree/master/chp18_data/LoadSaveJSON)   
-   - Threads
+   - Threads: Fetching data in a separate "thread" so your app doesn't "hang" while it's getting data
       - http://wiki.processing.org/w/Threading
       - [thread() example](https://github.com/shiffman/LearningProcessing/blob/master/chp18_data/Threads/Threads.pde)
    - Discussion of APIs and Databases
