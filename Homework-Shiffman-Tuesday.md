@@ -12,9 +12,9 @@
 ## Week 7: Pixels
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
 
-* Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
-* Create a video player, i.e. a sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
-* Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
+1. Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+2. Create a video player, i.e. a sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.
+3. Use the kinect to track a skeleton.  Can you "puppeteer" an avatar/animation with the kinect?
 
 * Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
 * Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
