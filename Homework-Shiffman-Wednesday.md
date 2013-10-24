@@ -9,6 +9,29 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Week 8 Data Project
+Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+
+1. Create a game that saves a high score list to a text file.
+2. Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data into a CSV file and visualize.
+3. Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the concordance.
+4. Visualize weather data (http://developer.yahoo.com/weather/)
+5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
+
+* **Kelly** --
+* **Michelle** --
+* **Diana** --
+* **Ben** --
+* **Clara** -- 
+* **Adrian** --
+* **Fletcher** -- 
+* **TK** --
+* Uttam -- 
+* Julia --
+* Ziv --
+* Jiwon --
+* Inpyo --
+
 ## Week 7 Pixels Project
 
 Develop a project that uses images and pixels.  Document your work in a blog post and link below in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
