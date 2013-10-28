@@ -106,7 +106,7 @@ Contribute a question!
 * Rena: Pixels | [Dropbox] (https://www.dropbox.com/sh/v9csiah2qjtdi5r/EZ7GF8X76C)
 * Devin: Pixels
 * Hellyn: Pixels [I have no idea but it's working - Dropbox] (https://www.dropbox.com/s/wtd3fzufwkfzu4m/HT_HW7_Pixels_102313.pde)
-* Jake: Pixels
+* Jake: Pixels [Code at Dropbox] (https://www.dropbox.com/home/ICM-2013/Week-7/Jake/mirror)
 * Jerllin: Data [First key press then mouse click - Dropbox] (https://www.dropbox.com/sh/uc2tb4v4plv6ezj/S9D6-xcOmQ)
 * Joelle: Pixels
 * Neva: Data [ dropbox] (https://www.dropbox.com/home/ICM-2013/Week-7/Neva) and [preview] (http://nevaneva.net/?p=384&preview=true)
