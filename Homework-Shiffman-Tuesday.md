@@ -19,7 +19,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 Don't forget to link your name to your blog post.
 
 * Presenters: **Aaron, Adarsh, Jason, [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), Caitlin, Pam, Eamon**
-* Everyone else:  Laura, [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 
 ## Week 6: Simulation
