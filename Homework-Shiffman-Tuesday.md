@@ -19,7 +19,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 Don't forget to link your name to your blog post.
 
 * Presenters: **Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon**
-* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
+* Everyone else:  Laura, [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 
 ## Week 6: Simulation
