@@ -23,7 +23,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * **Diana** --
 * **Ben** --
 * **Clara** -- 
-* **Adrian** --
+* **Adrian** --http://www.sasitp.com/?p=195
 * **Fletcher** -- 
 * **TK** --
 * Uttam -- 
@@ -52,7 +52,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Diana --
 * Ben --
 * Clara -- 
-* Adrian --
+* Adrian --http://www.sasitp.com/?p=192
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK --
 
