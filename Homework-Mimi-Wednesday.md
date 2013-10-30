@@ -47,7 +47,7 @@
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* 
+* What is a good resource to help structure data? I ended up having an array inside of an array for JSON data I was trying to store for chess and it ended up being a tedious to extract that data. I'm rewriting for multiple files, but I'd like to learn a bit about how to best handle complex data. (aankit)
 
 ### Add Your Homework
 * Aankit: Pixels [DropBox] (https://www.dropbox.com/sh/d12475sz7ua77ai/hYvAP_RL-P)
