@@ -53,7 +53,7 @@ Contribute a question!
 * Aankit: Pixels
 * Allison: Data
 * Rena: Pixels 
-* Devin: Pixels
+* Devin: Data [Dropbox] (https://www.dropbox.com/sh/d37sie57c0hh7f6/Nxc1lt9SxE)
 * Hellyn: Pixels 
 * Jake: Pixels
 * Jerllin: Data 
@@ -98,6 +98,7 @@ Contribute a question!
 
 * This is more for a previous week, but, in this [example] (http://www.learningprocessing.com/examples/chapter-23/example-23-4/), we do need to write a class for rectangle right? so those to can interact? There's no way we can use proccesing rect (); function? (neva)
 * I'm trying to save an array of pixels based a user selection (grabbing mouse values to set start point and length and width of selection) I think I can do it for image - though I have a hard time understanding the stupid color function - how can I do it for video? I found the Frame Object Buffer but am not sure I understand the documentation...
+* What is the best way/application to work with CSV files? (Devin)
 
 
 ### Add Your Homework
