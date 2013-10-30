@@ -19,7 +19,7 @@ Develop a project that uses an external data source.  For this project you shoul
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
 * **Kelly** --
-* **Michelle** --
+* **Michelle** -- [Text Analysis and Literary Style] (http://www.michellechandra.com/processing/text-analysis-and-data-visualizing-in-processing/) 
 * **Ben** --
 * **Clara** -- 
 * **Adrian** --http://www.sasitp.com/?p=195
