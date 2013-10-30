@@ -55,7 +55,7 @@ Contribute a question!
 * Rena: Pixels 
 * Devin: Data [Dropbox] (https://www.dropbox.com/sh/d37sie57c0hh7f6/Nxc1lt9SxE)
 * Hellyn: Pixels 
-* Jake: Pixels
+* Jake: Pixels [Dropbox: code is nearly finished](https://www.dropbox.com/home/ICM-2013/Week-8/Jake/peopleandtheirweather)
 * Jerllin: Data 
 * Joelle: Pixels
 * Neva: Data 
