@@ -20,12 +20,12 @@ Develop a project that uses an external data source.  For this project you shoul
 
 * **Kelly** --
 * **Michelle** --
-* **Diana** --
 * **Ben** --
 * **Clara** -- 
 * **Adrian** --http://www.sasitp.com/?p=195
 * **Fletcher** -- 
 * **TK** --
+* Diana --
 * Uttam -- 
 * Julia --
 * Ziv --
