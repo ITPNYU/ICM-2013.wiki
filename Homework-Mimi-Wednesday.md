@@ -61,7 +61,7 @@ Contribute a question!
 * Neva: Data 
 * Sisa: Data 
 * Zander: Data 
-* Zoe: Data 
+* Zoe: Data [Blog Post] (http://zklogan.net/blog/icm-2/335-2/)
 
 ## Week 7
 - LOOK AT EXAMPLES
