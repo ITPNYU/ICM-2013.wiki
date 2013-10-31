@@ -33,7 +33,7 @@
 
 Contribute a question!
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* 
+*  why do we need 'if' in [easing example] (https://github.com/itpresidents/processing_geometry_helpers/blob/master/easing/easing.pde)  (neva)
 
 ### Post a link to your presentation!
 * Aankit: 
