@@ -15,12 +15,12 @@
       - In particular, look at radiate, radiation with rotate and sine wave
       - [Moving worm: using sin/cos with bezier](https://github.com/itpresidents/processing_geometry_helpers/tree/master/moving_bezier)
       - [Using sin/cos to affect speed](https://github.com/itpresidents/processing_geometry_helpers/tree/master/wave_motion)    
-   - P3D: http://processing.org/learning/p3d/
-      - [3D Box Grid](http://itp.nyu.edu/~ck987/icm2012/week9/3d_box_grid/)
-      - Shaders: Look at **File >> Examples >> Topics >> Shaders** in Processing
    - Programming motion with vectors
       - [PVector tutorial](http://processing.org/tutorials/pvector/)
       - [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/Processing/chp1_vectors)
+   - P3D: http://processing.org/learning/p3d/
+      - [3D Box Grid](http://itp.nyu.edu/~ck987/icm2012/week9/3d_box_grid/)
+      - Shaders: Look at **File >> Examples >> Topics >> Shaders** in Processing
 - HOMEWORK: Prepare Final Project Presentation
    - 3-5 minute presentation of your idea
    - 2-3 code examples you're planning to work from (if applicable)
