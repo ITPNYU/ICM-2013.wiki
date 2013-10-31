@@ -7,6 +7,42 @@
 * A word about JavaScript mode and Processing.js | [Instructions](https://github.com/ITPNYU/ICM-2013/wiki/JavaScript-Mode-Instructions)
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
+# WEEK 9
+- REVIEW EXAMPLES
+   - Translate, Rotate, push/popMatrix()
+   - Circular motion with sin(), cos()
+   - [Examples](https://github.com/itpresidents/processing_geometry_helpers)
+      - In particular, look at radiate, radiation with rotate and sine wave
+      - [Moving worm: using sin/cos with bezier](https://github.com/itpresidents/processing_geometry_helpers/tree/master/moving_bezier)
+      - [Using sin/cos to affect speed](https://github.com/itpresidents/processing_geometry_helpers/tree/master/wave_motion)    
+   - P3D: http://processing.org/learning/p3d/
+      - [3D Box Grid](http://itp.nyu.edu/~ck987/icm2012/week9/3d_box_grid/)
+      - Shaders: Look at **File >> Examples >> Topics >> Shaders** in Processing
+   - Programming motion with vectors
+      - [PVector tutorial](http://processing.org/tutorials/pvector/)
+      - [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/Processing/chp1_vectors)
+- HOMEWORK: Prepare Final Project Presentation
+   - 3-5 minute presentation of your idea
+   - 2-3 code examples you're planning to work from (if applicable)
+   - Some "How do I..." questions...add them to the list below ahead of time if you can!
+   - Post a link to your presentation below
+
+Contribute a question!
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+
+* Aankit: 
+* Allison: 
+* Rena: 
+* Devin: 
+* Hellyn: 
+* Jake: 
+* Jerllin: 
+* Joelle: 
+* Neva: 
+* Sisa: 
+* Zander: 
+* Zoe: 
+
 ## WEEK 8
 - READ
    - You can read Chapters 17-18 from Learning Processing but chapter 18 is especially out of date.
