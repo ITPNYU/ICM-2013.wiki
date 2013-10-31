@@ -17,10 +17,14 @@
       - [Using sin/cos to affect speed](https://github.com/itpresidents/processing_geometry_helpers/tree/master/wave_motion)    
    - Programming motion with vectors
       - [PVector tutorial](http://processing.org/tutorials/pvector/)
+      - [Bouncing Ball with PVector](https://github.com/ITPNYU/ICM-2013/tree/master/sections/Mimi-Wed-2013-Examples/Week%209/NEW/BouncingBall)
+      - [Drawing a trail with PVector and ArrayList](https://github.com/ITPNYU/ICM-2013/tree/master/old%202012/shiffman-in-class-examples/week11/PVectorExamples/TrailPVectorArrayList)
       - [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/Processing/chp1_vectors)
    - P3D: http://processing.org/learning/p3d/
       - [3D Box Grid](http://itp.nyu.edu/~ck987/icm2012/week9/3d_box_grid/)
+      - [PeasyCam library](http://mrfeinberg.com/peasycam/)
       - Shaders: Look at **File >> Examples >> Topics >> Shaders** in Processing
+      - [PeasyCam + Shaders](https://github.com/ITPNYU/ICM-2013/tree/master/sections/Mimi-Wed-2013-Examples/Week%209/NEW/HelloPeasy)
 - HOMEWORK: Prepare Final Project Presentation
    - 3-5 minute presentation of your idea
    - 2-3 code examples you're planning to work from (if applicable)
