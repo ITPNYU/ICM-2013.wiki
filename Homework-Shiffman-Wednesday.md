@@ -9,6 +9,30 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Final Project Proposals
+*It's up to you to figure out how to best demonstrate your idea in class, but I suggest you include the following:
+** Title
+** One sentence "What is it"?
+** Who is the audience?
+** Something visual for us to look at in class: drawings, images, video, etc.
+** A sample Processing sketch that demonstrates a first step
+** References: links to related projects, code samples, etc.
+** Questions for the class (conceptual or technical)
+** If you are collaborating, please consolidate the list below! Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
+* Kelly --
+* Michelle -- 
+* Ben --
+* Clara -- 
+* Adrian --
+* Fletcher -- 
+* TK --
+* Diana --
+* Uttam -- 
+* Julia --
+* Ziv --
+* Jiwon --
+* Inpyo --
+
 ## Week 8 Data Project
 Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
 
