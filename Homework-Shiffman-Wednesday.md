@@ -10,7 +10,7 @@
 
 ---------------------------
 ## Final Project Proposals
-* It's up to you to figure out how to best demonstrate your idea in class, but I suggest you include the following:
+* Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
    * Title
    * One sentence "What is it"?
    * Who is the audience?
@@ -18,7 +18,8 @@
    * A sample Processing sketch that demonstrates a first step
    * References: links to related projects, code samples, etc.
    * Questions for the class (conceptual or technical)
-   * If you are collaborating, please consolidate the list below! Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
+   * If you are collaborating, please consolidate the list below! 
+   * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Kelly --
 * Michelle -- 
 * Ben --
