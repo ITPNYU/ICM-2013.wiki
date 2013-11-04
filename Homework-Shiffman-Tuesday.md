@@ -8,6 +8,17 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+## Week 8: Data
+Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+
+1. Create a game that saves a high score list to a text file.
+2. Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data into a CSV file and visualize.
+3. Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the concordance.
+4. Visualize weather data (http://developer.yahoo.com/weather/)
+5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
+
+* Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
+* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
 
 ## Week 7: Pixels
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
@@ -36,12 +47,6 @@ Don't forget to link your name to your blog post.
 
 * Presenters: **[Laura](http://www.jhclaura.com/icm_toxiclibstest_verletstring2d/), [Karam](http://www.byunnnn.com/?p=392), Sharang, Brian, John, [Sam](http://lav.io/2013/10/simulation-eatmatedie/)**
 * Everyone else: [Aaron](http://www.ambientisotopy.com/?cat=3), Adarsh, [Jason](http://www.itp.jasonsigal.cc/particle-systems-pvectors-simulation/), [Kate](http://make.kategodwin.com/post/64753886377/i-attempted-to-make-a-string-by-adapting-anther) [2](http://make.kategodwin.com/post/64729066853/expanding-geometries) [3] (http://make.kategodwin.com/post/64721498834/textured-motion), [Caitlin] (http://www.phasesofsputnik.com/blog/?p=78), Pam, Eamon, [Federico](http://www.discoverfed.com/?p=385),Mike, Rucha, Salem, Xinyi, Gladys, Karen
-
-## Week 8: Data
-
-* Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
-* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
-
 
 ## Week 5
 Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
