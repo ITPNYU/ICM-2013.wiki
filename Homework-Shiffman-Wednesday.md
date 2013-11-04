@@ -81,6 +81,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Adrian --http://www.sasitp.com/?p=192
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK --
+* Federico [Do Tha Tai Chi] (http://www.discoverfed.com/?p=417)
 
 
 
