@@ -11,6 +11,10 @@
 
 ## Final Project Proposals
 
+*
+*
+*
+
 
 ## Week 7 pixels
 
