@@ -29,7 +29,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 
 Don't forget to link your name to your blog post.
 
-* Presenters: **Aaron, Adarsh, [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), Pam, Eamon**
+* Presenters: **Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-7), [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), Pam, Eamon**
 * Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, John, Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 
@@ -46,7 +46,7 @@ Note that only the names in bold (1/3 of the class) below will present. Everyone
 Don't forget to link your name to your blog post.
 
 * Presenters: **[Laura](http://www.jhclaura.com/icm_toxiclibstest_verletstring2d/), [Karam](http://www.byunnnn.com/?p=392), Sharang, Brian, John, [Sam](http://lav.io/2013/10/simulation-eatmatedie/)**
-* Everyone else: [Aaron](http://www.ambientisotopy.com/?cat=3), Adarsh, [Jason](http://www.itp.jasonsigal.cc/particle-systems-pvectors-simulation/), [Kate](http://make.kategodwin.com/post/64753886377/i-attempted-to-make-a-string-by-adapting-anther) [2](http://make.kategodwin.com/post/64729066853/expanding-geometries) [3] (http://make.kategodwin.com/post/64721498834/textured-motion), [Caitlin] (http://www.phasesofsputnik.com/blog/?p=78), Pam, Eamon, [Federico](http://www.discoverfed.com/?p=385),Mike, Rucha, Salem, Xinyi, Gladys, Karen
+* Everyone else: [Aaron](http://www.ambientisotopy.com/?cat=3), [Adarsh](http://blog.adarshk.com/posts/icm-week-6), [Jason](http://www.itp.jasonsigal.cc/particle-systems-pvectors-simulation/), [Kate](http://make.kategodwin.com/post/64753886377/i-attempted-to-make-a-string-by-adapting-anther) [2](http://make.kategodwin.com/post/64729066853/expanding-geometries) [3] (http://make.kategodwin.com/post/64721498834/textured-motion), [Caitlin] (http://www.phasesofsputnik.com/blog/?p=78), Pam, Eamon, [Federico](http://www.discoverfed.com/?p=385),Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 ## Week 5
 Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
@@ -64,7 +64,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Sam
 * [John] (http://www.jefarrell.com/itp/?p=91)
 * [Aaron] (http://www.ambientisotopy.com/?p=224)
-* Adarsh -- 
+* [Adarsh](http://blog.adarshk.com/posts/icm-week-5) 
 * [Jason] (http://www.itp.jasonsigal.cc/pond-3d-processing-maxmsp/)
 * [Kate](http://make.kategodwin.com/post/63448415009/more-code-rewrites-for-me-this-week-i-explored-2d)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=74)
