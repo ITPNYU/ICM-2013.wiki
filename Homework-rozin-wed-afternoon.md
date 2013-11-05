@@ -9,6 +9,13 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 
+## Final Project Proposals
+
+*
+
+
+
+
 
 ## Week 5 couples for "class swapping"
 - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
