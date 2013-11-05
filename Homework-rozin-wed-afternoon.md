@@ -12,9 +12,7 @@
 ## Final Project Proposals
 
 *"Kina Smith" <kbs323@nyu.edu>, [blog post](http://kinasmith.com/icm-project-proposal)
-
-
-
+*"Batu & Alina" <bs736@nyu.edu>, [blog post](http://batusayici.com/?p=281)
 
 
 ## Week 5 couples for "class swapping"
