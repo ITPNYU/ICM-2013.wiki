@@ -11,7 +11,7 @@
 
 ## Final Project Proposals
 
-*
+*"Kina Smith" <kbs323@nyu.edu>, [blog post](http://kinasmith.com/icm-project-proposal)
 
 
 
