@@ -18,7 +18,7 @@ Develop a project that uses an external data source.  For this project you shoul
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
 * Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
-* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, Caitlin, Pam, Eamon,
+* Everyone else:  Laura, Karam, Sharang, Brian, Sam, John, Aaron, Adarsh, Jason, Kate, [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, Eamon,
 
 ## Week 7: Pixels
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
