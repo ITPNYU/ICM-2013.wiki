@@ -26,7 +26,7 @@
 * Ben --
 * Clara -- 
 * Adrian --
-* Fletcher -- [Hack Democracy](fletcherlearns.com) 
+* Fletcher -- [Hack Democracy](fletcherlearns.com/icm) 
 * TK --
 * Diana --
 * Uttam -- [Sound of Favicons](https://docs.google.com/presentation/d/1J3lw66yLbsPgpGMCHYIVliQNTjLUfmp8QSkpkirhEmc)
