@@ -8,6 +8,25 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
+---------------------------
+## Final Project Proposals
+* Please link your name below to your final project proposal.  Please post a link to your final project documentation. Don't forget title, one sentence "What is it"?, longer description, who is the audience?, something visual for us to look at in class: drawings, images, video, etc, References: links to related projects, code samples, if you are collaborating, your process.
+
+* Amelia Winger-Bearskin --
+* John Choi -- 
+* Michelle Lin -- 
+* David Tracy -- 
+* Alejandra Medina 
+* Roy Park  --
+* Seiya Kobayashi -- 
+* Kristina Budelis--
+* Sharon De La Cruz- 
+* Maximo Sica --
+* WoonYung Choi -- 
+* Yu Ji --
+* Tessa Ndiaye --
+* Saki Hayashi --
+
 
 ## Week 7
 * Amelia Winger-Bearskin --[question] (http://www.inventioninbrooklyn.com/?cat=3)
