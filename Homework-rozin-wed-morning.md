@@ -17,7 +17,7 @@
 
 * Amanda Gelb [The Colour of Money] http://www.amandagelbitp.com/intro-to-computational-media/
 
-* Tan Ma [Interactive moving picture] http://mamatantan.com/?p=324
+* Tan Ma [Interactive Moving Picture](http://neilsolomon.me/itp/?p=127)
 
 ## Week 7 pixels
 
