@@ -15,7 +15,7 @@
 
 * Neil Solomon [Using NYTimes + Yahoo! Query Language to visualize a comparison of stock market data to the news cycle](http://neilsolomon.me/itp/?p=127)
 
-
+* Amanda Gelb [The Colour of Money] http://www.amandagelbitp.com/intro-to-computational-media/
 
 
 ## Week 7 pixels
