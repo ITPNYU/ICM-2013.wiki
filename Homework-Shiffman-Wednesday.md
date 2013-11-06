@@ -32,7 +32,7 @@
 * Uttam -- [Sound of Favicons](https://docs.google.com/presentation/d/1J3lw66yLbsPgpGMCHYIVliQNTjLUfmp8QSkpkirhEmc)
 * Julia --
 * Ziv --
-* Jiwon --
+* Jiwon --[1 minute before now] (http://www.jiwonyoonworks.com/?p=247)
 * Inpyo --
 
 ## Week 8 Data Project
