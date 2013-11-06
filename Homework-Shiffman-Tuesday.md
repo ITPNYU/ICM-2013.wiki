@@ -17,7 +17,7 @@ Develop a project that uses an external data source.  For this project you shoul
 4. Visualize weather data (http://developer.yahoo.com/weather/)
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
-* Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, Karen**
+* Presenters:  **Federico, Mike, Rucha, Salem, Xinyi, Gladys, [Karen](http://itp.karenbeta.com/?p=120)**
 * Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), Karam, Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, Adarsh, Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, Eamon,
 
 ## Week 7: Pixels
