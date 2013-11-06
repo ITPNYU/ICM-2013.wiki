@@ -19,6 +19,8 @@
 
 * Tan Ma [Interactive Moving Picture](http://mamatantan.com/?p=324)
 
+* Isi Azu [Flex Game vs ITP Game] (http://isiazu.com/archives/242)
+
 ## Week 7 pixels
 
 *
