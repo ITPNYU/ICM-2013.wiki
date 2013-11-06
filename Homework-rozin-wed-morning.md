@@ -21,6 +21,8 @@
 
 * Isi Azu [Flex Game vs ITP Game] (http://isiazu.com/archives/242)
 
+* Meg Studer [Sentinel II too, or How I learned to stop worrying and love ICM] (http://www.specious-space.org/sentinel-ii-too-or-how-i-learned-to-stop-worrying-and-love-icm/)
+
 ## Week 7 pixels
 
 *
