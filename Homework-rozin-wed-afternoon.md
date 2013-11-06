@@ -19,7 +19,7 @@
 * "S Manson" <sm5234@nyu.edu.com>, [blog post](http://bit.ly/HzOpCO) <br>
 "Ran Mo" <rm3599@nyu.edu>, [blog post](http://www.ranmoo.com/?p=218) <br>
 *"Dan Melancon" <dpm346@nyu.edu>, [blog post](http://www.danmelancon.com/uncategorized/icm-project-proposal/)<br>
-
+Danqing Wang<dw1545@nyu.edu>,[blog post]( http://www.wangdanqing.com/?p=211)<br>
 
 ## Week 5 couples for "class swapping"
 - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog -- Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
