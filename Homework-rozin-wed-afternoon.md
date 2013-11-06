@@ -15,6 +15,7 @@
 *"Batu" <bs736@nyu.edu>, [blog post](http://batusayici.com/?p=281)<br>
 *"Rodrigo Narciso" <rng245@nyu.edu>, [blog post](http://www.rodrigonarciso.com.br/blog/human-nature-mandala-my-final-icm-project-sketch/)<br>
 *"Susanne Forchheimer" <csf305@nyu.edu>, [blog post](http://www.forchheimer.se/susanne/ITP/?cat=3)<br>
+*"Chin-hsuan Wu" <chw323@nyu.edu>, "Bing Huang" <bh865@nyu.edu> [blog post](http://www.wuchinhsuan.com/blog/?p=105)<br>
 
 
 ## Week 5 couples for "class swapping"
