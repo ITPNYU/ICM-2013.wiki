@@ -17,6 +17,7 @@
 *"Susanne Forchheimer" <csf305@nyu.edu>, [blog post](http://www.forchheimer.se/susanne/ITP/?cat=3)<br>
 *"Chin-hsuan Wu" <chw323@nyu.edu>, "Bing Huang" <bh865@nyu.edu> [blog post](http://www.wuchinhsuan.com/blog/?p=105)<br>
 * "S Manson" <sm5234@nyu.edu.com>, [blog post](http://bit.ly/HzOpCO) <br>
+"Ran Mo" <rm3599@nyu.edu>, [blog post](http://www.ranmoo.com/?p=218) <br>
 
 
 ## Week 5 couples for "class swapping"
