@@ -47,7 +47,7 @@ Contribute a question!
 * Neva: 
 * Sisa: 
 * Zander: 
-* Zoe: 
+* Zoe: [blog] (http://zklogan.net/blog/icm-2/icm-final-first-draft/) | [dropbox sketches] (https://www.dropbox.com/home/ICM-2013/Week-9)
 
 ## WEEK 8
 - READ
