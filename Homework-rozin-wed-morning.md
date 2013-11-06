@@ -25,6 +25,8 @@
 
 * Arielle Hein [Sweet Eusociality] (http://www.coloringchaos.cc/sweet_eusociality/)
 
+* Chrisanthy Surya [Fractal Gowns] (http://www.alilsegue.com/?p=404)
+
 ## Week 7 pixels
 
 *
