@@ -43,7 +43,7 @@ Contribute a question!
 * Hellyn: 
 * Jake: 
 * Jerllin: 
-* Joelle: 
+* Joelle: [blog post](http://flowersandatin.com/icm/body-video.html) | [dropbox](https://www.dropbox.com/home/ICM-2013/Week-)
 * Neva: 
 * Sisa: 
 * Zander: 
