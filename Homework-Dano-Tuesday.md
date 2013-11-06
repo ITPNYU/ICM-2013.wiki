@@ -12,22 +12,22 @@
 ## Final Project Proposals
 * Please link your name below to your final project proposal.  Please post a link to your final project documentation. Don't forget title, one sentence "What is it"?, longer description, who is the audience?, something visual for us to look at in class: drawings, images, video, etc, References: links to related projects, code samples, if you are collaborating, your process.
 
-* Amelia Winger-Bearskin --
-* John Choi -- 
-* Michelle Lin -- 
-* David Tracy -- 
-* Alejandra Medina 
-* Roy Park  --
-* Seiya Kobayashi -- 
-* Kristina Budelis--
-* Sharon De La Cruz- 
-* Maximo Sica --
-* WoonYung Choi -- 
-* Yu Ji --
-* Tessa Ndiaye --
-* Saki Hayashi --
-
-
+* Alon Chitayat  -
+* Dana Reginiano- 
+* Vicci Ho --
+* Clio Davis --
+* Kyle Greenberg -- 
+* Alejandro Puentes -- 
+* Kate Sukpisan -- 
+* Jeff Ong -- 
+* Billy Dang -- 
+* Claire Kearney-Volpe --
+* Corey Boling -- 
+* Justin Restauri -- 
+* Leslie Lin -- 
+* Monique Saunders --
+* Yiyang Liang -- 
+* Joy Li-- 
 
 ---------------------------
 ## Week 6
