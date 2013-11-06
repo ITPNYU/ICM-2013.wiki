@@ -23,6 +23,8 @@
 
 * Meg Studer [Sentinel II too, or How I learned to stop worrying and love ICM] (http://www.specious-space.org/sentinel-ii-too-or-how-i-learned-to-stop-worrying-and-love-icm/)
 
+* Arielle Hein [Sweet Eusociality] (http://www.coloringchaos.cc/sweet_eusociality/)
+
 ## Week 7 pixels
 
 *
