@@ -36,7 +36,7 @@ Contribute a question!
 *  why do we need 'if' in [easing example] (https://github.com/itpresidents/processing_geometry_helpers/blob/master/easing/easing.pde)  (neva)
 
 ### Post a link to your presentation!
-* Aankit: 
+* Aankit: [blog post] (http://www.aantiks.com/2013/11/chess-revisualized/)
 * Allison: 
 * Rena: 
 * Devin: 
