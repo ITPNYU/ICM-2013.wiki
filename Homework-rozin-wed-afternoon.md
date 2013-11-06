@@ -10,9 +10,9 @@
 
 
 ## Final Project Proposals
-
+*"Alina" <ab4218@nyu.edu>, [blog post](http://alinabalean.com/data-visualization2/)<br>
 *"Kina Smith" <kbs323@nyu.edu>, [blog post](http://kinasmith.com/icm-project-proposal)<br>
-*"Batu & Alina" <bs736@nyu.edu>, [blog post](http://batusayici.com/?p=281)<br>
+*"Batu" <bs736@nyu.edu>, [blog post](http://batusayici.com/?p=281)<br>
 *"Rodrigo Narciso" <rng245@nyu.edu>, [blog post](http://www.rodrigonarciso.com.br/blog/human-nature-mandala-my-final-icm-project-sketch/)<br>
 *"Susanne Forchheimer" <csf305@nyu.edu>, [blog post](http://www.forchheimer.se/susanne/ITP/?cat=3)<br>
 
