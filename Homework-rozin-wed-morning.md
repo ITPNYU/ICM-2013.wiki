@@ -11,7 +11,7 @@
 
 ## Final Project Proposals
 
-*
+* Regina Hong [Hand Gesture Recognition](http://reginahjm.wordpress.com/2013/11/06/icm-final-project-proposal/?preview=true&preview_id=248&preview_nonce=f5f6b974f4)
 
 
 
