@@ -44,7 +44,7 @@ Contribute a question!
 * Jake: 
 * Jerllin: 
 * Joelle: [blog post](http://flowersandatin.com/icm/body-video.html) | [dropbox](https://www.dropbox.com/home/ICM-2013/Week-)
-* Neva: 
+* Neva: [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-9/neva)
 * Sisa: 
 * Zander: 
 * Zoe: [blog] (http://zklogan.net/blog/icm-2/icm-final-first-draft/) | [dropbox sketches] (https://www.dropbox.com/home/ICM-2013/Week-9)
