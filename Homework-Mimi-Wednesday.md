@@ -8,8 +8,8 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
 # WEEK 10
-- 1:1 User Testing!!!
-- Upload your code
+### 1:1 User Testing!!!
+- Please upload what you're going to test to dropbox
 
 Ask your questions here
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
