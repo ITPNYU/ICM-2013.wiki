@@ -25,7 +25,7 @@
 * Michelle -- [Color Collage Animation] (http://www.michellechandra.com/processing/processing-final-project-color-collage-animation/) 
 * Ben --
 * Clara -- 
-* Adrian --
+* Adrian -- [Proposal: Processing Dimension ](http://www.sasitp.com/?p=202)
 * Fletcher -- [Hack Democracy](fletcherlearns.com/icm) 
 * TK --
 * Diana --
