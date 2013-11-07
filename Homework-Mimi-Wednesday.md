@@ -10,8 +10,8 @@
 # WEEK 10
 ### 1:1 User Testing!!!
 - Please upload what you're going to test to dropbox
+- Post your questions below
 
-Ask your questions here
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 *  
 
