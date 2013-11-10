@@ -42,7 +42,7 @@
 * WoonYung Choi -- [Ellipse software mirror] (http://www.woonyungchoi.com/itpblog/?p=346)
 * Yu Ji --
 * Tessa Ndiaye --
-* Saki Hayashi --
+* Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=392)
 
 
 
