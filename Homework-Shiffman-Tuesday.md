@@ -8,6 +8,42 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
+## Final Project Proposals
+* Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
+   * Title
+   * One sentence "What is it"?
+   * Who is the audience?
+   * Something visual for us to look at in class: drawings, images, video, etc.
+   * A sample Processing sketch that demonstrates a first step
+   * References: links to related projects, code samples, etc.
+   * Questions for the class (conceptual or technical)
+   * If you are collaborating, please consolidate the list below! 
+   * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
+   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2013/wiki/Final-project-samples).
+* Adarsh -- 
+* Jason --
+* Kate --
+* Aaron --
+* Pam --
+* Sharang --
+* Caitlin --
+* Karam --
+* Federico --
+* Rucha --
+* Brian --
+* Karen --
+* Laura --
+* Sam --
+* John --
+* Xinyi --
+* Salem --
+* Gladys --
+* Eamon --
+* Mike --
+
+
+
+
 ## Week 8: Data
 Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
 
