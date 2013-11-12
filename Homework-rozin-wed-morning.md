@@ -9,6 +9,7 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
 ## pairs for final project workshop
+
 ### 9:15- 9:30   and  9:30 - 9:45:
 
   Gelb Amanda   <—>  Fu, Jinyi
@@ -25,7 +26,7 @@
 
   Azu, Isioma    <—>  Hu, Yu
 
-###9:45- 10:00   and  10:00 - 10:15:
+### 9:45- 10:00   and  10:00 - 10:15:
 
   Gelb Amanda   <—>  Hong, Jung Min
 
@@ -41,9 +42,9 @@
 
   Azu, Isioma    <—>   Fu, Jinyi
 
-###10:15 - 10:35 - break
+### 10:15 - 10:35 - break
 
-###10:35 - 10:50 and 10:50 - 11:05
+### 10:35 - 10:50 and 10:50 - 11:05
 
   Gelb Amanda   <—>  Studer, Megan
 
@@ -59,7 +60,7 @@
 
   Azu, Isioma    <—>   Hong, Jung Min
 
-###11:05 - 11:20 and 11:20 - 11:35
+### 11:05 - 11:20 and 11:20 - 11:35
 
   Gelb Amanda   <—> Solomon, Neil
 
