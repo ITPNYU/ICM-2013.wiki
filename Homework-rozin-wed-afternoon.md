@@ -9,6 +9,75 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 
+
+### 3:15- 3:30 and 3:30 - 3:45
+
+Balean, Alina  <—>  Yu, Hsiang-Ying
+
+Sayici, Batu  <—>  Smith, Kina
+
+Huang, Bing  <—>  Mo, Ran
+
+Wu, Chin-Hsuan  <—>  Narciso Gouveia da Silva, Rodrigo
+
+Melancon, Daniel  <—>  Osmany, Sabrina
+
+Wang, Danqing  <—>  Manson, Sheri
+
+Kim, Eunjin  <—>  Forchheimer, Susanne
+
+
+### 3:45 - 4:00 and 4:00 - 4:15
+
+Balean, Alina  <—>  Smith, Kina
+
+Sayici, Batu  <—>  Mo, Ran
+
+Huang, Bing  <—>   Narciso Gouveia da Silva, Rodrigo
+
+Wu, Chin-Hsuan  <—>  Osmany, Sabrina
+
+Melancon, Daniel  <—>  Manson, Sheri
+
+Wang, Danqing  <—>  Forchheimer, Susanne
+
+Kim, Eunjin  <—>  Yu, Hsiang-Ying
+
+### 4:15- 4:35  - break
+
+### 4:35 - 4:50 and and 4:50 - 5:05
+
+Balean, Alina  <—>  Mo, Ran
+
+Sayici, Batu  <—>  Narciso Gouveia da Silva, Rodrigo
+
+Huang, Bing  <—>   Osmany, Sabrina
+
+Wu, Chin-Hsuan  <—>  Manson, Sheri
+
+Melancon, Daniel  <—>  Forchheimer, Susanne
+
+Wang, Danqing  <—>  Yu, Hsiang-Ying
+
+Kim, Eunjin  <—>  Smith, Kina
+
+### 5:05 - 5:20 and 5:20 - 5:35
+
+Balean, Alina  <—>  Narciso Gouveia da Silva, Rodrigo
+
+Sayici, Batu  <—>  Osmany, Sabrina
+
+Huang, Bing  <—>   Manson, Sheri
+
+Wu, Chin-Hsuan  <—>  Forchheimer, Susanne
+
+Melancon, Daniel  <—>  Yu, Hsiang-Ying
+
+Wang, Danqing  <—>  Smith, Kina
+
+Kim, Eunjin  <—>  Mo, Ran
+
+
 ## Final Project Proposals
 *"Alina" <ab4218@nyu.edu>, [blog post](http://alinabalean.com/data-visualization2/)<br>
 *"Kina Smith" <kbs323@nyu.edu>, [blog post](http://kinasmith.com/icm-project-proposal)<br>
