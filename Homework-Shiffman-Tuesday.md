@@ -27,7 +27,7 @@
 * Pam --
 * Sharang --
 * Caitlin --
-* Karam --
+* [Karam](http://www.byunnnn.com/?p=502)
 * Federico --
 * Rucha --
 * Brian --
