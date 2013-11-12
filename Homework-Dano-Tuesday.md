@@ -13,7 +13,7 @@
 * Please link your name below to your final project proposal.  Please post a link to your final project documentation. Don't forget title, one sentence "What is it"?, longer description, who is the audience?, something visual for us to look at in class: drawings, images, video, etc, References: links to related projects, code samples, if you are collaborating, your process.
 
 * Alon Chitayat  -
-* Dana Reginiano- 
+* Dana Reginiano- [Physical maze] (http://danareginiano.com/2013/11/icm-final-project-proposals/)
 * Vicci Ho -- [NYT Movie review API visualization] (http://www.vicciho.com/my-week-with-the-nyt-api-or-why-the-hell-did-i-think-it-was-a-good-idea/)
 * Clio Davis -- [Wind Waker Baton Game] (http://www.cysdavis.com/?p=84)
 * Kyle Greenberg -- 
