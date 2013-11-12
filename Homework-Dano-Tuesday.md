@@ -27,7 +27,7 @@
 * Leslie Lin -- 
 * Monique Saunders --
 * Yiyang Liang -- 
-* Joy Li-- 
+* Joy Li-- [Dance without a mat] (http://www.joyliatitp.com/?p=185)
 
 ---------------------------
 ## Week 6
