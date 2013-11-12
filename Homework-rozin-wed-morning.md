@@ -29,51 +29,51 @@
 
   Gelb Amanda   <—>  Hong, Jung Min
 
- *Hein Arielle    <—>  Studer, Megan
+  Hein Arielle    <—>  Studer, Megan
 
- *Surya Chrisanthy    <—>  Solomon, Neil
+  Surya Chrisanthy    <—>  Solomon, Neil
 
- *Reed-Sanchez, Edwin    <—>  Chen, Qingyuan
+  Reed-Sanchez, Edwin    <—>  Chen, Qingyuan
 
- *Chae, Eojin    <—>  Ma, Tan
+  Chae, Eojin    <—>  Ma, Tan
 
- *Jung, Hongeun    <—>  Hu, Yu
+  Jung, Hongeun    <—>  Hu, Yu
 
- *Azu, Isioma    <—>   Fu, Jinyi
+  Azu, Isioma    <—>   Fu, Jinyi
 
 ###10:15 - 10:35 - break
 
 ###10:35 - 10:50 and 10:50 - 11:05
 
- *Gelb Amanda   <—>  Studer, Megan
+  Gelb Amanda   <—>  Studer, Megan
 
- *Hein Arielle    <—>  Solomon, Neil
+  Hein Arielle    <—>  Solomon, Neil
 
- *Surya Chrisanthy    <—>  Chen, Qingyuan
+  Surya Chrisanthy    <—>  Chen, Qingyuan
 
- *Reed-Sanchez, Edwin    <—> Ma, Tan
+  Reed-Sanchez, Edwin    <—> Ma, Tan
 
- *Chae, Eojin    <—>  Hu, Yu
+  Chae, Eojin    <—>  Hu, Yu
 
- *Jung, Hongeun    <—>  Fu, Jinyi
+  Jung, Hongeun    <—>  Fu, Jinyi
 
- *Azu, Isioma    <—>   Hong, Jung Min
+  Azu, Isioma    <—>   Hong, Jung Min
 
 ###11:05 - 11:20 and 11:20 - 11:35
 
- *Gelb Amanda   <—> Solomon, Neil
+  Gelb Amanda   <—> Solomon, Neil
 
- *Hein Arielle    <—>  Chen, Qingyuan
+  Hein Arielle    <—>  Chen, Qingyuan
 
- *Surya Chrisanthy    <—>   Ma, Tan
+  Surya Chrisanthy    <—>   Ma, Tan
 
- *Reed-Sanchez, Edwin    <—> Hu, Yu
+  Reed-Sanchez, Edwin    <—> Hu, Yu
 
- *Chae, Eojin    <—>   Fu, Jinyi
+  Chae, Eojin    <—>   Fu, Jinyi
 
- *Jung, Hongeun    <—>  Hong, Jung Min
+  Jung, Hongeun    <—>  Hong, Jung Min
 
- *Azu, Isioma    <—>   Studer, Megan
+  Azu, Isioma    <—>   Studer, Megan
 
 
 ## Final Project Proposals
