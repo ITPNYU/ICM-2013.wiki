@@ -14,7 +14,7 @@
 
 * Alon Chitayat  -
 * Dana Reginiano- 
-* Vicci Ho --
+* Vicci Ho -- [NYT Movie review API visualization] (http://www.vicciho.com/my-week-with-the-nyt-api-or-why-the-hell-did-i-think-it-was-a-good-idea/)
 * Clio Davis -- [Wind Waker Baton Game] (http://www.cysdavis.com/?p=84)
 * Kyle Greenberg -- 
 * Alejandro Puentes -- 
