@@ -20,7 +20,7 @@
 * Alejandro Puentes -- 
 * Kate Sukpisan -- 
 * Jeff Ong -- 
-* Billy Dang -- 
+* Billy Dang -- [LipsOnSkin] (http://ifiwerericher.com/2013/11/12/icm_final-project-proposal/)
 * Claire Kearney-Volpe --
 * Corey Boling -- 
 * Justin Restauri -- 
