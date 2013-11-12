@@ -30,7 +30,7 @@
 * [Karam](http://www.byunnnn.com/?p=502)
 * Federico --
 * Rucha --
-* Brian --
+* [Brian](http://briancliftonstudio.com/introduction-to-computational-media/icm_10-final-project-ideas-how-should-the-us-government-spend-the-budget-infographic/)
 * Karen --
 * Laura --
 * Sam --
