@@ -23,7 +23,7 @@
 * Billy Dang -- [LipsOnSkin] (http://ifiwerericher.com/2013/11/12/icm_final-project-proposal/)
 * Claire Kearney-Volpe --
 * Corey Boling -- 
-* Justin Restauri -- 
+* Justin Restauri -- [Pointboard] (http://justinr.me/?p=209)
 * Leslie Lin -- 
 * Monique Saunders --
 * Yiyang Liang -- 
