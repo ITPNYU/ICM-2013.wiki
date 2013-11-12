@@ -8,46 +8,44 @@
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
-
+## pairs for final project workshop
 * 9:15- 9:30   and  9:30 - 9:45:
-Gelb Amanda   <—>  Fu, Jinyi
-Hein Arielle    <—>  Hong, Jung Min
-Surya Chrisanthy    <—>  Studer, Megan
-Reed-Sanchez, Edwin    <—>  Solomon, Neil
-Chae, Eojin    <—>  Chen, Qingyuan
-Jung, Hongeun    <—>  Ma, Tan
-Azu, Isioma    <—>  Hu, Yu
+ *Gelb Amanda   <—>  Fu, Jinyi
+ *Hein Arielle    <—>  Hong, Jung Min
+ *Surya Chrisanthy    <—>  Studer, Megan
+ *Reed-Sanchez, Edwin    <—>  Solomon, Neil
+ *Chae, Eojin    <—>  Chen, Qingyuan
+ *Jung, Hongeun    <—>  Ma, Tan
+ *Azu, Isioma    <—>  Hu, Yu
 
-9:45- 10:00   and  10:00 - 10:15:
-Gelb Amanda   <—>  Hong, Jung Min
-Hein Arielle    <—>  Studer, Megan
-Surya Chrisanthy    <—>  Solomon, Neil
-Reed-Sanchez, Edwin    <—>  Chen, Qingyuan
-Chae, Eojin    <—>  Ma, Tan
-Jung, Hongeun    <—>  Hu, Yu
-Azu, Isioma    <—>   Fu, Jinyi
+*9:45- 10:00   and  10:00 - 10:15:
+ *Gelb Amanda   <—>  Hong, Jung Min
+ *Hein Arielle    <—>  Studer, Megan
+ *Surya Chrisanthy    <—>  Solomon, Neil
+ *Reed-Sanchez, Edwin    <—>  Chen, Qingyuan
+ *Chae, Eojin    <—>  Ma, Tan
+ *Jung, Hongeun    <—>  Hu, Yu
+ *Azu, Isioma    <—>   Fu, Jinyi
 
-10:15 - 10:35 - break
+*10:15 - 10:35 - break
 
-10:35 - 10:50 and 10:50 - 11:05
-Gelb Amanda   <—>  Studer, Megan
-Hein Arielle    <—>  Solomon, Neil
-Surya Chrisanthy    <—>  Chen, Qingyuan
-Reed-Sanchez, Edwin    <—> Ma, Tan
-Chae, Eojin    <—>  Hu, Yu
-Jung, Hongeun    <—>  Fu, Jinyi
-Azu, Isioma    <—>   Hong, Jung Min
+*10:35 - 10:50 and 10:50 - 11:05
+ *Gelb Amanda   <—>  Studer, Megan
+ *Hein Arielle    <—>  Solomon, Neil
+ *Surya Chrisanthy    <—>  Chen, Qingyuan
+ *Reed-Sanchez, Edwin    <—> Ma, Tan
+ *Chae, Eojin    <—>  Hu, Yu
+ *Jung, Hongeun    <—>  Fu, Jinyi
+ *Azu, Isioma    <—>   Hong, Jung Min
 
-
-
-11:05 - 11:20 and 11:20 - 11:35
-Gelb Amanda   <—> Solomon, Neil
-Hein Arielle    <—>  Chen, Qingyuan
-Surya Chrisanthy    <—>   Ma, Tan
-Reed-Sanchez, Edwin    <—> Hu, Yu
-Chae, Eojin    <—>   Fu, Jinyi
-Jung, Hongeun    <—>  Hong, Jung Min
-Azu, Isioma    <—>   Studer, Megan
+*11:05 - 11:20 and 11:20 - 11:35
+ *Gelb Amanda   <—> Solomon, Neil
+ *Hein Arielle    <—>  Chen, Qingyuan
+ *Surya Chrisanthy    <—>   Ma, Tan
+ *Reed-Sanchez, Edwin    <—> Hu, Yu
+ *Chae, Eojin    <—>   Fu, Jinyi
+ *Jung, Hongeun    <—>  Hong, Jung Min
+ *Azu, Isioma    <—>   Studer, Megan
 
 
 ## Final Project Proposals
