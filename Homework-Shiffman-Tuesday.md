@@ -33,7 +33,7 @@
 * [Brian](http://briancliftonstudio.com/introduction-to-computational-media/icm_10-final-project-ideas-how-should-the-us-government-spend-the-budget-infographic/)
 * Karen --
 * [Laura](http://jhclaura.com/Glitchtchtchlitch_proposal/assets/player/KeynoteDHTMLPlayer.html#0)
-* Sam --
+* [Sam](http://lav.io/2013/11/project-ideas/)
 * John --
 * Xinyi --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=431) --
