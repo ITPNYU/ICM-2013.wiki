@@ -9,7 +9,8 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
 ## pairs for final project workshop
-* 9:15- 9:30   and  9:30 - 9:45:
+### 9:15- 9:30   and  9:30 - 9:45:
+
   Gelb Amanda   <—>  Fu, Jinyi
 
   Hein Arielle    <—>  Hong, Jung Min
