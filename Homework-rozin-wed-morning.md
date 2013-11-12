@@ -9,7 +9,7 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
 
-## pairs for final project workshop
+## pairs for final project workshop Nov 13th
 
 ### 9:15- 9:30   and  9:30 - 9:45:
 
