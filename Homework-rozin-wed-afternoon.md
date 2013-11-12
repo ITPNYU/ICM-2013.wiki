@@ -9,7 +9,7 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 
-
+## Pairs for final project workshop Nov 13th
 ### 3:15- 3:30 and 3:30 - 3:45
 
 Balean, Alina  <—>  Yu, Hsiang-Ying
