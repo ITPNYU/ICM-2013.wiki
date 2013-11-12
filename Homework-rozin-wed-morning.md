@@ -11,11 +11,17 @@
 ## pairs for final project workshop
 * 9:15- 9:30   and  9:30 - 9:45:
  *Gelb Amanda   <—>  Fu, Jinyi
+
  *Hein Arielle    <—>  Hong, Jung Min
+
  *Surya Chrisanthy    <—>  Studer, Megan
+
  *Reed-Sanchez, Edwin    <—>  Solomon, Neil
+
  *Chae, Eojin    <—>  Chen, Qingyuan
+
  *Jung, Hongeun    <—>  Ma, Tan
+
  *Azu, Isioma    <—>  Hu, Yu
 
 *9:45- 10:00   and  10:00 - 10:15:
