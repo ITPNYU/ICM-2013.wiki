@@ -15,7 +15,7 @@
 * Alon Chitayat  -
 * Dana Reginiano- 
 * Vicci Ho --
-* Clio Davis --
+* Clio Davis -- [Wind Waker Baton Game] (http://www.cysdavis.com/?p=84)
 * Kyle Greenberg -- 
 * Alejandro Puentes -- 
 * Kate Sukpisan -- 
