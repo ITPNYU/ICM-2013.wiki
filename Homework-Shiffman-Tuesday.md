@@ -24,7 +24,7 @@
 * Jason --
 * Kate --
 * Aaron --
-* Pam --
+* Pam -- http://pamelaliou.com/blog/?p=151
 * Sharang --
 * Caitlin --
 * [Karam](http://www.byunnnn.com/?p=502)
