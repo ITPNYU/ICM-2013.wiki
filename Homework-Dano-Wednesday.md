@@ -13,20 +13,20 @@
 * Please link your name below to your final project proposal.  Please post a link to your final project documentation. Don't forget title, one sentence "What is it"?, longer description, who is the audience?, something visual for us to look at in class: drawings, images, video, etc, References: links to related projects, code samples, if you are collaborating, your process.
 
 
-* John Choi -- 
-* Michelle Lin -- 
-* David Tracy -- [Geographic Family Tree](http://www.davidptracy.com/?p=228)
-* Alejandra Medina 
-* Roy Park  --
-* Seiya Kobayashi -- 
-* Kristina Budelis--
-* Sharon De La Cruz- 
-* Maximo Sica --
-* WoonYung Choi -- 
-* Yu Ji --
-* Tessa Ndiaye --
-* Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=392)
-* Amelia Winger-Bearskin --[LEAP/Voice](http://www.inventioninbrooklyn.com/controling-my-singing-with-leap-motion/)
+1. * John Choi -- 
+1. * Michelle Lin -- 
+1. * David Tracy -- [Geographic Family Tree](http://www.davidptracy.com/?p=228)
+1. * Alejandra Medina 
+1. * Roy Park  --
+1. * Seiya Kobayashi -- 
+1. * Kristina Budelis--
+1. * Sharon De La Cruz- 
+1. * Maximo Sica --
+1. * WoonYung Choi -- 
+1. * Yu Ji --
+1. * Tessa Ndiaye --
+1. * Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=392)
+1. * Amelia Winger-Bearskin --[LEAP/Voice](http://www.inventioninbrooklyn.com/controling-my-singing-with-leap-motion/)
 
 
 ## Week 7
