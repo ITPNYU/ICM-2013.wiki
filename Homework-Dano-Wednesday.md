@@ -15,7 +15,7 @@
 * Amelia Winger-Bearskin -- [LEAP/Voice](http://www.inventioninbrooklyn.com/controling-my-singing-with-leap-motion/)
 * John Choi -- 
 * Michelle Lin -- 
-* David Tracy -- 
+* David Tracy -- [Geographic Family Tree](http://www.davidptracy.com/?p=228)
 * Alejandra Medina 
 * Roy Park  --
 * Seiya Kobayashi -- 
