@@ -64,7 +64,7 @@ String[] group1 = {
 * Presenter:Sharon User:WoonYung
 * Presenter:Sharon User:Yu
 
-* Round 2
+# Round 2
 * Presenter:Maxi User:Michelle
 * Presenter:Maxi User:David
 * Presenter:Maxi User:Alejandra
@@ -73,7 +73,6 @@ String[] group1 = {
 * Presenter:WoonYung User:Alejandra
 * Presenter:WoonYung User:Roy
 * Presenter:WoonYung User:Seiya
-
 * Presenter:Yu User:Alejandra
 * Presenter:Yu User:Roy
 * Presenter:Yu User:Seiya
