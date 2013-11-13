@@ -29,9 +29,8 @@
 
 ## Week 11 User Tests
 
-String[] group1 = {
-  "Michelle", "David", "Alejandra", "Roy", "Seiya", "Kristina", "Sharon"};
- String[] group2 = { "Maxi", "WoonYung", "Yu", "Tessa", "Saki", "Amelia", "John"};
+## String[] group1 = {"Michelle", "David", "Alejandra", "Roy", "Seiya", "Kristina", "Sharon"};
+## String[] group2 = { "Maxi", "WoonYung", "Yu", "Tessa", "Saki", "Amelia", "John"};
 
 
 # Round 1
