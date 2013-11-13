@@ -29,37 +29,36 @@
 
 ## Week 11 User Tests
 
+String[] group1 = {
+  "Michelle", "David", "Alejandra", "Roy", "Seiya", "Kristina", "Sharon"};
+ String[] group2 = { "Maxi", "WoonYung", "Yu", "Tessa", "Saki", "Amelia", "John"};
+
+
 # Round 1
 * Presenter:Michelle User:Maxi
 * Presenter:Michelle User:WoonYung
 * Presenter:Michelle User:Yu
 * Presenter:Michelle User:Tessa
-
 * Presenter:David User:WoonYung
 * Presenter:David User:Yu
 * Presenter:David User:Tessa
 * Presenter:David User:Saki
-
 * Presenter:Alejandra User:Yu
 * Presenter:Alejandra User:Tessa
 * Presenter:Alejandra User:Saki
 * Presenter:Alejandra User:Amelia
-
 * Presenter:Roy User:Tessa
 * Presenter:Roy User:Saki
 * Presenter:Roy User:Amelia
 * Presenter:Roy User:John
-
 * Presenter:Seiya User:Saki
 * Presenter:Seiya User:Amelia
 * Presenter:Seiya User:John
 * Presenter:Seiya User:Maxi
-
 * Presenter:Kristina User:Amelia
 * Presenter:Kristina User:John
 * Presenter:Kristina User:Maxi
 * Presenter:Kristina User:WoonYung
-
 * Presenter:Sharon User:John
 * Presenter:Sharon User:Maxi
 * Presenter:Sharon User:WoonYung
@@ -70,7 +69,6 @@
 * Presenter:Maxi User:David
 * Presenter:Maxi User:Alejandra
 * Presenter:Maxi User:Roy
-
 * Presenter:WoonYung User:David
 * Presenter:WoonYung User:Alejandra
 * Presenter:WoonYung User:Roy
@@ -80,22 +78,18 @@
 * Presenter:Yu User:Roy
 * Presenter:Yu User:Seiya
 * Presenter:Yu User:Kristina
-
 * Presenter:Tessa User:Roy
 * Presenter:Tessa User:Seiya
 * Presenter:Tessa User:Kristina
 * Presenter:Tessa User:Sharon
-
 * Presenter:Saki User:Seiya
 * Presenter:Saki User:Kristina
 * Presenter:Saki User:Sharon
 * Presenter:Saki User:Michelle
-
 * Presenter:Amelia User:Kristina
 * Presenter:Amelia User:Sharon
 * Presenter:Amelia User:Michelle
 * Presenter:Amelia User:David
-
 * Presenter:John User:Sharon
 * Presenter:John User:Michelle
 * Presenter:John User:David
@@ -105,27 +99,21 @@
 * Presenter:Michelle User:Saki
 * Presenter:Michelle User:Amelia
 * Presenter:Michelle User:John
-
 * Presenter:David User:Amelia
 * Presenter:David User:John
 * Presenter:David User:Maxi
-
 * Presenter:Alejandra User:John
 * Presenter:Alejandra User:Maxi
 * Presenter:Alejandra User:WoonYung
-
 * Presenter:Roy User:Maxi
 * Presenter:Roy User:WoonYung
 * Presenter:Roy User:Yu
-
 * Presenter:Seiya User:WoonYung
 * Presenter:Seiya User:Yu
 * Presenter:Seiya User:Tessa
-
 * Presenter:Kristina User:Yu
 * Presenter:Kristina User:Tessa
 * Presenter:Kristina User:Saki
-
 * Presenter:Sharon User:Tessa
 * Presenter:Sharon User:Saki
 * Presenter:Sharon User:Amelia
@@ -134,28 +122,21 @@
 * Presenter:Maxi User:Seiya
 * Presenter:Maxi User:Kristina
 * Presenter:Maxi User:Sharon
-
 * Presenter:WoonYung User:Kristina
 * Presenter:WoonYung User:Sharon
 * Presenter:WoonYung User:Michelle
-
 * Presenter:Yu User:Sharon
 * Presenter:Yu User:Michelle
 * Presenter:Yu User:David
-
 * Presenter:Tessa User:Michelle
 * Presenter:Tessa User:David
 * Presenter:Tessa User:Alejandra
-
 * Presenter:Saki User:David
 * Presenter:Saki User:Alejandra
 * Presenter:Saki User:Roy
-
 * Presenter:Amelia User:Alejandra
 * Presenter:Amelia User:Roy
 * Presenter:Amelia User:Seiya
-
-
 * Presenter:John User:Roy
 * Presenter:John User:Seiya
 * Presenter:John User:Kristina
