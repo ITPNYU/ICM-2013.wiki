@@ -20,7 +20,7 @@
 1. Kristina Budelis--
 1. Sharon De La Cruz- 
 1. Maximo Sica --
-1. WoonYung Choi -- 
+1. WoonYung Choi -- [Rat sightings in Manhattan] (http://www.woonyungchoi.com/itpblog/?p=469)
 1. Yu Ji --
 1. Tessa Ndiaye --
 1. Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=392)
