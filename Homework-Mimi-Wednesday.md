@@ -7,6 +7,29 @@
 * A word about JavaScript mode and Processing.js | [Instructions](https://github.com/ITPNYU/ICM-2013/wiki/JavaScript-Mode-Instructions)
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
 
+# WEEK 11
+### Final Project Presentations!!!
+* 5-7 minute presentation. Please provide the following:
+* Title
+* What is it? Why did you do it?
+* **LIVE DEMO**: Tell us a story from beginning to end of how you expect people to approach and interact with your project.
+* User-testing learnings. What did you change/not change after last week's user-testing?
+* Next steps? Will you continue to develop this idea? In what ways?
+
+Link to your presentation and code. Your final project will not be considered complete until you've done so.
+* Aankit: 
+* Allison: 
+* Rena: 
+* Devin: 
+* Hellyn: 
+* Jake: 
+* Jerllin: 
+* Joelle: 
+* Neva: [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-10/neva)
+* Sisa: 
+* Zander: 
+* Zoe: 
+
 # WEEK 10
 ### 1:1 User Testing!!!
 - Please upload what you're going to test to dropbox
