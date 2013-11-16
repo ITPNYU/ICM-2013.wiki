@@ -13,6 +13,7 @@
 * Title
 * What is it? Why did you do it?
 * **LIVE DEMO**: Tell us a story from beginning to end of how you expect people to approach and interact with your project.
+* Challenges. What was hard about it? What was easy?
 * Learnings from User-testing. What did you change/not change after last week's user-testing?
 * Next steps? Will you continue to develop this idea? In what ways?
 
