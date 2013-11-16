@@ -9,7 +9,8 @@
 
 # WEEK 11
 ### Final Project Presentations!!! 
-### 5-7 minute presentation. Please speak to the following:
+
+5-7 minute presentation. Please speak to the following:
 * Title
 * Collaborators: What did you do, what did they do?
 * What is it? Why did you do it?
