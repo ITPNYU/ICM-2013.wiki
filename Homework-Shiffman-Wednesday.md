@@ -9,6 +9,29 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ---------------------------
+## Final Project Documentation
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below.
+* In class presentations will be approximately 10 minutes each.
+*It's up to you to figure out how to best document your project, but I suggest you include the following:
+    * Title
+    * Brief written description
+    * Visual Documentation: web applet, images, video, etc.
+    * References: links to related projects, code samples, etc.
+    * Source code (please cite your sources in the code comments)
+* Kelly --
+* Michelle -- 
+* Ben --
+* Clara -- 
+* Adrian --
+* Fletcher -- 
+* TK --
+* Diana --
+* Uttam --
+* Julia --
+* Ziv --
+* Jiwon --
+* Inpyo --
+
 ## Final Project Proposals
 * Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
    * Title
