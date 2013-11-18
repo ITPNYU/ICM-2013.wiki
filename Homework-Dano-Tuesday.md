@@ -26,7 +26,7 @@
 * Justin Restauri -- [Pointboard] (http://justinr.me/?p=209)
 * Leslie Lin -- 
 * Monique Saunders --
-* Yiyang Liang -- 
+* Yiyang Liang -- [RUBIK] (http://www.yiyang-liang.com/?p=241)
 * Joy Li-- [Dance without a mat] (http://www.joyliatitp.com/?p=185)
 
 ---------------------------
