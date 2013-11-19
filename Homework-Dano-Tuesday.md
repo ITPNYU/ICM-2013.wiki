@@ -140,6 +140,17 @@
 # Round 4
 
 ## 1
+* Billy Dang	 User:Kyle Greenberg
+* Claire Kearney-Volpe	 User:Alejandro Puentes
+* Corey Boling	 User:Kate Sukpisan
+* Justin Restauri	 User:Jeff Ong
+* Leslie Lin	 User:Alon Chitayat
+* Monique Saunders	 User:Dana Reginiano
+* Yiyang Liang	 User:Vicci Ho
+* Joy Li	 User:Clio Davis
+
+
+## 2
 * Billy Dang	 User:Alejandro Puentes
 * Claire Kearney-Volpe	 User:Kate Sukpisan
 * Corey Boling	 User:Jeff Ong
@@ -149,7 +160,7 @@
 * Yiyang Liang	 User:Clio Davis
 * Joy Li	 User:Kyle Greenberg
 
-## 2
+## 3
 * Billy Dang	 User:Kate Sukpisan
 * Claire Kearney-Volpe	 User:Jeff Ong
 * Corey Boling	 User:Alon Chitayat
@@ -159,7 +170,7 @@
 * Yiyang Liang	 User:Kyle Greenberg
 * Joy Li	 User:Alejandro Puentes
 
-## 3
+## 4
 * Billy Dang	 User:Jeff Ong
 * Claire Kearney-Volpe	 User:Alon Chitayat
 * Corey Boling	 User:Dana Reginiano
@@ -169,15 +180,6 @@
 * Yiyang Liang	 User:Alejandro Puentes
 * Joy Li	 User:Kate Sukpisan
 
-## 4
-* Billy Dang	 User:Kyle Greenberg
-* Claire Kearney-Volpe	 User:Alejandro Puentes
-* Corey Boling	 User:Kate Sukpisan
-* Justin Restauri	 User:Jeff Ong
-* Leslie Lin	 User:Alon Chitayat
-* Monique Saunders	 User:Dana Reginiano
-* Yiyang Liang	 User:Vicci Ho
-* Joy Li	 User:Clio Davis
 
 
 
