@@ -13,25 +13,15 @@
 
 
 
-
-
-
-
-
-
-Round 1
+# Round 1
 * Alon Chitayat	 User:Billy Dang
 * Dana Reginiano	 User:Claire Kearney-Volpe
 * Vicci Ho	 User:Corey Boling
 * Clio Davis	 User:Justin Restauri
-
-***
-
 * Kyle Greenberg	 User:Leslie Lin
 * Alejandro Puentes	 User:Monique Saunders
 * Kate Sukpisan	 User:Yiyang Liang
 * Jeff Ong	 User:Joy Li
-
 ## change
 * Alon Chitayat	 User:Claire Kearney-Volpe
 * Dana Reginiano	 User:Corey Boling
@@ -96,6 +86,7 @@ Round 1
 * Kate Sukpisan	 User:Monique Saunders
 * Jeff Ong	 User:Yiyang Liang
 ## change
+
 # Round 2
 * Billy Dang	 User:Alon Chitayat
 * Claire Kearney-Volpe	 User:Dana Reginiano
@@ -105,6 +96,7 @@ Round 1
 * Monique Saunders	 User:Alejandro Puentes
 * Yiyang Liang	 User:Kate Sukpisan
 * Joy Li	 User:Jeff Ong
+
 ## change
 * Billy Dang	 User:Dana Reginiano
 * Claire Kearney-Volpe	 User:Vicci Ho
@@ -114,6 +106,7 @@ Round 1
 * Monique Saunders	 User:Kate Sukpisan
 * Yiyang Liang	 User:Jeff Ong
 * Joy Li	 User:Alon Chitayat
+
 ## change
 * Billy Dang	 User:Vicci Ho
 * Claire Kearney-Volpe	 User:Clio Davis
@@ -123,6 +116,7 @@ Round 1
 * Monique Saunders	 User:Jeff Ong
 * Yiyang Liang	 User:Alon Chitayat
 * Joy Li	 User:Dana Reginiano
+
 ## change
 * Billy Dang	 User:Clio Davis
 * Claire Kearney-Volpe	 User:Kyle Greenberg
@@ -132,6 +126,7 @@ Round 1
 * Monique Saunders	 User:Alon Chitayat
 * Yiyang Liang	 User:Dana Reginiano
 * Joy Li	 User:Vicci Ho
+
 ## change
 * Billy Dang	 User:Kyle Greenberg
 * Claire Kearney-Volpe	 User:Alejandro Puentes
@@ -141,6 +136,7 @@ Round 1
 * Monique Saunders	 User:Dana Reginiano
 * Yiyang Liang	 User:Vicci Ho
 * Joy Li	 User:Clio Davis
+
 ## change
 * Billy Dang	 User:Alejandro Puentes
 * Claire Kearney-Volpe	 User:Kate Sukpisan
@@ -150,6 +146,7 @@ Round 1
 * Monique Saunders	 User:Vicci Ho
 * Yiyang Liang	 User:Clio Davis
 * Joy Li	 User:Kyle Greenberg
+
 ## change
 * Billy Dang	 User:Kate Sukpisan
 * Claire Kearney-Volpe	 User:Jeff Ong
@@ -159,6 +156,7 @@ Round 1
 * Monique Saunders	 User:Clio Davis
 * Yiyang Liang	 User:Kyle Greenberg
 * Joy Li	 User:Alejandro Puentes
+
 ## change
 * Billy Dang	 User:Jeff Ong
 * Claire Kearney-Volpe	 User:Alon Chitayat
@@ -168,6 +166,7 @@ Round 1
 * Monique Saunders	 User:Kyle Greenberg
 * Yiyang Liang	 User:Alejandro Puentes
 * Joy Li	 User:Kate Sukpisan
+
 
 ---------------------------
 ## Final Project Proposals
