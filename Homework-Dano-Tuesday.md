@@ -10,6 +10,23 @@
 ---------------------------
 ## User Testing
 
+String[] group1 = {"Alon Chitayat",
+"Dana Reginiano", 
+"Vicci Ho",
+"Clio Davis",
+"Kyle Greenberg",
+"Alejandro Puentes",
+"Kate Sukpisan",
+"Jeff Ong"};
+
+String[] group2 = {"Billy Dang",
+"Claire Kearney-Volpe",
+"Corey Boling",
+"Justin Restauri",
+"Leslie Lin",
+"Monique Saunders",
+"Yiyang Liang",
+"Joy Li"};
 # Round 1
 
 ## 1
