@@ -19,11 +19,14 @@
 
 
 
-# Round 1
+Round 1
 * Alon Chitayat	 User:Billy Dang
 * Dana Reginiano	 User:Claire Kearney-Volpe
 * Vicci Ho	 User:Corey Boling
 * Clio Davis	 User:Justin Restauri
+
+***
+
 * Kyle Greenberg	 User:Leslie Lin
 * Alejandro Puentes	 User:Monique Saunders
 * Kate Sukpisan	 User:Yiyang Liang
