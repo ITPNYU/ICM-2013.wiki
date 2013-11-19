@@ -90,15 +90,6 @@
 * Yiyang Liang	 User:Dana Reginiano
 * Joy Li	 User:Vicci Ho
 
-## rotate 3
-* Billy Dang	 User:Kyle Greenberg
-* Claire Kearney-Volpe	 User:Alejandro Puentes
-* Corey Boling	 User:Kate Sukpisan
-* Justin Restauri	 User:Jeff Ong
-* Leslie Lin	 User:Alon Chitayat
-* Monique Saunders	 User:Dana Reginiano
-* Yiyang Liang	 User:Vicci Ho
-* Joy Li	 User:Clio Davis
 
 #Round 3
 
@@ -174,6 +165,15 @@
 * Yiyang Liang	 User:Alejandro Puentes
 * Joy Li	 User:Kate Sukpisan
 
+## rotate 3
+* Billy Dang	 User:Kyle Greenberg
+* Claire Kearney-Volpe	 User:Alejandro Puentes
+* Corey Boling	 User:Kate Sukpisan
+* Justin Restauri	 User:Jeff Ong
+* Leslie Lin	 User:Alon Chitayat
+* Monique Saunders	 User:Dana Reginiano
+* Yiyang Liang	 User:Vicci Ho
+* Joy Li	 User:Clio Davis
 
 
 
