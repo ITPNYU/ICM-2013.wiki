@@ -11,6 +11,8 @@
 ## User Testing
 
 # Round 1
+
+## 1
 * Alon Chitayat	 User:Billy Dang
 * Dana Reginiano	 User:Claire Kearney-Volpe
 * Vicci Ho	 User:Corey Boling
@@ -20,7 +22,7 @@
 * Kate Sukpisan	 User:Yiyang Liang
 * Jeff Ong	 User:Joy Li
 
-## rotate 0
+## 2
 * Alon Chitayat	 User:Claire Kearney-Volpe
 * Dana Reginiano	 User:Corey Boling
 * Vicci Ho	 User:Justin Restauri
@@ -30,7 +32,7 @@
 * Kate Sukpisan	 User:Joy Li
 * Jeff Ong	 User:Billy Dang
 
-## rotate 1
+## 3
 * Alon Chitayat	 User:Corey Boling
 * Dana Reginiano	 User:Justin Restauri
 * Vicci Ho	 User:Leslie Lin
@@ -40,7 +42,7 @@
 * Kate Sukpisan	 User:Billy Dang
 * Jeff Ong	 User:Claire Kearney-Volpe
 
-## rotate 2
+## 4
 * Alon Chitayat	 User:Justin Restauri
 * Dana Reginiano	 User:Leslie Lin
 * Vicci Ho	 User:Monique Saunders
@@ -51,6 +53,8 @@
 * Jeff Ong	 User:Corey Boling
 
 # Round 2
+
+## 1
 * Billy Dang	 User:Alon Chitayat
 * Claire Kearney-Volpe	 User:Dana Reginiano
 * Corey Boling	 User:Vicci Ho
@@ -60,7 +64,7 @@
 * Yiyang Liang	 User:Kate Sukpisan
 * Joy Li	 User:Jeff Ong
 
-## rotate 0
+## 2
 * Billy Dang	 User:Dana Reginiano
 * Claire Kearney-Volpe	 User:Vicci Ho
 * Corey Boling	 User:Clio Davis
@@ -70,7 +74,7 @@
 * Yiyang Liang	 User:Jeff Ong
 * Joy Li	 User:Alon Chitayat
 
-## rotate 1
+## 3
 * Billy Dang	 User:Vicci Ho
 * Claire Kearney-Volpe	 User:Clio Davis
 * Corey Boling	 User:Kyle Greenberg
@@ -80,7 +84,7 @@
 * Yiyang Liang	 User:Alon Chitayat
 * Joy Li	 User:Dana Reginiano
 
-## rotate 2
+## 4
 * Billy Dang	 User:Clio Davis
 * Claire Kearney-Volpe	 User:Kyle Greenberg
 * Corey Boling	 User:Alejandro Puentes
@@ -93,7 +97,7 @@
 
 #Round 3
 
-## rotate 3
+## 1
 * Alon Chitayat	 User:Leslie Lin
 * Dana Reginiano	 User:Monique Saunders
 * Vicci Ho	 User:Yiyang Liang
@@ -103,7 +107,7 @@
 * Kate Sukpisan	 User:Corey Boling
 * Jeff Ong	 User:Justin Restauri
 
-## rotate 4
+## 2
 * Alon Chitayat	 User:Monique Saunders
 * Dana Reginiano	 User:Yiyang Liang
 * Vicci Ho	 User:Joy Li
@@ -113,7 +117,7 @@
 * Kate Sukpisan	 User:Justin Restauri
 * Jeff Ong	 User:Leslie Lin
 
-## rotate 5
+## 3
 * Alon Chitayat	 User:Yiyang Liang
 * Dana Reginiano	 User:Joy Li
 * Vicci Ho	 User:Billy Dang
@@ -123,7 +127,7 @@
 * Kate Sukpisan	 User:Leslie Lin
 * Jeff Ong	 User:Monique Saunders
 
-## rotate 6
+## 4
 * Alon Chitayat	 User:Joy Li
 * Dana Reginiano	 User:Billy Dang
 * Vicci Ho	 User:Claire Kearney-Volpe
@@ -135,7 +139,7 @@
 
 # Round 4
 
-## rotate 4
+## 1
 * Billy Dang	 User:Alejandro Puentes
 * Claire Kearney-Volpe	 User:Kate Sukpisan
 * Corey Boling	 User:Jeff Ong
@@ -145,7 +149,7 @@
 * Yiyang Liang	 User:Clio Davis
 * Joy Li	 User:Kyle Greenberg
 
-## rotate 5
+## 2
 * Billy Dang	 User:Kate Sukpisan
 * Claire Kearney-Volpe	 User:Jeff Ong
 * Corey Boling	 User:Alon Chitayat
@@ -155,7 +159,7 @@
 * Yiyang Liang	 User:Kyle Greenberg
 * Joy Li	 User:Alejandro Puentes
 
-## rotate 6
+## 3
 * Billy Dang	 User:Jeff Ong
 * Claire Kearney-Volpe	 User:Alon Chitayat
 * Corey Boling	 User:Dana Reginiano
@@ -165,7 +169,7 @@
 * Yiyang Liang	 User:Alejandro Puentes
 * Joy Li	 User:Kate Sukpisan
 
-## rotate 3
+## 4
 * Billy Dang	 User:Kyle Greenberg
 * Claire Kearney-Volpe	 User:Alejandro Puentes
 * Corey Boling	 User:Kate Sukpisan
