@@ -30,174 +30,137 @@ String[] group2 = {"Billy Dang",
 # Round 1
 
 ## 1
-* Alon Chitayat	 User:Billy Dang
+* Alon and Jeff	 User:Billy Dang
 * Dana Reginiano	 User:Claire Kearney-Volpe
-* Vicci Ho	 User:Corey Boling
-* Clio Davis	 User:Justin Restauri
-* Kyle Greenberg	 User:Leslie Lin
-* Alejandro Puentes	 User:Monique Saunders
-* Kate Sukpisan	 User:Yiyang Liang
-* Jeff Ong	 User:Joy Li
-
-## 2
-* Alon Chitayat	 User:Claire Kearney-Volpe
-* Dana Reginiano	 User:Corey Boling
 * Vicci Ho	 User:Justin Restauri
 * Clio Davis	 User:Leslie Lin
 * Kyle Greenberg	 User:Monique Saunders
 * Alejandro Puentes	 User:Yiyang Liang
 * Kate Sukpisan	 User:Joy Li
-* Jeff Ong	 User:Billy Dang
 
-## 3
-* Alon Chitayat	 User:Corey Boling
+## 2
+* Alon and Jeff	 User:Claire Kearney-Volpe
 * Dana Reginiano	 User:Justin Restauri
 * Vicci Ho	 User:Leslie Lin
 * Clio Davis	 User:Monique Saunders
 * Kyle Greenberg	 User:Yiyang Liang
 * Alejandro Puentes	 User:Joy Li
 * Kate Sukpisan	 User:Billy Dang
-* Jeff Ong	 User:Claire Kearney-Volpe
 
-## 4
-* Alon Chitayat	 User:Justin Restauri
+## 3
+* Alon and Jeff	 User:Justin Restauri
 * Dana Reginiano	 User:Leslie Lin
 * Vicci Ho	 User:Monique Saunders
 * Clio Davis	 User:Yiyang Liang
 * Kyle Greenberg	 User:Joy Li
 * Alejandro Puentes	 User:Billy Dang
 * Kate Sukpisan	 User:Claire Kearney-Volpe
-* Jeff Ong	 User:Corey Boling
+
+
+## 7
+* Alon and Jeff	 User:Joy Li
+* Dana Reginiano	 User:Billy Dang
+* Vicci Ho	 User:Claire Kearney-Volpe
+* Clio Davis	 User:Justin Restauri
+* Kyle Greenberg	 User:Leslie Lin
+* Alejandro Puentes	 User:Monique Saunders
+* Kate Sukpisan	 User:Yiyang Liang
 
 # Round 2
 
 ## 1
-* Billy Dang	 User:Alon Chitayat
-* Claire Kearney-Volpe	 User:Dana Reginiano
-* Corey Boling	 User:Vicci Ho
-* Justin Restauri	 User:Clio Davis
-* Leslie Lin	 User:Kyle Greenberg
-* Monique Saunders	 User:Alejandro Puentes
-* Yiyang Liang	 User:Kate Sukpisan
-* Joy Li	 User:Jeff Ong
+* Billy Dang   	 User:Alon and Jeff
+* Claire Kearney-Volpe   	 User:Dana Reginiano
+* Justin Restauri   	 User:Vicci Ho
+* Leslie Lin   	 User:Clio Davis
+* Monique Saunders   	 User:Kyle Greenberg
+* Yiyang Liang   	 User:Alejandro Puentes
+* Joy Li   	 User:Kate Sukpisan
 
 ## 2
-* Billy Dang	 User:Dana Reginiano
-* Claire Kearney-Volpe	 User:Vicci Ho
-* Corey Boling	 User:Clio Davis
-* Justin Restauri	 User:Kyle Greenberg
-* Leslie Lin	 User:Alejandro Puentes
-* Monique Saunders	 User:Kate Sukpisan
-* Yiyang Liang	 User:Jeff Ong
-* Joy Li	 User:Alon Chitayat
+* Billy Dang   	 User:Dana Reginiano
+* Claire Kearney-Volpe   	 User:Vicci Ho
+* Justin Restauri   	 User:Clio Davis
+* Leslie Lin   	 User:Kyle Greenberg
+* Monique Saunders   	 User:Alejandro Puentes
+* Yiyang Liang   	 User:Kate Sukpisan
+* Joy Li   	 User:Alon and Jeff
 
 ## 3
-* Billy Dang	 User:Vicci Ho
-* Claire Kearney-Volpe	 User:Clio Davis
-* Corey Boling	 User:Kyle Greenberg
-* Justin Restauri	 User:Alejandro Puentes
-* Leslie Lin	 User:Kate Sukpisan
-* Monique Saunders	 User:Jeff Ong
-* Yiyang Liang	 User:Alon Chitayat
-* Joy Li	 User:Dana Reginiano
+* Billy Dang   	 User:Vicci Ho
+* Claire Kearney-Volpe   	 User:Clio Davis
+* Justin Restauri   	 User:Kyle Greenberg
+* Leslie Lin   	 User:Alejandro Puentes
+* Monique Saunders   	 User:Kate Sukpisan
+* Yiyang Liang   	 User:Alon and Jeff
+* Joy Li   	 User:Dana Reginiano
+
+# Round 3
 
 ## 4
-* Billy Dang	 User:Clio Davis
-* Claire Kearney-Volpe	 User:Kyle Greenberg
-* Corey Boling	 User:Alejandro Puentes
-* Justin Restauri	 User:Kate Sukpisan
-* Leslie Lin	 User:Jeff Ong
-* Monique Saunders	 User:Alon Chitayat
-* Yiyang Liang	 User:Dana Reginiano
-* Joy Li	 User:Vicci Ho
-
-
-#Round 3
-
-## 1
-* Alon Chitayat	 User:Leslie Lin
+* Alon and Jeff	 User:Leslie Lin
 * Dana Reginiano	 User:Monique Saunders
 * Vicci Ho	 User:Yiyang Liang
 * Clio Davis	 User:Joy Li
 * Kyle Greenberg	 User:Billy Dang
 * Alejandro Puentes	 User:Claire Kearney-Volpe
-* Kate Sukpisan	 User:Corey Boling
-* Jeff Ong	 User:Justin Restauri
+* Kate Sukpisan	 User:Justin Restauri
 
-## 2
-* Alon Chitayat	 User:Monique Saunders
+## 5
+* Alon and Jeff	 User:Monique Saunders
 * Dana Reginiano	 User:Yiyang Liang
 * Vicci Ho	 User:Joy Li
 * Clio Davis	 User:Billy Dang
 * Kyle Greenberg	 User:Claire Kearney-Volpe
-* Alejandro Puentes	 User:Corey Boling
-* Kate Sukpisan	 User:Justin Restauri
-* Jeff Ong	 User:Leslie Lin
+* Alejandro Puentes	 User:Justin Restauri
+* Kate Sukpisan	 User:Leslie Lin
 
-## 3
-* Alon Chitayat	 User:Yiyang Liang
+## 6
+* Alon and Jeff	 User:Yiyang Liang
 * Dana Reginiano	 User:Joy Li
 * Vicci Ho	 User:Billy Dang
 * Clio Davis	 User:Claire Kearney-Volpe
-* Kyle Greenberg	 User:Corey Boling
-* Alejandro Puentes	 User:Justin Restauri
-* Kate Sukpisan	 User:Leslie Lin
-* Jeff Ong	 User:Monique Saunders
-
-## 4
-* Alon Chitayat	 User:Joy Li
-* Dana Reginiano	 User:Billy Dang
-* Vicci Ho	 User:Claire Kearney-Volpe
-* Clio Davis	 User:Corey Boling
 * Kyle Greenberg	 User:Justin Restauri
 * Alejandro Puentes	 User:Leslie Lin
 * Kate Sukpisan	 User:Monique Saunders
-* Jeff Ong	 User:Yiyang Liang
 
-# Round 4
-
-## 1
-* Billy Dang	 User:Kyle Greenberg
-* Claire Kearney-Volpe	 User:Alejandro Puentes
-* Corey Boling	 User:Kate Sukpisan
-* Justin Restauri	 User:Jeff Ong
-* Leslie Lin	 User:Alon Chitayat
-* Monique Saunders	 User:Dana Reginiano
-* Yiyang Liang	 User:Vicci Ho
-* Joy Li	 User:Clio Davis
-
-
-## 2
-* Billy Dang	 User:Alejandro Puentes
-* Claire Kearney-Volpe	 User:Kate Sukpisan
-* Corey Boling	 User:Jeff Ong
-* Justin Restauri	 User:Alon Chitayat
-* Leslie Lin	 User:Dana Reginiano
-* Monique Saunders	 User:Vicci Ho
-* Yiyang Liang	 User:Clio Davis
-* Joy Li	 User:Kyle Greenberg
-
-## 3
-* Billy Dang	 User:Kate Sukpisan
-* Claire Kearney-Volpe	 User:Jeff Ong
-* Corey Boling	 User:Alon Chitayat
-* Justin Restauri	 User:Dana Reginiano
-* Leslie Lin	 User:Vicci Ho
-* Monique Saunders	 User:Clio Davis
-* Yiyang Liang	 User:Kyle Greenberg
-* Joy Li	 User:Alejandro Puentes
+#Round 4
 
 ## 4
-* Billy Dang	 User:Jeff Ong
-* Claire Kearney-Volpe	 User:Alon Chitayat
-* Corey Boling	 User:Dana Reginiano
-* Justin Restauri	 User:Vicci Ho
-* Leslie Lin	 User:Clio Davis
-* Monique Saunders	 User:Kyle Greenberg
-* Yiyang Liang	 User:Alejandro Puentes
-* Joy Li	 User:Kate Sukpisan
+* Billy Dang   	 User:Clio Davis
+* Claire Kearney-Volpe   	 User:Kyle Greenberg
+* Justin Restauri   	 User:Alejandro Puentes
+* Leslie Lin   	 User:Kate Sukpisan
+* Monique Saunders   	 User:Alon and Jeff
+* Yiyang Liang   	 User:Dana Reginiano
+* Joy Li   	 User:Vicci Ho
 
+## 5
+* Billy Dang   	 User:Kyle Greenberg
+* Claire Kearney-Volpe   	 User:Alejandro Puentes
+* Justin Restauri   	 User:Kate Sukpisan
+* Leslie Lin   	 User:Alon and Jeff
+* Monique Saunders   	 User:Dana Reginiano
+* Yiyang Liang   	 User:Vicci Ho
+* Joy Li   	 User:Clio Davis
 
+## 6
+* Billy Dang   	 User:Alejandro Puentes
+* Claire Kearney-Volpe   	 User:Kate Sukpisan
+* Justin Restauri   	 User:Alon and Jeff
+* Leslie Lin   	 User:Dana Reginiano
+* Monique Saunders   	 User:Vicci Ho
+* Yiyang Liang   	 User:Clio Davis
+* Joy Li   	 User:Kyle Greenberg
+
+## 7
+* Billy Dang   	 User:Kate Sukpisan
+* Claire Kearney-Volpe   	 User:Alon and Jeff
+* Justin Restauri   	 User:Dana Reginiano
+* Leslie Lin   	 User:Vicci Ho
+* Monique Saunders   	 User:Clio Davis
+* Yiyang Liang   	 User:Kyle Greenberg
+* Joy Li   	 User:Alejandro Puentes
 
 
 ---------------------------
