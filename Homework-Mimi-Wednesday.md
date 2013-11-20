@@ -20,7 +20,7 @@
 * Next steps? Will you continue to develop this idea? In what ways?
 
 Link to your presentation and code. Your final project will not be considered complete without it!
-* Aankit: 
+* Aankit: [blog] (http://www.aantiks.com/2013/11/chess-revisualized-final/) | [dropbox] (https://www.dropbox.com/sh/zz324aiv7v7048j/9zFZ18Xoks)
 * Allison: 
 * Rena: 
 * Devin: 
