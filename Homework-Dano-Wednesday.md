@@ -12,7 +12,7 @@
 ## Final Projects
 * Please link your name below to your final project proposal.  Please post a link to your final project documentation. Don't forget title, one sentence "What is it"?, longer description, who is the audience?, something visual for us to look at in class: drawings, images, video, etc, References: links to related projects, code samples, if you are collaborating, your process.
 
-1. Michelle Lin -- 
+1. Michelle Lin -- [Stellar: An Interactive Dance Performance] (http://www.whatthebagel.com/category/icm/)
 1. David Tracy -- [Geographic Family Tree](http://www.davidptracy.com/?p=228)
 1. Alejandra Medina 
 1. Roy Park  --
