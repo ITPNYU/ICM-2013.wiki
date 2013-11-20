@@ -9,7 +9,7 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 
 ## Final
-Alina Balean [blog post](http://alinabalean.com/how-im-wasting-time-online-a-visualization/)<br>
+Alina Balean, How I’m wasting time online. A visualization [blog post](http://alinabalean.com/how-im-wasting-time-online-a-visualization/) [drop box] (https://www.dropbox.com/sh/7w2brs3pbk18att/NK-e3eh2jV)<br>
 
 ## Pairs for final project workshop Nov 13th
 ### 3:15- 3:30 and 3:30 - 3:45
