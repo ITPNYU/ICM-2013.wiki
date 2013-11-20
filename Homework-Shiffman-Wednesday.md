@@ -26,7 +26,7 @@
 * Fletcher -- 
 * TK --
 * Diana --
-* Uttam --
+* Uttam -- [Sound of Favicons] (https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
 * Julia --
 * Ziv --
 * Jiwon --
