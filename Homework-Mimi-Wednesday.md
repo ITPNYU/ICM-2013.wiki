@@ -28,7 +28,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Jake: 
 * Jerllin: 
 * Joelle: 
-* Neva: [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-10/neva)
+* Neva: [blog] (http://nevaneva.net/category/itp/icm/)[dropbox] (https://www.dropbox.com/home/ICM-2013/FINAL/neva)
 * Sisa: 
 * Zander: 
 * Zoe: 
