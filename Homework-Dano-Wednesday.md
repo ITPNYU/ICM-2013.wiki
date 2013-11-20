@@ -24,7 +24,7 @@
 1. Yu Ji --
 1. Tessa Ndiaye --
 1. Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=392)
-1. Amelia Winger-Bearskin --[LEAP/Voice](http://www.inventioninbrooklyn.com/icm-final-touching-the-voice/)
+1. Amelia Winger-Bearskin --[voice touch](http://www.inventioninbrooklyn.com/icm-final-touching-the-voice/)
 1. John Choi -- 
  
 
