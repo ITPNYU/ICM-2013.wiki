@@ -19,7 +19,7 @@
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
 * Kelly --
-* Michelle -- 
+* Michelle -- [Instacollage] (http://www.michellechandra.com/processing/processing-final-instacollage/)
 * Ben --
 * Clara -- 
 * Adrian --
