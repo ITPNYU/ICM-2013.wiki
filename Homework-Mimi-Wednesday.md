@@ -30,7 +30,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Joelle: 
 * Neva: [blog] (http://nevaneva.net/category/itp/icm/)[dropbox] (https://www.dropbox.com/home/ICM-2013/FINAL/neva)
 * Sisa: [Dropbox - two sketches make up the final] (https://www.dropbox.com/sh/8d2o14ehy1pyqg0/Oup1qVTZLI)
-* Zander: [blog] (http://www.zanderwhitehurst.com/ITP/?p=476) (https://www.dropbox.com/home/ICM-2013/Week-11/Zander)
+* Zander: [blog] (http://www.zanderwhitehurst.com/ITP/?p=476) \ [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-11/Zander)
 * Zoe: [blog] (http://zklogan.net/blog/icm-2/the-marilynizer/) | [dropbox] (https://www.dropbox.com/home/ICM-2013/FINAL/zoe)
 
 # WEEK 10
