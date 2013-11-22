@@ -109,6 +109,8 @@
 
 * Neil + Regina [Arduino Gun] (https://www.dropbox.com/s/hd540q4sabj2qx4/Neil_Regina-Bullet_Arduino.zip)
 
+* Chrisanthy Surya [Van Gogh meets Monet meets Couture](http://www.alilsegue.com/?p=347)
+
 ---------------------------
 ## Week 6 "arrays"
 
