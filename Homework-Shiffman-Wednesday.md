@@ -71,7 +71,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * **Michelle** -- [Text Analysis and Literary Style] (http://www.michellechandra.com/processing/text-analysis-and-data-visualizing-in-processing/) 
 * **Ben** --
 * **Clara** -- 
-* **Adrian** --http://www.sasitp.com/?p=195
+* **Adrian** --[What makes the Best Movie?](http://www.sasitp.com/?p=195)
 * **Fletcher** -- 
 * **TK** --
 * Diana --
@@ -101,7 +101,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Diana --
 * Ben --
 * Clara -- 
-* Adrian --http://www.sasitp.com/?p=192
+* Adrian --[The Other Half](http://www.sasitp.com/?p=192)
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK --
 
