@@ -22,7 +22,7 @@
 * Michelle -- [Instacollage] (http://www.michellechandra.com/processing/processing-final-instacollage/)
 * Ben --
 * Clara -- 
-* Adrian --
+* Adrian -- http://www.sasitp.com/?p=235 and https://vimeo.com/80072013
 * Fletcher -- 
 * TK --
 * Diana --
