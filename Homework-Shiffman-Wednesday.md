@@ -29,7 +29,7 @@
 * Uttam -- [Sound of Favicons] (https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
 * Julia --
 * Ziv --
-* Jiwon --
+* Jiwon -- [2 seconds] (http://www.jiwonyoonworks.com/?p=297)
 * Inpyo --
 
 ## Final Project Proposals
