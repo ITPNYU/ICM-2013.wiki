@@ -15,8 +15,7 @@
 1. Michelle Lin -- [Stellar: An Interactive Dance Performance] (http://www.whatthebagel.com/category/icm/)
 1. David Tracy -- [Geographic Family Tree](http://www.davidptracy.com/?p=228)
 1. Alejandra Medina 
-1. Roy Park  --
-1. Seiya Kobayashi -- 
+1. Roy Park  --  [Sound Visualizer](http://www.roynyc.com/?cat=2)
 1. Kristina Budelis--[15 Minutes of Fame: A Modern Self Portrait Machine] (http://www.kristinabudelis.com/15-minutes-of-fame-a-modern-self-portrait-machine)
 1. Sharon De La Cruz- ["The Wu Is Back"] (http://itp.unoseistres.com/?p=413)
 1. Maximo Sica --
