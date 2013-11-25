@@ -52,7 +52,7 @@
    * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2013/wiki/Final-project-samples).
 * Adarsh -- 
 * Jason --
-* Kate --
+* [Kate](http://make.kategodwin.com/post/66718597645/soundbooks-for-my-final-project-in-introduction)
 * Aaron --
 * Pam -- http://pamelaliou.com/blog/?p=151
 * Sharang --
