@@ -34,7 +34,7 @@
 * Kate --
 * Eamon --
 * Karen --
-* Karam --
+* Karam -- (Digital-Analogl representation of Us)[http://www.byunnnn.com/?p=601]
 * Sharang --
 * Federico --
 
