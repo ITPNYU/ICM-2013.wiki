@@ -15,7 +15,7 @@
 * Clio Davis -- 
 * Kyle Greenberg -- [The Wu Is Back](http://www.kgitp.com/?p=334)
 * Alejandro Puentes -- 
-* Kate Sukpisan -- [Tree Ring Time Line](http://www.katevisuth.net/icm-final-project)
+* Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/icm-final-project)
 * Jeff Ong -- 
 * Billy Dang -- 
 * Claire Kearney-Volpe --
@@ -36,7 +36,7 @@
 * Clio Davis -- [Wind Waker Baton Game] (http://www.cysdavis.com/?p=84)
 * Kyle Greenberg -- 
 * Alejandro Puentes -- 
-* Kate Sukpisan -- [Tree Ring Time Line](http://www.katevisuth.net/idea-for-icm-final-project)
+* Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/idea-for-icm-final-project)
 * Jeff Ong -- 
 * Billy Dang -- [LipsOnSkin] (http://ifiwerericher.com/2013/11/12/icm_final-project-proposal/)
 * Claire Kearney-Volpe --
