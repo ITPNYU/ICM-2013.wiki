@@ -45,7 +45,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Aankit: 
 * Allison: 
 * Rena: 
-* Devin: 
+* Devin: [Slideshow PDF] (http://www.speakofthedevin.com/wp-content/uploads/2013/11/ICMfinalpresent.pdf)
 * Hellyn: 
 * Jake: 
 * Jerllin: 
