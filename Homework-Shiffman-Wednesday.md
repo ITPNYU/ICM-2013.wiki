@@ -77,7 +77,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Diana --
 * Uttam -- 
 * Julia --
-* Ziv --
+* Ziv -- http://ziv.bz/data/
 * Jiwon --
 * Inpyo -- [NBA Stats] (http://ip-chang.com/blog/2013/10/icm_week8_data/)
 
