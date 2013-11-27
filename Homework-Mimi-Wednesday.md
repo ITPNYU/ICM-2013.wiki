@@ -23,7 +23,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Aankit: [blog] (http://www.aantiks.com/2013/11/chess-revisualized-final/) | [dropbox] (https://www.dropbox.com/sh/zz324aiv7v7048j/9zFZ18Xoks)
 * Allison: 
 * Rena: 
-* Devin: ["Brooklyn Adventure" (Dropbox Folder)] (https://www.dropbox.com/sh/rrmay0d62ehylly/vSiMlLE6OH)
+* Devin: ["Brooklyn Adventure" (Dropbox Folder)] (https://www.dropbox.com/sh/rrmay0d62ehylly/vSiMlLE6OH) [Slideshow PDF] (http://www.speakofthedevin.com/wp-content/uploads/2013/11/ICMfinalpresent.pdf)
 * Hellyn: [dropbox](https://www.dropbox.com/sh/dl69tk8mvob9p7v/h-A6zY0LF3)
 * Jake: [dropbox code/patch](https://www.dropbox.com/home/ICM-2013/FINAL/Jake)
 * Jerllin: [blog and dropbox url at bottom] (http://www.jerllin.com/?p=28)
@@ -45,7 +45,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Aankit: 
 * Allison: 
 * Rena: 
-* Devin: [Slideshow PDF] (http://www.speakofthedevin.com/wp-content/uploads/2013/11/ICMfinalpresent.pdf)
+* Devin: 
 * Hellyn: 
 * Jake: 
 * Jerllin: 
