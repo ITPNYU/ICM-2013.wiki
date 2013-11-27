@@ -45,7 +45,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Aankit: 
 * Allison: 
 * Rena: 
-* Devin: 
+* Devin: ["Rock Paper Scissors" (Dropbox)] (https://www.dropbox.com/sh/3zhjtos2do810dx/Jm0N572-Jc)
 * Hellyn: 
 * Jake: 
 * Jerllin: 
