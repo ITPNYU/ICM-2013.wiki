@@ -21,7 +21,7 @@
 
 Link to your presentation and code. Your final project will not be considered complete without it!
 * Aankit: [blog] (http://www.aantiks.com/2013/11/chess-revisualized-final/) | [dropbox] (https://www.dropbox.com/sh/zz324aiv7v7048j/9zFZ18Xoks)
-* Allison: [dropbox](https://www.dropbox.com/sh/c79v7z2zn8ykxif/N6i3YEkjVH) 
+* Allison: [blog] (http://www.allisonye.com/icm/?p=58) | [dropbox](https://www.dropbox.com/sh/c79v7z2zn8ykxif/N6i3YEkjVH) 
 * Rena: 
 * Devin: ["Brooklyn Adventure" (Dropbox Folder)] (https://www.dropbox.com/sh/rrmay0d62ehylly/vSiMlLE6OH) [Slideshow PDF] (http://www.speakofthedevin.com/wp-content/uploads/2013/11/ICMfinalpresent.pdf)
 * Hellyn: [dropbox](https://www.dropbox.com/sh/dl69tk8mvob9p7v/h-A6zY0LF3)
