@@ -85,7 +85,7 @@ Contribute a question!
 
 ### Post a link to your presentation!
 * Aankit: [blog post] (http://www.aantiks.com/2013/11/chess-revisualized/)
-* Allison: [blog] (http://www.allisonye.com/icm/?p=50)
+* Allison: [View Blog] (http://www.allisonye.com/icm/?p=50)
 * Rena: 
 * Devin: 
 * Hellyn: 
@@ -141,7 +141,7 @@ Contribute a question!
 
 ### Add Your Homework
 * Aankit: Pixels [DropBox] (https://www.dropbox.com/sh/d12475sz7ua77ai/hYvAP_RL-P)
-* Allison: Data
+* Allison: Data [Dropbox1] (https://www.dropbox.com/sh/9dpbwukirt930xm/DLggpgxNa1) | [Dropbox2] (https://www.dropbox.com/sh/i37uiqmz9fwqjyc/InPrZPkP1Y)
 * Rena: Pixels 
 * Devin: Data [Dropbox] (https://www.dropbox.com/sh/d37sie57c0hh7f6/Nxc1lt9SxE)
 * Hellyn: Pixels 
