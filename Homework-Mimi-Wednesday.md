@@ -85,7 +85,7 @@ Contribute a question!
 
 ### Post a link to your presentation!
 * Aankit: [blog post] (http://www.aantiks.com/2013/11/chess-revisualized/)
-* Allison: 
+* Allison: [blog] (http://www.allisonye.com/icm/?p=50)
 * Rena: 
 * Devin: 
 * Hellyn: 
