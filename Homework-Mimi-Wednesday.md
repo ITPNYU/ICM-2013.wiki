@@ -27,7 +27,7 @@ Link to your presentation and code. Your final project will not be considered co
 * Hellyn: [dropbox](https://www.dropbox.com/sh/dl69tk8mvob9p7v/h-A6zY0LF3)
 * Jake: [dropbox code/patch](https://www.dropbox.com/home/ICM-2013/FINAL/Jake)
 * Jerllin: [blog and dropbox url at bottom] (http://www.jerllin.com/?p=28)
-* Joelle: [presentation in blog form](http://flowersandatin.com/icm/body-video-final.html) |
+* Joelle: [presentation in blog form](http://flowersandatin.com/icm/body-video-final.html) | [code in dropbox](https://www.dropbox.com/home/ICM-2013/FINAL/Joelle)
 * Neva: [blog] (http://nevaneva.net/category/itp/icm/)[dropbox] (https://www.dropbox.com/home/ICM-2013/FINAL/neva)
 * Sisa: [Dropbox - two sketches make up the final] (https://www.dropbox.com/sh/8d2o14ehy1pyqg0/Oup1qVTZLI)
 * Zander: [blog] (http://www.zanderwhitehurst.com/ITP/?p=476) \ [dropbox] (https://www.dropbox.com/home/ICM-2013/Week-11/Zander)
