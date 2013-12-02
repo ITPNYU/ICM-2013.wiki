@@ -44,7 +44,7 @@ Link to your presentation and code. Your final project will not be considered co
 ### Post a link to your presentation!
 * Aankit: 
 * Allison: [Dropbox] (https://www.dropbox.com/sh/9tn06nntrnjjx2e/UQn_1i7EtQ)
-* Rena: 
+* Rena: [blog post] (http://aspaceforsound.com/blog/icm-final-project-process/)
 * Devin: ["Rock Paper Scissors" (Dropbox)] (https://www.dropbox.com/sh/3zhjtos2do810dx/Jm0N572-Jc) [, "Brooklyn Adventure" (Dropbox)] (https://www.dropbox.com/sh/w2oyc96pj387p8p/X1zMZudysP)
 * Hellyn: 
 * Jake: 
@@ -86,7 +86,7 @@ Contribute a question!
 ### Post a link to your presentation!
 * Aankit: [blog post] (http://www.aantiks.com/2013/11/chess-revisualized/)
 * Allison: [View Blog] (http://www.allisonye.com/icm/?p=50)
-* Rena: [blog post] (http://aspaceforsound.com/blog/icm-final-project-process/)
+* Rena: 
 * Devin: 
 * Hellyn: 
 * Jake: 
