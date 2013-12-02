@@ -9,14 +9,13 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
 ---------------------------
 ## Final Projects
-* Alon Chitayat --
+* Alon Chitayat & Jeff Ong --[Thank You For Riding] (http://itp.animishmish.com/itp/category/subway-2/)
 * Dana Reginiano- 
 * Vicci Ho -- 
 * Clio Davis -- 
 * Kyle Greenberg -- [The Wu Is Back](http://www.kgitp.com/?p=334)
 * Alejandro Puentes -- 
 * Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/icm-final-project)
-* Jeff Ong -- 
 * Billy Dang -- 
 * Claire Kearney-Volpe --
 * Corey Boling -- 
