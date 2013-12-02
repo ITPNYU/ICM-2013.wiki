@@ -22,7 +22,7 @@
 Link to your presentation and code. Your final project will not be considered complete without it!
 * Aankit: [blog] (http://www.aantiks.com/2013/11/chess-revisualized-final/) | [dropbox] (https://www.dropbox.com/sh/zz324aiv7v7048j/9zFZ18Xoks)
 * Allison: [View Blog] (http://www.allisonye.com/icm/?p=58) | [Dropbox](https://www.dropbox.com/sh/c79v7z2zn8ykxif/N6i3YEkjVH) 
-* Rena: 
+* Rena: [blog](http://aspaceforsound.com/blog/spatial-expression-icm-final-project/) | [code] (https://www.dropbox.com/sh/450lbf8b2c7e58b/v1ns27X73h)
 * Devin: ["Brooklyn Adventure" (Dropbox Folder)] (https://www.dropbox.com/sh/rrmay0d62ehylly/vSiMlLE6OH) [Slideshow PDF] (http://www.speakofthedevin.com/wp-content/uploads/2013/11/ICMfinalpresent.pdf)
 * Hellyn: [dropbox](https://www.dropbox.com/sh/dl69tk8mvob9p7v/h-A6zY0LF3)
 * Jake: [dropbox code/patch](https://www.dropbox.com/home/ICM-2013/FINAL/Jake)
