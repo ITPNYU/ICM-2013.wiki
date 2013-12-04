@@ -27,7 +27,7 @@
 * Adarsh -- 
 * Salem --
 * Pam -- 
-* Laura --
+* Laura -- [Glitchtchtchitch](http://www.jhclaura.com/glitchtchtchitch/)
 * Sam --
 * Aaron --
 * Mike --
