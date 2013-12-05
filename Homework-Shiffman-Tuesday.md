@@ -28,7 +28,7 @@
 * Salem --
 * Pam -- 
 * Laura -- [Glitchtchtchitch](http://www.jhclaura.com/glitchtchtchitch/)
-* Sam --
+* Sam -- [A Simulation of Something](http://lav.io/2013/12/a-simulation-of-something/)
 * Aaron --
 * Mike --
 * Kate --
