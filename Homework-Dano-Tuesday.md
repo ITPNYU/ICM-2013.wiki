@@ -11,7 +11,7 @@
 ## Final Projects
 * Alon Chitayat & Jeff Ong --[Thank You For Riding] (http://itp.animishmish.com/itp/category/subway-2/)
 * Dana Reginiano- 
-* Vicci Ho -- 
+* Vicci Ho -- [#HappySad] (http://www.vicciho.com/icm-final-more-reflections/)
 * Clio Davis -- 
 * Kyle Greenberg -- [The Wu Is Back](http://www.kgitp.com/?p=334)
 * Alejandro Puentes -- 
