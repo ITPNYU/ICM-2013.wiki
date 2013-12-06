@@ -21,7 +21,7 @@
 * Brian --
 * Caitlin --
 * Rucha --
-* Jason --
+* Jason -- [Web Audio Editor](http://www.itp.jasonsigal.cc/web-audio-editor-final-documentation-for-icm-still-in-progress/)
 * Gladys --
 * Xinyi --
 * Adarsh -- 
