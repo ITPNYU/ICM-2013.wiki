@@ -24,7 +24,7 @@
 1. Tessa Ndiaye -- [Teach Me Africa] (http://tessandiaye.wordpress.com/2013/12/05/teach-me-africa-2/)
 1. Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=522)
 1. Amelia Winger-Bearskin --[voice touch](http://www.inventioninbrooklyn.com/icm-final-touching-the-voice/)
-1. John Choi -- 
+1. John Choi --[Skin Color Detection] (http://www.j-namuchoi.com/?cat=4)
  
 
 ## Week 7
