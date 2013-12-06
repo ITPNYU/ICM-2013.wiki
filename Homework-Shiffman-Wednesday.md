@@ -20,7 +20,7 @@
     * Source code (please cite your sources in the code comments)
 * Kelly --
 * Michelle -- [Instacollage] (http://www.michellechandra.com/processing/processing-final-instacollage/)
-* Ben --
+* Ben -- [Wrecking Ball] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Clara -- 
 * Adrian -- http://www.sasitp.com/?p=235 and https://vimeo.com/80072013
 * Fletcher -- 
