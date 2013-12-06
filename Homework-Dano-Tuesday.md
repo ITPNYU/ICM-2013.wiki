@@ -23,7 +23,7 @@
 * Leslie Lin -- 
 * Monique Saunders --
 * Yiyang Liang -- 
-* Joy Li-- 
+* Joy Li-- [Diamond Crush](http://www.joyliatitp.com/?p=221)
 
 ---------------------------
 ## Final Project Proposals
