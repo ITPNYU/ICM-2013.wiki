@@ -17,7 +17,7 @@
 * Alejandro Puentes -- 
 * Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/icm-final-project)
 * Billy Dang -- 
-* Claire Kearney-Volpe --
+* Claire Kearney-Volpe --[ITP 12 Monkeys] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling -- 
 * Justin Restauri -- 
 * Leslie Lin -- 
