@@ -51,7 +51,7 @@ Homework: Go further with your project.  Use Arrays.
 
 **Regular Work**
 * Amelia Winger-Bearskin --[John Choi's object and 2nd sound study] (http://www.inventioninbrooklyn.com/?cat=3)
-* John Choi -- 
+* John Choi --
 * Michelle Lin -- 
 * David Tracy -- [arrayOfCollidingBalls] (http://www.davidptracy.com/?p=165)
 * Alejandra Medina 
