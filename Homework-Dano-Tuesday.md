@@ -22,7 +22,7 @@
 * Justin Restauri -- 
 * Leslie Lin -- 
 * Monique Saunders --
-* Yiyang Liang -- 
+* Yiyang Liang -- [RUBIK] (http://www.yiyang-liang.com/?p=241)
 * Joy Li-- [Diamond Crush](http://www.joyliatitp.com/?p=221)
 
 ---------------------------
