@@ -18,7 +18,7 @@
 1. Roy Park  --  [Sound Visualizer](http://www.roynyc.com/?cat=2)
 1. Kristina Budelis--[15 Minutes of Fame: A Modern Self Portrait Machine] (http://www.kristinabudelis.com/15-minutes-of-fame-a-modern-self-portrait-machine)
 1. Sharon De La Cruz- ["The Wu Is Back"] (http://itp.unoseistres.com/?p=413)
-1. Maximo Sica --   [http://babelbubble.com/?p=252]  (http://babelbubble.com/?p=252)
+1. Maximo Sica --   [Psycho Killer... Qu'est Que C'est?]  (http://babelbubble.com/?p=252)
 1. WoonYung Choi -- [Rat sightings in Manhattan] (http://www.woonyungchoi.com/itpblog/?p=469)
 1. Yu Ji --
 1. Tessa Ndiaye -- [Teach Me Africa] (http://tessandiaye.wordpress.com/2013/12/05/teach-me-africa-2/)
