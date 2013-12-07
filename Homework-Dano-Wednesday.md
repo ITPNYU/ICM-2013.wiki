@@ -20,7 +20,7 @@
 1. Sharon De La Cruz- ["The Wu Is Back"] (http://itp.unoseistres.com/?p=413)
 1. Maximo Sica --   [Psycho Killer... Qu'est Que C'est?]  (http://babelbubble.com/?p=252)
 1. WoonYung Choi -- [Rat sightings in Manhattan] (http://www.woonyungchoi.com/itpblog/?p=469)
-1. Yu Ji -- [virtual dressing mirror] (http://yuji2015.net/itp/icm-final-updates-before-final-not-finalize-yet/z0
+1. Yu Ji -- [virtual dressing mirror] (http://yuji2015.net/itp/icm-final-updates-before-final-not-finalize-yet/)
 1. Tessa Ndiaye -- [Teach Me Africa] (http://tessandiaye.wordpress.com/2013/12/05/teach-me-africa-2/)
 1. Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=522)
 1. Amelia Winger-Bearskin --[voice touch](http://www.inventioninbrooklyn.com/icm-final-touching-the-voice/)
