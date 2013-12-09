@@ -30,7 +30,7 @@
 * Julia --
 * Ziv -- [Emoji Mixer] http://ziv.bz/icmfinal/
 * Jiwon -- [2 seconds] (http://www.jiwonyoonworks.com/?p=297)
-* Inpyo --
+* Inpyo -- [Music Visualizer] (http://ip-chang.com/blog/2013/12/icm_final-music-visualizer/)
 
 ## Final Project Proposals
 * Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
