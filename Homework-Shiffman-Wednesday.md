@@ -56,7 +56,7 @@
 * Julia --
 * Ziv --
 * Jiwon --[1 minute before now] (http://www.jiwonyoonworks.com/?p=247)
-* Inpyo --
+* Inpyo -- [Gestured Music] (http://ip-chang.com/blog/2013/11/final-term-project-proposal/)
 
 ## Week 8 Data Project
 Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
