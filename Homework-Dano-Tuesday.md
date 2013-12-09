@@ -21,7 +21,7 @@
 * Corey Boling -- 
 * Justin Restauri -- 
 * Leslie Lin -- 
-* Monique Saunders --
+* Monique Saunders -- [Final](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- [RUBIK] (http://www.yiyang-liang.com/?p=241)
 * Joy Li-- [Diamond Crush](http://www.joyliatitp.com/?p=221)
 
