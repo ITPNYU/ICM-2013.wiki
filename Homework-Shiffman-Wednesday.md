@@ -78,7 +78,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Uttam -- 
 * Julia --
 * Ziv -- http://ziv.bz/data/
-* Jiwon --
+* Jiwon -- [Weather Display] (http://www.jiwonyoonworks.com/?p=339)
 * Inpyo -- [NBA Stats] (http://ip-chang.com/blog/2013/10/icm_week8_data/)
 
 ## Week 7 Pixels Project
