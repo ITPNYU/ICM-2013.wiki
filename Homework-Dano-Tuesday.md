@@ -14,7 +14,7 @@
 * Vicci Ho -- [#HappySad] (http://www.vicciho.com/icm-final-more-reflections/)
 * Clio Davis -- [Wind Waker Conductor Hero](http://www.cysdavis.com/?p=101)
 * Kyle Greenberg -- [The Wu Is Back](http://www.kgitp.com/?p=334)
-* Alejandro Puentes -- 
+* Alejandro Puentes -- [VJ Visualizer](http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/icm-final-project)
 * Billy Dang -- 
 * Claire Kearney-Volpe --[ITP 12 Monkeys] (http://ckvitp.blogspot.com/p/icm.html)
@@ -34,7 +34,7 @@
 * Vicci Ho -- [NYT Movie review API visualization] (http://www.vicciho.com/my-week-with-the-nyt-api-or-why-the-hell-did-i-think-it-was-a-good-idea/)
 * Clio Davis -- [Wind Waker Baton Game] (http://www.cysdavis.com/?p=84)
 * Kyle Greenberg -- 
-* Alejandro Puentes -- 
+* Alejandro Puentes -- (http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/idea-for-icm-final-project)
 * Jeff Ong -- 
 * Billy Dang -- [LipsOnSkin] (http://ifiwerericher.com/2013/11/12/icm_final-project-proposal/)
