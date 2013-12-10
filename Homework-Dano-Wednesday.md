@@ -25,6 +25,7 @@
 1. Saki Hayashi --[Intelligent Architectural Toy] (http://www.sakihayashi.net/?p=522)
 1. Amelia Winger-Bearskin --[voice touch](http://www.inventioninbrooklyn.com/icm-final-touching-the-voice/)
 1. John Choi --[Skin Color Detection] (http://www.j-namuchoi.com/?cat=4)
+1. Seiya Kobayashi -- [MarioBrosOnMe] (http://s5884.com/itp/2013/10/23/mariobrosonme/)
  
 
 ## Week 7
