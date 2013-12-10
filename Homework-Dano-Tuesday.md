@@ -20,7 +20,7 @@
 * Claire Kearney-Volpe --[ITP 12 Monkeys] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling -- 
 * Justin Restauri -- 
-* Leslie Lin -- 
+* Leslie Lin -- [Happy Tree and Dano] (http://www.leslieslin.com/?p=330)
 * Monique Saunders -- [Final](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- [RUBIK] (http://www.yiyang-liang.com/?p=241)
 * Joy Li-- [Diamond Crush](http://www.joyliatitp.com/?p=221)
