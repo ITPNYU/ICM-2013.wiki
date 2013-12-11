@@ -17,7 +17,7 @@
     * Visual Documentation: images, video, etc.
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
-* John --
+* John -- [NYC trash](http://www.jefarrell.com/itp/?p=206)
 * Brian --
 * Caitlin --
 * Rucha --
