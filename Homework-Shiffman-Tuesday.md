@@ -26,7 +26,7 @@
 * Xinyi --
 * Adarsh -- 
 * Salem --[Lyrical Particles](http://www.rbknrbkn.com/workandprogress/?p=503)
-* Pam -- 
+* Pam -- [Parametric Skirt Generator](http://pamelaliou.com/blog/?p=199)
 * Laura -- [Glitchtchtchitch](http://www.jhclaura.com/glitchtchtchitch/)
 * Sam -- [A Simulation of Something](http://lav.io/2013/12/a-simulation-of-something/)
 * Aaron --
