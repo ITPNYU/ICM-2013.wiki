@@ -64,7 +64,7 @@
 * Karen --
 * [Laura](http://jhclaura.com/Glitchtchtchlitch_proposal/assets/player/KeynoteDHTMLPlayer.html#0)
 * [Sam](http://lav.io/2013/11/project-ideas/)
-* John --
+* [John](http://www.jefarrell.com/itp/?p=179)
 * Xinyi --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=431) --
 * Gladys --
