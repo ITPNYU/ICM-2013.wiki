@@ -73,7 +73,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * **Clara** -- 
 * **Adrian** --[What makes the Best Movie?](http://www.sasitp.com/?p=195)
 * **Fletcher** -- 
-* **TK** --
+* **TK** -- [Using the Twitter API] (http://yourfriendtk.wordpress.com/2013/10/30/icm-week-8-data-project/)
 * Diana --
 * Uttam -- 
 * Julia --
