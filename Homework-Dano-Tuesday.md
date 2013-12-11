@@ -16,7 +16,7 @@
 * Kyle Greenberg -- [The Wu Is Back](http://www.kgitp.com/?p=334)
 * Alejandro Puentes -- [VJ Visualizer](http://itping.wordpress.com/icm/)
 * Kate Sukpisan -- [Tree Ring Timeline](http://www.katevisuth.net/icm-final-project)
-* Billy Dang -- 
+* Billy Dang -- [XXX](http://ifiwerericher.com/2013/12/11/icm_final-project_xxx/)
 * Claire Kearney-Volpe --[ITP 12 Monkeys] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling -- 
 * Justin Restauri -- 
