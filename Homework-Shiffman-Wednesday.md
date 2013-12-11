@@ -24,7 +24,7 @@
 * Clara -- 
 * Adrian -- http://www.sasitp.com/?p=235 and https://vimeo.com/80072013
 * Fletcher -- 
-* TK -- [Vocal Virations] (http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
+* TK -- [Vocal Vibrations] (http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
 * Diana --
 * Uttam -- [Sound of Favicons] (https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
 * Julia --
