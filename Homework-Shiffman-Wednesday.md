@@ -103,7 +103,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Clara -- 
 * Adrian --[The Other Half](http://www.sasitp.com/?p=192)
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
-* TK --
+* TK -- [Exploring a Map](http://yourfriendtk.wordpress.com/2013/10/23/icm-week-7-pixels/)
 
 
 
