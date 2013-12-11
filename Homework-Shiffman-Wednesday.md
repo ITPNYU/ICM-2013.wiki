@@ -50,7 +50,7 @@
 * Clara -- 
 * Adrian -- [Proposal: Processing Dimension ](http://www.sasitp.com/?p=202)
 * Fletcher -- [Hack Democracy](fletcherlearns.com/icm) 
-* TK --
+* TK -- [Vocal Vibrations Proposal] (http://yourfriendtk.wordpress.com/2013/11/06/icm-final-project-proposal/)
 * Diana --
 * Uttam -- [Sound of Favicons](https://docs.google.com/presentation/d/1J3lw66yLbsPgpGMCHYIVliQNTjLUfmp8QSkpkirhEmc)
 * Julia --
