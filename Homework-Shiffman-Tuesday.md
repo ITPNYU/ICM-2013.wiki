@@ -92,7 +92,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 
 Don't forget to link your name to your blog post.
 
-* Presenters: **Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-7), [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), Pam, Eamon**
+* Presenters: **Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-7), [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), [Pam](http://pamelaliou.com/blog/?p=213), Eamon**
 * Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, John, [Federico](http://www.discoverfed.com/?p=417), Mike, Rucha, Salem, Xinyi, Gladys, Karen
 
 
