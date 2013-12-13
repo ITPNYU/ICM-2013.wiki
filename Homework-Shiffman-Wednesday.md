@@ -100,7 +100,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Michelle -- [Collage Magic] (http://www.michellechandra.com/processing/processing-collage/) and [Collage Mirror] (http://www.michellechandra.com/processing/processing-collage-mirror/)
 * Diana --
 * Ben --
-* Clara -- 
+* Clara -- [Mustache Cam](http://www.csantamariav.com/?p=243)
 * Adrian --[The Other Half](http://www.sasitp.com/?p=192)
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK -- [Exploring a Map](http://yourfriendtk.wordpress.com/2013/10/23/icm-week-7-pixels/)
