@@ -32,7 +32,7 @@
 * Aaron --
 * Mike --
 * Kate --
-* Eamon --
+* Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
 * Karen --
 * Karam -- [Digital-Analogl representation of Us](http://www.byunnnn.com/?p=601)
 * Sharang --
