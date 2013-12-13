@@ -81,7 +81,7 @@ Develop a project that uses an external data source.  For this project you shoul
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
 * Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike, Rucha, Salem, Xinyi, Gladys, [Karen](http://itp.karenbeta.com/?p=120)**
-* Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, Adarsh, Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, Eamon,
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, Adarsh, Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
 
 ## Week 7: Pixels
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
@@ -131,7 +131,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * [Jason] (http://www.itp.jasonsigal.cc/pond-3d-processing-maxmsp/)
 * [Kate](http://make.kategodwin.com/post/63448415009/more-code-rewrites-for-me-this-week-i-explored-2d)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=74)
-* Eamon --
+* [Eamon] --(http://www.eamonabraham.com/?p=149)
 * Pam --
 * [Federico1](http://www.discoverfed.com/?p=362)-- [Federico2](http://www.discoverfed.com/?p=354)
 * Michael -- 
@@ -161,7 +161,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Jason](https://github.com/therewasaguy/Ripples) 
 * [Kate](http://make.kategodwin.com/post/62779081805/patterns-made-in-processing-shapes-are-translated)
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=68)
-* Eamon --
+* [Eamon] --(http://www.eamonabraham.com/?p=76)
 * Pam --
 * [Federico](http://www.discoverfed.com/?p=278)
 * Michael -- 
@@ -202,7 +202,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * Adarsh, [Aaron](http://www.ambientisotopy.com/?cat=3)
 * [Kate](http://make.kategodwin.com/tagged/icm), [Jason](http://www.itp.jasonsigal.cc/icm-week-2/)
 * Pamela, [John](http://www.jefarrell.com/itp/?p=54)
-* [Karen](http://itp.karenbeta.com/?p=19), Eamon
+* [Karen](http://itp.karenbeta.com/?p=19), [Eamon](http://www.eamonabraham.com/?p=32)
 * [Michael](http://kinetec.org/inter-face), [Federico](http://www.discoverfed.com/?cat=15)
 * Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
 * Xinyi, Gladys
