@@ -13,7 +13,7 @@
 * Please link your name below to your final project proposal.  Please post a link to your final project documentation. Don't forget title, one sentence "What is it"?, longer description, who is the audience?, something visual for us to look at in class: drawings, images, video, etc, References: links to related projects, code samples, if you are collaborating, your process.
 
 1. Michelle Lin -- [Stellar: An Interactive Dance Performance] (http://www.whatthebagel.com/category/icm/)
-1. David Tracy -- [Geographic Family Tree](http://www.davidptracy.com/?p=228)
+1. David Tracy -- [geoTree Final Documentation](http://www.davidptracy.com/?p=279)
 1. Alejandra Medina -- [Playing with Sound](http://www.dimelsamedina.com/ITPBlog/playing-with-sounds-_-icm/)
 1. Roy Park  --  [Sound Visualizer](http://www.roynyc.com/?cat=2)
 1. Kristina Budelis--[15 Minutes of Fame: A Modern Self Portrait Machine] (http://www.kristinabudelis.com/15-minutes-of-fame-a-modern-self-portrait-machine)
