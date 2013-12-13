@@ -1,4 +1,4 @@
-[Serendipitous Data Visualizations (Puzzle Pieces)](http://www.csantamariav.com/?p=206)### Guidelines
+### Guidelines
 
 * Each week you must complete two items for your homework.
     * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.   It should include something visual and your source code.
