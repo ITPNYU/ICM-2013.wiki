@@ -24,7 +24,7 @@
 * Jason -- [Web Audio Editor](http://www.itp.jasonsigal.cc/web-audio-editor-final-documentation-for-icm-still-in-progress/)
 * Gladys --
 * Xinyi --
-* Adarsh -- 
+* Adarsh -- [Slit](http://adarshk.github.io/Slit-app/)
 * Salem --[Lyrical Particles](http://www.rbknrbkn.com/workandprogress/?p=503)
 * Pam -- [Parametric Skirt Generator](http://pamelaliou.com/blog/?p=199)
 * Laura -- [Glitchtchtchitch](http://www.jhclaura.com/glitchtchtchitch/)
@@ -49,7 +49,7 @@
    * If you are collaborating, please consolidate the list below! 
    * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
    * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2013/wiki/Final-project-samples).
-* Adarsh -- 
+* [Adarsh](http://blog.adarshk.com/posts/icm-week-9)[Link2](http://blog.adarshk.com/posts/icm-week-10-user-testing) 
 * Jason --
 * [Kate](http://make.kategodwin.com/post/66718597645/soundbooks-for-my-final-project-in-introduction)
 * Aaron --
@@ -81,7 +81,7 @@ Develop a project that uses an external data source.  For this project you shoul
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
 * Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike, Rucha, Salem, Xinyi, Gladys, [Karen](http://itp.karenbeta.com/?p=120)**
-* Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, Adarsh, Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-8), Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
 
 ## Week 7: Pixels
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
