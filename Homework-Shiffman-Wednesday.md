@@ -151,7 +151,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Diana -- [rolling spring](http://www.dianacreates.com)
 * Kelly -- 
 * TK -- [Classes](http://yourfriendtk.wordpress.com/2013/10/02/icm-week-4-sketch/)
-* Clara -- http://cjsantamaria.wordpress.com/2013/10/01/peekaboo/ 
+* Clara -- [Peekaboo ](http://cjsantamaria.wordpress.com/2013/10/01/peekaboo/) 
 * Ben --
 * Jiwon -- [snowflake](http://www.jiwonyoonworks.com/?p=157)
 * Julia --
@@ -185,7 +185,7 @@ Assignment: Create a animated application. Start over from scratch and build som
 2. Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week2-exercises/random%20paintings).  
 
 * Michelle -- [Painterly Effects](http://www.michellechandra.com/processing/generative-art/), Ziv --[Random Drawing](http://ziv.bz/?p=1126)
-* Clara --, Jiwon -- [Catch Apple!] (http://www.jiwonyoonworks.com/?p=84/)
+* Clara --[Apple of his eye](http://www.csantamariav.com/?p=56), Jiwon -- [Catch Apple!] (http://www.jiwonyoonworks.com/?p=84/)
 * Benjamin --, Julia -- [Fibonacci Rectangles](http://www.juliasbetablog.com/?cat=2)
 * Inpyo --, [Snow Angel, Homer Simpson](http://ip-chang.com/blog/2013/09/icm_week2_animated-applicatin/)
 * Uttam -- [Random Painting](http://utt.am/blog/2013/09/18/random-painting/)
