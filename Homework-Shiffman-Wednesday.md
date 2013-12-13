@@ -139,7 +139,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Michelle -- [circles](http://www.michellechandra.com/processing/object-oriented-processing/), Julia -- [Weird Cell Things](http://www.juliasbetablog.com/?p=188)
 * Diana -- , Kelly --[ooh, gumballs!] (http://www.dianacreates.com/)
 * Ben --, Ziv -- [Empire State Snow ]http://ziv.bz/snow/
-* Jiwon -- [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- [Bouncing snowflakes and dancing tulips] http://www.csantamariav.com/?p=122 [Bouncing snowflakes and dancing tulips](http://www.csantamariav.com/?p=122)
+* Jiwon -- [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara --  [Bouncing snowflakes and dancing tulips](http://www.csantamariav.com/?p=122)
 * Adrian --, Fletcher -- [Starry Night](http://www.sasitp.com/?p=175)
 * TK -- [Text String Spiral](http://yourfriendtk.wordpress.com/2013/10/09/icm-week-5-sketch/) 
 * Inpyo --, Uttam -- [Hair Strands Simulation](http://utt.am/blog/2013/10/08/hair-strands-simulation/), 
