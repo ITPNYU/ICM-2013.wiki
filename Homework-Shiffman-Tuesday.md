@@ -32,8 +32,7 @@
 * Aaron --
 * Mike --
 * Kate --
-* Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
-* Karen --
+* Eamon -- 
 * Karam -- [Digital-Analogl representation of Us](http://www.byunnnn.com/?p=601)
 * Sharang --
 * Federico --
@@ -68,7 +67,8 @@
 * Xinyi --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=431) --
 * Gladys --
-* Eamon --
+* Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
+* Karen --
 * [Mike](https://sites.google.com/site/thecubeinstruments/home) --
 
 ## Week 8: Data
