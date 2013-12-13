@@ -49,7 +49,7 @@
    * If you are collaborating, please consolidate the list below! 
    * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
    * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2013/wiki/Final-project-samples).
-* [Adarsh](http://blog.adarshk.com/posts/icm-week-9)[Link2](http://blog.adarshk.com/posts/icm-week-10-user-testing) 
+* [Adarsh](http://blog.adarshk.com/posts/icm-week-9) -- [Link2](http://blog.adarshk.com/posts/icm-week-10-user-testing) 
 * Jason --
 * [Kate](http://make.kategodwin.com/post/66718597645/soundbooks-for-my-final-project-in-introduction)
 * Aaron --
