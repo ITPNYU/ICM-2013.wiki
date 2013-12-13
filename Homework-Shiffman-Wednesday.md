@@ -47,7 +47,7 @@
 * Kelly -- [Manipulating a Cell] (http://www.kellyrio.com/itp/cell-simulation-midtermfinal/)
 * Michelle -- [Color Collage Animation] (http://www.michellechandra.com/processing/processing-final-project-color-collage-animation/) 
 * Ben --
-* Clara -- 
+* Clara -- http://www.csantamariav.com/?p=197 
 * Adrian -- [Proposal: Processing Dimension ](http://www.sasitp.com/?p=202)
 * Fletcher -- [Hack Democracy](fletcherlearns.com/icm) 
 * TK -- [Vocal Vibrations Proposal] (http://yourfriendtk.wordpress.com/2013/11/06/icm-final-project-proposal/)
