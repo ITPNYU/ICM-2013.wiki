@@ -121,7 +121,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Michelle -- [image manipulation](http://www.michellechandra.com/physical-computing/processing-image-manipulation/)
 * Julia -- [Bouncing Moon](http://www.juliasbetablog.com/?p=191)
 * Diana --
-* Kelly --
+* Kelly --[super simple set of bubbles](http://www.kellyrio.com/itp/icm-wk-6-oy-vey-arrays/)
 * Ben --
 * Ziv --
 * Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [HSB central park](http://www.jiwonyoonworks.com/?p=218)
