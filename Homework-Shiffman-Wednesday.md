@@ -1,4 +1,4 @@
-### Guidelines
+[Serendipitous Data Visualizations (Puzzle Pieces)](http://www.csantamariav.com/?p=206)### Guidelines
 
 * Each week you must complete two items for your homework.
     * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a Processing.js implementation of your sketch.   It should include something visual and your source code.
@@ -21,7 +21,7 @@
 * Kelly --
 * Michelle -- [Instacollage] (http://www.michellechandra.com/processing/processing-final-instacollage/)
 * Ben -- [Wrecking Ball] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
-* Clara -- 
+* Clara -- [Serendipitous Data Visualization (puzzle pieces)](http://www.csantamariav.com/?p=206)
 * Adrian -- http://www.sasitp.com/?p=235 and https://vimeo.com/80072013
 * Fletcher -- 
 * TK -- [Vocal Vibrations] (http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
