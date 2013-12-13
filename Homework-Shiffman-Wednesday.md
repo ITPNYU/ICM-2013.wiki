@@ -125,7 +125,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Ben --
 * Ziv --
 * Jiwon -- [fly ball generator](http://www.jiwonyoonworks.com/?p=185), [HSB central park](http://www.jiwonyoonworks.com/?p=218)
-* Clara -- 
+* Clara -- [Random Tulips](http://www.csantamariav.com/?p=235)
 * Adrian -- [Arrays Overlaid](http://www.sasitp.com/?p=180)
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK -- [Loading CSV file into an Array](http://yourfriendtk.wordpress.com/2013/10/16/icm-week-6-sketch/)
