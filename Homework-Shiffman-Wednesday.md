@@ -70,7 +70,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * **Kelly** --
 * **Michelle** -- [Text Analysis and Literary Style] (http://www.michellechandra.com/processing/text-analysis-and-data-visualizing-in-processing/) 
 * **Ben** --
-* **Clara** -- 
+* **Clara** -- [Rastro](http://www.csantamariav.com/wp-admin/post.php?post=231&action=edit)
 * **Adrian** --[What makes the Best Movie?](http://www.sasitp.com/?p=195)
 * **Fletcher** -- 
 * **TK** -- [Using the Twitter API] (http://yourfriendtk.wordpress.com/2013/10/30/icm-week-8-data-project/)
