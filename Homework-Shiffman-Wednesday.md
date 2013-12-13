@@ -75,7 +75,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * **Fletcher** -- 
 * **TK** -- [Using the Twitter API] (http://yourfriendtk.wordpress.com/2013/10/30/icm-week-8-data-project/)
 * Diana --
-* Uttam -- 
+* Uttam -- [Fibonacci Sound](http://utt.am/blog/2013/10/30/fibonacci-sound/)
 * Julia --
 * Ziv -- http://ziv.bz/data/
 * Jiwon -- [Weather Display] (http://www.jiwonyoonworks.com/?p=339)
@@ -91,7 +91,7 @@ Develop a project that uses images and pixels.  Document your work in a blog pos
 
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
-* **Uttam** -- [Pointillistic Rain](http://utt.am/blog/2013/10/21/pointillistic-rain/)
+* **Uttam** -- [Pointillistic Rain](http://utt.am/blog/2013/10/21/pointillistic-rain/) [Pointillistic Brush](http://utt.am/blog/2013/10/15/pointillistic-brush/)
 * **Julia** -- [Image manipulation] (http://www.juliasbetablog.com/category/icm)
 * **Ziv** --
 * **Jiwon** -- [Delay Camera] (http://www.jiwonyoonworks.com/?p=230)
@@ -130,7 +130,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK -- [Loading CSV file into an Array](http://yourfriendtk.wordpress.com/2013/10/16/icm-week-6-sketch/)
 * Inpyo -- [SoundWaves with Earthworms](http://ip-chang.com/blog/2013/10/icm_week6_soundwaves-with-earthworms/)
-* Uttam --
+* Uttam -- Broken Code doesn't run :(
 
 ## Week 5
 1. Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.  If you are looking for an idea, consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
@@ -142,7 +142,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Jiwon -- [dancing Tulips](http://www.jiwonyoonworks.com/?p=187), Clara -- 
 * Adrian --, Fletcher -- [Starry Night](http://www.sasitp.com/?p=175)
 * TK -- [Text String Spiral](http://yourfriendtk.wordpress.com/2013/10/09/icm-week-5-sketch/) 
-* Inpyo --, Uttam --, 
+* Inpyo --, Uttam -- [Hair Strands Simulation](http://utt.am/blog/2013/10/08/hair-strands-simulation/), 
 
 ## Week 4
 Re-organize the code of a previous assignment or example using functions.  If you are inspired by the power of modularity, feel free to elaborate on the assignment.  Work individually or in pairs (no pairs will be assigned this week.)
@@ -158,7 +158,7 @@ Re-organize the code of a previous assignment or example using functions.  If yo
 * Adrian --[First Star I See Tonight](http://www.sasitp.com/?p=143)
 * Ziv --
 * Inpyo --
-* Uttam --
+* Uttam -- [Strange Little Bouncing Box](http://utt.am/blog/2013/10/01/strange-little-bouncy-box/)
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 
 ## Week 3
@@ -175,7 +175,7 @@ Assignment: In general this week, you should work with rule-based animation, mot
 * Jiwon [Bouncy Balls-2 ] (http://www.jiwonyoonworks.com/?p=128), Julia [Bouncy Balls] (http://www.juliasbetablog.com/?p=133) 
 * Adrian, Ziv [coffeeMaker](http://ziv.bz/hw3/?preview=true&preview_id=1181&preview_nonce=603f1387b7)
 [MouseButtonGrid](http://www.sasitp.com/?p=106)
-* Inpyo [Clock Generator](http://ip-chang.com/blog/2013/09/icm_week3_clock-generator/), Uttam, Fletcher
+* Inpyo [Clock Generator](http://ip-chang.com/blog/2013/09/icm_week3_clock-generator/), Uttam [Kolam Pattern](http://utt.am/blog/2013/09/25/kolam-pattern/), Fletcher
 * TK -- [Sine Motion](http://yourfriendtk.wordpress.com/2013/09/25/icm-week-3-sinemotion/)
 
 ## Week 2
