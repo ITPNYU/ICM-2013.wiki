@@ -44,7 +44,7 @@
    * If you are collaborating, please consolidate the list below! 
    * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
    * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2013/wiki/Final-project-samples).
-* Kelly --
+* Kelly -- [Manipulating a Cell] (http://www.kellyrio.com/itp/cell-simulation-midtermfinal/)
 * Michelle -- [Color Collage Animation] (http://www.michellechandra.com/processing/processing-final-project-color-collage-animation/) 
 * Ben --
 * Clara -- 
