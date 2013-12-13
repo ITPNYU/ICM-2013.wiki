@@ -130,7 +130,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Fletcher -- [Fletcher Learns](http://www.fletcherlearns.com)
 * TK -- [Loading CSV file into an Array](http://yourfriendtk.wordpress.com/2013/10/16/icm-week-6-sketch/)
 * Inpyo -- [SoundWaves with Earthworms](http://ip-chang.com/blog/2013/10/icm_week6_soundwaves-with-earthworms/)
-* Uttam -- Broken Code doesn't run :(
+* Uttam -- [Ascii Art](http://utt.am/blog/2013/10/16/ascii-art/) Broken. Code doesn't run :(
 
 ## Week 5
 1. Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.  If you are looking for an idea, consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
