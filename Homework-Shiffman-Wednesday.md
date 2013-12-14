@@ -53,7 +53,7 @@
 * TK -- [Vocal Vibrations Proposal] (http://yourfriendtk.wordpress.com/2013/11/06/icm-final-project-proposal/)
 * Diana --
 * Uttam -- [ Sound of Favicons - post](http://utt.am/blog/2013/11/07/sound-of-favicons/), [ Sound of Favicons - presentation](https://docs.google.com/presentation/d/1J3lw66yLbsPgpGMCHYIVliQNTjLUfmp8QSkpkirhEmc)
-* Julia --
+* Julia -- [Portrait Morph] (http://www.juliasbetablog.com/?p=230)
 * Ziv --
 * Jiwon --[1 minute before now] (http://www.jiwonyoonworks.com/?p=247)
 * Inpyo -- [Gestured Music] (http://ip-chang.com/blog/2013/11/final-term-project-proposal/)
