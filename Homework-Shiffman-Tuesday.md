@@ -31,7 +31,7 @@
 * Sam -- [A Simulation of Something](http://lav.io/2013/12/a-simulation-of-something/)
 * Aaron --
 * Mike --
-* Kate -- (http://make.kategodwin.com/post/69938437031/soundbooks)
+* Kate -- [soundbooks](http://make.kategodwin.com/post/69938437031/soundbooks)
 * Eamon -- 
 * Karam -- [Digital-Analogl representation of Us](http://www.byunnnn.com/?p=601)
 * Sharang --
