@@ -76,7 +76,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * **TK** -- [Using the Twitter API] (http://yourfriendtk.wordpress.com/2013/10/30/icm-week-8-data-project/)
 * Diana --
 * Uttam -- [Fibonacci Sound](http://utt.am/blog/2013/10/30/fibonacci-sound/)
-* Julia --
+* Julia -- [Give the Girl the Moon] (http://www.juliasbetablog.com/?p=224)
 * Ziv -- http://ziv.bz/data/
 * Jiwon -- [Weather Display] (http://www.jiwonyoonworks.com/?p=339)
 * Inpyo -- [NBA Stats] (http://ip-chang.com/blog/2013/10/icm_week8_data/)
