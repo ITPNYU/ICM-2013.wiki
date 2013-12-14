@@ -27,7 +27,7 @@
 * TK -- [Vocal Vibrations] (http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
 * Diana --
 * Uttam -- [Sound of Favicons] (https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
-* Julia --
+* Julia -- [Yoga Poses with Kinect] (http://www.juliasbetablog.com/category/icm)
 * Ziv -- [Emoji Mixer] http://ziv.bz/icmfinal/
 * Jiwon -- [2 seconds] (http://www.jiwonyoonworks.com/?p=297)
 * Inpyo -- [Music Visualizer] (http://ip-chang.com/blog/2013/12/icm_final-music-visualizer/)
