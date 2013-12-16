@@ -67,7 +67,7 @@
 * [John](http://www.jefarrell.com/itp/?p=179)
 * Xinyi --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=431) --
-* Gladys --[Last Statements] 
+* Gladys --[Last Statements] (http://www.bewarehandbag.com/kangaroo/wp-content/uploads/proposal.pdf)
 * Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
 * Karen --
 * [Mike](https://sites.google.com/site/thecubeinstruments/home) --
