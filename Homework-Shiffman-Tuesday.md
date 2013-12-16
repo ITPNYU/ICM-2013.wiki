@@ -22,7 +22,7 @@
 * Caitlin -- [The Absurdist Advertisement Generator](http://www.phasesofsputnik.com/blog/?p=139)
 * Rucha --
 * Jason -- [Web Audio Editor](http://www.itp.jasonsigal.cc/web-audio-editor-final-documentation-for-icm-still-in-progress/)
-* Gladys --
+* Gladys -- [Last Statements](http://www.bewarehandbag.com/kangaroo/icm-final-last-statements-from-texas-death-row-inmates/)
 * Xinyi --
 * Adarsh -- [Slit](http://adarshk.github.io/Slit-app/)
 * Salem --[Lyrical Particles](http://www.rbknrbkn.com/workandprogress/?p=503)
@@ -67,7 +67,7 @@
 * [John](http://www.jefarrell.com/itp/?p=179)
 * Xinyi --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=431) --
-* Gladys --
+* Gladys --[Last Statements] 
 * Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
 * Karen --
 * [Mike](https://sites.google.com/site/thecubeinstruments/home) --
