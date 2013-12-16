@@ -81,7 +81,7 @@ Develop a project that uses an external data source.  For this project you shoul
 4. Visualize weather data (http://developer.yahoo.com/weather/)
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
-* Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike, Rucha, Salem, Xinyi, Gladys, [Karen](http://itp.karenbeta.com/?p=120)**
+* Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike, Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/week-8-landscape-of-minds-faced-with-death/), [Karen](http://itp.karenbeta.com/?p=120)**
 * Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-8), Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
 
 ## Week 7: Pixels
@@ -94,7 +94,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 Don't forget to link your name to your blog post.
 
 * Presenters: **Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-7), [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), [Pam](http://pamelaliou.com/blog/?p=213), Eamon**
-* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, [John](http://www.jefarrell.com/itp/?p=153), [Federico](http://www.discoverfed.com/?p=417), Mike, Rucha, Salem, Xinyi, Gladys, Karen
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, [John](http://www.jefarrell.com/itp/?p=153), [Federico](http://www.discoverfed.com/?p=417), Mike, Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-7-cry-baby/), Karen
 
 
 ## Week 6: Simulation
@@ -140,7 +140,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * [Salem] (http://www.rbknrbkn.com/workandprogress/?p=335) 
 * [Karen] (http://itp.karenbeta.com/?p=72)
 * Xinyi --
-* Gladys --
+* [Gladys] (http://www.bewarehandbag.com/kangaroo/icm-week-4-5-diving/)
 
 ## Week 4
 Continue your work from last week and build off of some of the new concepts from class today.  Feel free to continue to work in groups and exchange classes or on your own.   Following are some ideas.  Try picking one or two.
@@ -170,7 +170,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=270)
 * [Karen](http://itp.karenbeta.com/?p=60)
 * Xinyi --
-* Gladys --
+* [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-4-5-diving/)
 * Jason --
 
 ## Week 3
@@ -186,7 +186,7 @@ Continue your work from last week and build off of some of the new concepts from
 * Eamon, [Federico] (http://www.discoverfed.com/?p=249)
 * [Michael](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/), Rucha
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=138), Xinyi
-* Gladys, John
+* [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-3-pretty-shiny-fireflies/), John
 
 ## Week 2
 In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs according to the wiki.  Can you divide an idea into two parts and combine those parts?  You can post together or break off and complete the assignment individually.
@@ -206,7 +206,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * [Karen](http://itp.karenbeta.com/?p=19), [Eamon](http://www.eamonabraham.com/?p=32)
 * [Michael](http://kinetec.org/inter-face), [Federico](http://www.discoverfed.com/?cat=15)
 * Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
-* Xinyi, Gladys
+* Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-2-buttons-sliders-and-pins/)
 
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Feel free to use your prior programming experience using variables, loops, etc. where necessary.  But embrace the constraint of a static drawing for this week.
