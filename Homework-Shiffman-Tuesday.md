@@ -70,7 +70,7 @@
 * Gladys --[Last Statements] (http://www.bewarehandbag.com/kangaroo/wp-content/uploads/proposal.pdf)
 * Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
 * Karen --
-* [Mike](https://sites.google.com/site/thecubeinstruments/home) --
+* Mike --[THE CUBE VISUALIZER] (https://sites.google.com/site/thecubeinstruments/home) 
 
 ## Week 8: Data
 Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
@@ -81,7 +81,7 @@ Develop a project that uses an external data source.  For this project you shoul
 4. Visualize weather data (http://developer.yahoo.com/weather/)
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
-* Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike, Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/week-8-landscape-of-minds-faced-with-death/), [Karen](http://itp.karenbeta.com/?p=120)**
+* Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike -- [Video Text] (http://kinetec.org/data-to-text/), Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/week-8-landscape-of-minds-faced-with-death/), [Karen](http://itp.karenbeta.com/?p=120)**
 * Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-8), Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
 
 ## Week 7: Pixels
@@ -94,7 +94,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 Don't forget to link your name to your blog post.
 
 * Presenters: **Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-7), [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), [Pam](http://pamelaliou.com/blog/?p=213), Eamon**
-* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, [John](http://www.jefarrell.com/itp/?p=153), [Federico](http://www.discoverfed.com/?p=417), Mike, Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-7-cry-baby/), Karen
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, [John](http://www.jefarrell.com/itp/?p=153), [Federico](http://www.discoverfed.com/?p=417), Mike [Pixels] (http://kinetec.org/pixels/), Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-7-cry-baby/), Karen
 
 
 ## Week 6: Simulation
@@ -110,7 +110,7 @@ Note that only the names in bold (1/3 of the class) below will present. Everyone
 Don't forget to link your name to your blog post.
 
 * Presenters: **[Laura](http://www.jhclaura.com/icm_toxiclibstest_verletstring2d/), [Karam](http://www.byunnnn.com/?p=392), Sharang, Brian, [John](http://www.jefarrell.com/itp/?p=153), [Sam](http://lav.io/2013/10/simulation-eatmatedie/)**
-* Everyone else: [Aaron](http://www.ambientisotopy.com/?cat=3), [Adarsh](http://blog.adarshk.com/posts/icm-week-6), [Jason](http://www.itp.jasonsigal.cc/particle-systems-pvectors-simulation/), [Kate](http://make.kategodwin.com/post/64753886377/i-attempted-to-make-a-string-by-adapting-anther) [2](http://make.kategodwin.com/post/64729066853/expanding-geometries) [3] (http://make.kategodwin.com/post/64721498834/textured-motion), [Caitlin] (http://www.phasesofsputnik.com/blog/?p=78), Pam, Eamon, [Federico](http://www.discoverfed.com/?p=385),Mike, Rucha, Salem, Xinyi, Gladys, Karen
+* Everyone else: [Aaron](http://www.ambientisotopy.com/?cat=3), [Adarsh](http://blog.adarshk.com/posts/icm-week-6), [Jason](http://www.itp.jasonsigal.cc/particle-systems-pvectors-simulation/), [Kate](http://make.kategodwin.com/post/64753886377/i-attempted-to-make-a-string-by-adapting-anther) [2](http://make.kategodwin.com/post/64729066853/expanding-geometries) [3] (http://make.kategodwin.com/post/64721498834/textured-motion), [Caitlin] (http://www.phasesofsputnik.com/blog/?p=78), Pam, Eamon, [Federico](http://www.discoverfed.com/?p=385),Mike -- [Simulation] (http://kinetec.org/simulation/), Rucha, Salem, Xinyi, Gladys, Karen
 
 ## Week 5
 Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
@@ -135,7 +135,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * [Eamon] --(http://www.eamonabraham.com/?p=149)
 * Pam --
 * [Federico1](http://www.discoverfed.com/?p=362)-- [Federico2](http://www.discoverfed.com/?p=354)
-* Michael -- 
+* [Mike](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/) 
 * [Rucha](http://simplytwistedblog.wordpress.com/)
 * [Salem] (http://www.rbknrbkn.com/workandprogress/?p=335) 
 * [Karen] (http://itp.karenbeta.com/?p=72)
@@ -165,7 +165,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Eamon] --(http://www.eamonabraham.com/?p=76)
 * Pam --
 * [Federico](http://www.discoverfed.com/?p=278)
-* Michael -- 
+* [Mike](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/) 
 * Rucha --
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=270)
 * [Karen](http://itp.karenbeta.com/?p=60)
@@ -184,7 +184,7 @@ Continue your work from last week and build off of some of the new concepts from
 * [Kate](http://make.kategodwin.com/post/62124203719/this-week-i-created-this-little-particle-system), Pamela
 * [Caitlin](http://www.phasesofsputnik.com/blog/?p=59), [Karen](http://itp.karenbeta.com/?p=60)
 * Eamon, [Federico] (http://www.discoverfed.com/?p=249)
-* [Michael](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/), Rucha
+* [Mike](http://kinetec.org/icm-hw3-balls-bouncing-in-a-system/), Rucha
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=138), Xinyi
 * [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-3-pretty-shiny-fireflies/), John
 
@@ -204,7 +204,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * [Kate](http://make.kategodwin.com/tagged/icm), [Jason](http://www.itp.jasonsigal.cc/icm-week-2/)
 * Pamela, [John](http://www.jefarrell.com/itp/?p=54)
 * [Karen](http://itp.karenbeta.com/?p=19), [Eamon](http://www.eamonabraham.com/?p=32)
-* [Michael](http://kinetec.org/inter-face), [Federico](http://www.discoverfed.com/?cat=15)
+* [Mike](http://kinetec.org/inter-face), [Federico](http://www.discoverfed.com/?cat=15)
 * Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
 * Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-2-buttons-sliders-and-pins/)
 
