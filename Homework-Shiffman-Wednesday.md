@@ -24,13 +24,13 @@
 * Clara -- [Serendipitous Data Visualization (puzzle pieces)](http://www.csantamariav.com/?p=206)
 * Adrian -- http://www.sasitp.com/?p=235 and https://vimeo.com/80072013
 * Fletcher -- 
-* TK -- [Vocal Vibrations] (http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
+* TK -- [Vocal Vibrations](http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
 * Diana --
-* Uttam -- [Sound of Favicons] (https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
-* Julia -- [Yoga Poses with Kinect] (http://www.juliasbetablog.com/category/icm)
-* Ziv -- [Emoji Mixer] http://ziv.bz/icmfinal/
-* Jiwon -- [2 seconds] (http://www.jiwonyoonworks.com/?p=297)
-* Inpyo -- [Music Visualizer] (http://ip-chang.com/blog/2013/12/icm_final-music-visualizer/)
+* Uttam -- [Sound of Favicons](https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
+* Julia -- [Yoga Poses with Kinect](http://www.juliasbetablog.com/category/icm)
+* Ziv -- [Emoji Mixer](http://ziv.bz/icmfinal/)
+* Jiwon -- [2 seconds](http://www.jiwonyoonworks.com/?p=297)
+* Inpyo -- [Music Visualizer](http://ip-chang.com/blog/2013/12/icm_final-music-visualizer/)
 
 ## Final Project Proposals
 * Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
