@@ -53,7 +53,7 @@
 * [Adarsh](http://blog.adarshk.com/posts/icm-week-9) -- [Link2](http://blog.adarshk.com/posts/icm-week-10-user-testing) 
 * Jason --
 * [Kate](http://make.kategodwin.com/post/66718597645/soundbooks-for-my-final-project-in-introduction)
-* Aaron --
+* [Aaron](http://www.ambientisotopy.com/?p=284)
 * Pam -- http://pamelaliou.com/blog/?p=151
 * Sharang --
 * Caitlin --
