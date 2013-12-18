@@ -18,7 +18,7 @@
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
 * John -- [Awesome Interesting Data Viz](http://www.jefarrell.com/itp/?p=206)
-* Brian --
+* Brian -- [The Federal Budget If...](http://briancliftonstudio.com/introduction-to-computational-media/icm_13-final-project-the-budget-if/)
 * Caitlin -- [The Absurdist Advertisement Generator](http://www.phasesofsputnik.com/blog/?p=139)
 * Rucha --
 * Jason -- [Web Audio Editor](http://www.itp.jasonsigal.cc/web-audio-editor-final-documentation-for-icm-still-in-progress/)
