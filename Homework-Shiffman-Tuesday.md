@@ -82,7 +82,7 @@ Develop a project that uses an external data source.  For this project you shoul
 5. Connect a Processing sketch to a web app that you create (applicable if you are taking ICM web).
 
 * Presenters:  **[Federico](http://www.discoverfed.com/?p=427), Mike -- [Video Text] (http://kinetec.org/data-to-text/), Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/week-8-landscape-of-minds-faced-with-death/), [Karen](http://itp.karenbeta.com/?p=120)**
-* Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), Sharang, Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-8), Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_love-letters-from-beethoven/), [Karam](http://www.byunnnn.com/?p=487), [Sharang](http://sharangbiswas.wordpress.com/2013/12/11/hw-8-ufos/), Brian, [Sam](http://lav.io/2013/11/communist-manifesto-illustrated-with-animated-gifs), John, Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-8), Jason, [Kate](http://make.kategodwin.com/post/66071287646/this-is-a-processing-sketch-that-is-analyzing-the), [Caitlin](http://www.phasesofsputnik.com/blog/?p=112), Pam, [Eamon](http://www.eamonabraham.com/?p=149),
 
 ## Week 7: Pixels
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
