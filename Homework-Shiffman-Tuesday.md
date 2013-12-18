@@ -35,7 +35,7 @@
 * Eamon -- 
 * Karam -- [Digital-Analogl representation of Us](http://www.byunnnn.com/?p=601)
 * Karen --[BeedoBeedo](http://itp.karenbeta.com/?p=160)
-* Sharang --
+* Sharang --[Unidentified](http://sharangbiswas.wordpress.com/2013/12/02/final-project-unidentified/)
 * Federico --
 
 ## Final Project Proposals
