@@ -109,7 +109,7 @@ Note that only the names in bold (1/3 of the class) below will present. Everyone
 
 Don't forget to link your name to your blog post.
 
-* Presenters: **[Laura](http://www.jhclaura.com/icm_toxiclibstest_verletstring2d/), [Karam](http://www.byunnnn.com/?p=392), [Sharang](http://sharangbiswas.wordpress.com/2013/12/11/hw-6-constellations/), Brian, [John](http://www.jefarrell.com/itp/?p=153), [Sam](http://lav.io/2013/10/simulation-eatmatedie/)**
+* Presenters: **[Laura](http://www.jhclaura.com/icm_toxiclibstest_verletstring2d/), [Karam](http://www.byunnnn.com/?p=392), [Sharang](http://sharangbiswas.wordpress.com/2013/10/22/hw-6-wiggly-doll/), Brian, [John](http://www.jefarrell.com/itp/?p=153), [Sam](http://lav.io/2013/10/simulation-eatmatedie/)**
 * Everyone else: [Aaron](http://www.ambientisotopy.com/?cat=3), [Adarsh](http://blog.adarshk.com/posts/icm-week-6), [Jason](http://www.itp.jasonsigal.cc/particle-systems-pvectors-simulation/), [Kate](http://make.kategodwin.com/post/64753886377/i-attempted-to-make-a-string-by-adapting-anther) [2](http://make.kategodwin.com/post/64729066853/expanding-geometries) [3] (http://make.kategodwin.com/post/64721498834/textured-motion), [Caitlin] (http://www.phasesofsputnik.com/blog/?p=78), Pam, Eamon, [Federico](http://www.discoverfed.com/?p=385),Mike -- [Simulation] (http://kinetec.org/simulation/), Rucha, Salem, Xinyi, Gladys, Karen
 
 ## Week 5
@@ -123,7 +123,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 
 * [Laura] (http://www.jhclaura.com/icm_5_cookiespider/)
 * [Karam] (http://www.byunnnn.com/?p=337)
-* Sharang
+* [Sharang](http://sharangbiswas.wordpress.com/2013/12/11/hw-6-constellations/)
 * Brian --
 * Sam
 * [John] (http://www.jefarrell.com/itp/?p=91)
