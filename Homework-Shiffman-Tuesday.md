@@ -207,6 +207,7 @@ In general this week, you should work with rule-based animation, motion, and int
 * [Mike](http://kinetec.org/inter-face), [Federico](http://www.discoverfed.com/?cat=15)
 * Rucha, [Salem](http://www.rbknrbkn.com/workandprogress/?p=78)
 * Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-2-buttons-sliders-and-pins/)
+* [Sharang](http://sharangbiswas.wordpress.com/2013/09/16/hw-week-2-interactivity-and-motion-voodoo/)
 
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Feel free to use your prior programming experience using variables, loops, etc. where necessary.  But embrace the constraint of a static drawing for this week.
