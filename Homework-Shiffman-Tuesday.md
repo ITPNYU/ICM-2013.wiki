@@ -94,7 +94,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 Don't forget to link your name to your blog post.
 
 * Presenters: **Aaron, [Adarsh](http://blog.adarshk.com/posts/icm-week-7), [Jason](http://www.itp.jasonsigal.cc/pixel-experiments/), [Kate](http://make.kategodwin.com/post/65401907956/i-made-these-gifs-by-coloring-triangles-using-data) [also](http://make.kategodwin.com/post/65402447994/here-is-an-embarrassing-terrifying-awesome), [Caitlin](http://www.phasesofsputnik.com/blog/?p=96), [Pam](http://pamelaliou.com/blog/?p=213), Eamon**
-* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), Sharang, Brian, Sam, [John](http://www.jefarrell.com/itp/?p=153), [Federico](http://www.discoverfed.com/?p=417), Mike [Pixels] (http://kinetec.org/pixels/), Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-7-cry-baby/), Karen
+* Everyone else:  [Laura](http://www.jhclaura.com/icm_video_lets-have-fun/), [Karam](http://www.byunnnn.com/?p=414), [Sharang](http://sharangbiswas.wordpress.com/2013/12/11/hw-7-dripping-video/), Brian, Sam, [John](http://www.jefarrell.com/itp/?p=153), [Federico](http://www.discoverfed.com/?p=417), Mike [Pixels] (http://kinetec.org/pixels/), Rucha, Salem, Xinyi, [Gladys](http://www.bewarehandbag.com/kangaroo/icm-week-7-cry-baby/), Karen
 
 
 ## Week 6: Simulation
