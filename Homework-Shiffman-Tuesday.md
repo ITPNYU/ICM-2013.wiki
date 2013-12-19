@@ -65,7 +65,7 @@
 * [Laura](http://jhclaura.com/Glitchtchtchlitch_proposal/assets/player/KeynoteDHTMLPlayer.html#0)
 * [Sam](http://lav.io/2013/11/project-ideas/)
 * [John](http://www.jefarrell.com/itp/?p=179)
-* Xinyi --
+* Xinyi -- (http://www.dforxinyi.com/?p=167)
 * [Salem](http://www.rbknrbkn.com/workandprogress/?p=431) --
 * Gladys --[Last Statements] (http://www.bewarehandbag.com/kangaroo/wp-content/uploads/proposal.pdf)
 * Eamon -- [Jazz Crisis] (http://www.eamonabraham.com/?p=129)
