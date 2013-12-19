@@ -36,7 +36,7 @@
 * Karam -- [Digital-Analogl representation of Us](http://www.byunnnn.com/?p=601)
 * Karen --[BeedoBeedo](http://itp.karenbeta.com/?p=160)
 * Sharang --[Unidentified](http://sharangbiswas.wordpress.com/2013/12/02/final-project-unidentified/)
-* Federico --
+* Federico --[Handless Cooking] (http://www.discoverfed.com/?p=490)
 
 ## Final Project Proposals
 * Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
