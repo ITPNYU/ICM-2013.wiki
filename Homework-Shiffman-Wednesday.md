@@ -18,7 +18,7 @@
     * Visual Documentation: web applet, images, video, etc.
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
-* Kelly --
+* Kelly -- [Cell Growth, final code] (http://www.kellyrio.com/itp/icm-final-cell-progress/)
 * Michelle -- [Instacollage] (http://www.michellechandra.com/processing/processing-final-instacollage/)
 * Ben -- [Wrecking Ball] (http://cargocollective.com/bengullard/Intro-to-Comp-Media)
 * Clara -- [Serendipitous Data Visualization (puzzle pieces)](http://www.csantamariav.com/?p=206)
