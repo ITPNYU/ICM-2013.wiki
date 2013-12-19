@@ -25,7 +25,7 @@
 * Adrian -- http://www.sasitp.com/?p=235 and https://vimeo.com/80072013
 * Fletcher -- [reBudget.us](http://www.fletcherlearns.com/icm)
 * TK -- [Vocal Vibrations](http://yourfriendtk.wordpress.com/2013/12/07/vocal-vibrations-documentation/)
-* Diana --
+* Diana -- (via e-mail)
 * Uttam -- [Sound of Favicons](https://docs.google.com/document/d/1NBTp4wN6s55hty2GN6c4yA6iYbeA-_2wpYRt-PSw3H0/)
 * Julia -- [Yoga Poses with Kinect](http://www.juliasbetablog.com/category/icm)
 * Ziv -- [Emoji Mixer](http://ziv.bz/icmfinal/)
