@@ -23,7 +23,7 @@
 * Rucha --
 * Jason -- [Web Audio Editor](http://www.itp.jasonsigal.cc/web-audio-editor-final-documentation-for-icm-still-in-progress/)
 * Gladys -- [Last Statements](http://www.bewarehandbag.com/kangaroo/icm-final-last-statements-from-texas-death-row-inmates/)
-* Xinyi -- [Starring Aquarium](http://http://www.dforxinyi.com/?p=199)
+* Xinyi -- [Starring Aquarium](http://www.dforxinyi.com/?p=199)
 * Adarsh -- [Slit](http://adarshk.github.io/Slit-app/)
 * Salem --[Lyrical Particles](http://www.rbknrbkn.com/workandprogress/?p=503)
 * Pam -- [Parametric Skirt Generator](http://pamelaliou.com/blog/?p=199)
