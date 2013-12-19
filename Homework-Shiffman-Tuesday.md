@@ -20,7 +20,7 @@
 * John -- [Awesome Interesting Data Viz](http://www.jefarrell.com/itp/?p=206)
 * Brian -- [The Federal Budget If...](http://briancliftonstudio.com/introduction-to-computational-media/icm_13-final-project-the-budget-if/)
 * Caitlin -- [The Absurdist Advertisement Generator](http://www.phasesofsputnik.com/blog/?p=139)
-* Rucha --  [http://simplytwistedblog.wordpress.com/2013/12/17/mapping-gestures-in-android/]
+* Rucha --  [Mapping Android Gestures](http://simplytwistedblog.wordpress.com/2013/12/17/mapping-gestures-in-android/)
 * Jason -- [Web Audio Editor](http://www.itp.jasonsigal.cc/web-audio-editor-final-documentation-for-icm-still-in-progress/)
 * Gladys -- [Last Statements](http://www.bewarehandbag.com/kangaroo/icm-final-last-statements-from-texas-death-row-inmates/)
 * Xinyi -- [Starring Aquarium](http://www.dforxinyi.com/?p=199)
