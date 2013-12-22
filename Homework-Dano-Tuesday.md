@@ -19,7 +19,7 @@
 * Billy Dang -- [XXX](http://ifiwerericher.com/2013/12/11/icm_final-project_xxx/)
 * Claire Kearney-Volpe --[ITP 12 Monkeys] (http://ckvitp.blogspot.com/p/icm.html)
 * Corey Boling -- 
-* Justin Restauri -- 
+* Justin Restauri -- [Pointboard] (http://justinr.me/?p=295)
 * Leslie Lin -- [Happy Tree and Dano] (http://www.leslieslin.com/?p=330)
 * Monique Saunders -- [Final](http://www.moniquenaoumitp.com/fine-art/icm/)
 * Yiyang Liang -- [RUBIK] (http://www.yiyang-liang.com/?p=241)
