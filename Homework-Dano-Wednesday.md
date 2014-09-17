@@ -154,6 +154,7 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Tessa Ndiaye [Mind Control](http://tessandiaye.wordpress.com/2013/09/25/mind-controlling/)
 * Saki Hayashi - ["Controlling Gravity"](http://www.sakihayashi.net/?p=251)
 
+
 ---------------------------
 
 ## Week 2
@@ -170,8 +171,10 @@ As an exercise, try making a rollover, button, or slider from scratch. Compare y
 * Seiya Kobayashi / Saki Hayashi 
 * Tessa Ndiaye /Amelia Winger-Bearskin 
 
+
 **Or Post Separately**
 
+* Andy Sahlstrom  - ["Pong Solo"] (http://www.abstract-assembly.com/)
 * Amelia Winger-Bearskin --[animated application](http://www.inventioninbrooklyn.com/?cat=3)
 * John Choi -- [Arduino] (http://www.j-namuchoi.com/?p=111)
 * Michelle Lin -- [Hello, Pacman!] (http://www.whatthebagel.com/2013/09/16/week-2-hello-pacman/)
